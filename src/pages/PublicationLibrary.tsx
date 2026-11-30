@@ -95,14 +95,18 @@ export function BookDetailPage() {
   const book = BOOKS.find(item => item.slug === slug);
   if (!book) return <NotFound />;
   const readingLabel = book.isSample ? "線上試閱本書" : "線上翻閱本書";
+  const [mainTitle, subtitle] = book.title.split("｜");
   return <div className="stt-library stt-publication-detail">
     <section className={"stt-publication-hero book-"+book.slug}>
       <div className="stt-publication-hero__inner">
         <div className="stt-publication-hero__copy">
           <p className="stt-library-kicker">STT PUBLICATIONS / STT GOVERNANCE LIBRARY</p>
           <p className="stt-book-type">{book.publicationType}</p>
-          <h1>{book.title}</h1>
-          <p className="stt-publication-en" lang="en">{book.enTitle}</p>
+          {subtitle ? <h1 className="stt-publication-title" aria-label={book.title} lang="zh-Hant" translate="no">
+            <span className="stt-publication-title__main">{mainTitle.trim()}</span>
+            <span className="stt-publication-title__subtitle">{subtitle}</span>
+          </h1> : <h1>{book.title}</h1>}
+          {!subtitle && <p className="stt-publication-en" lang="en">{book.enTitle}</p>}
           <dl className="stt-publication-meta">
             {book.author && <div><dt>作者／編著</dt><dd>{book.author}</dd></div>}
             {book.year && <div><dt>出版年份</dt><dd>{book.year}</dd></div>}
