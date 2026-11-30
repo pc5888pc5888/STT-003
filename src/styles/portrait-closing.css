@@ -4,7 +4,7 @@
 #root main .portrait-closing {
   position: relative;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   min-height: 47.314453125vw;
   padding: 0;
   border-top: 1px solid #dfd1bd;
@@ -35,40 +35,41 @@
   background: linear-gradient(90deg, #fcf8f1 0%, #fcf5eb 48%, #fcf3e7 55%, transparent 63%);
 }
 #root .portrait-closing__copy {
-  width: 45%;
-  margin-left: 6.65%;
-  padding: clamp(56px, 6vw, 132px) 0;
+  /* STT homepage text origin: 56px from the left, 180px from the top.
+     Flow layout lets longer translations grow without clipping the copy. */
+  width: min(760px, calc(100% - 112px));
+  max-width: 760px;
+  min-width: 0;
+  margin: 179px 0 0 56px;
+  padding: 0 0 48px;
   text-align: left;
 }
 #root main .portrait-closing .portrait-closing__eyebrow {
-  margin: 0 0 clamp(24px, 2.8vw, 50px);
+  margin: 0 0 20px;
   color: #80572f !important;
-  font: 600 clamp(12px, 1.05vw, 21px)/1.5 var(--cis-ui, "Noto Sans TC", sans-serif) !important;
-  letter-spacing: .15em !important;
+  font: 600 11px/1.8 var(--gov-sans, "Noto Sans TC", sans-serif) !important;
+  letter-spacing: .12em !important;
   text-indent: 0;
   text-align: left;
 }
-.portrait-closing__eyebrow::after {
-  content: "";
-  display: block;
-  width: clamp(38px, 3.5vw, 70px);
-  height: 2px;
-  margin-top: clamp(12px, 1.2vw, 24px);
-  background: #997348;
-}
+/* The reference kicker has no rule or extra space beneath it. */
+.portrait-closing__eyebrow::after { content: none; }
 #root main .portrait-closing h2 {
   margin: 0 !important;
-  max-width: none;
-  font: 500 clamp(28px, 3vw, 62px)/1.45 var(--cis-serif, "Noto Serif TC", serif) !important;
+  padding: 0 !important;
+  width: 100%;
+  max-width: 760px;
+  font: 500 48px/1.38 "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", PMingLiU, serif !important;
   letter-spacing: 0 !important;
   text-align: left !important;
   color: #2b2721;
-  text-wrap: pretty;
+  text-wrap: balance;
+  overflow-wrap: break-word;
 }
 #root main .portrait-closing .portrait-closing__lead {
-  margin: clamp(22px, 2.6vw, 50px) 0 0;
-  max-width: 43em;
-  font: 400 clamp(16px, 1.4vw, 28px)/1.85 var(--cis-serif, "Noto Serif TC", serif) !important;
+  margin: 22px 0 0;
+  max-width: 35em;
+  font: 400 17px/1.95 var(--gov-serif, "Noto Serif TC", serif) !important;
   text-indent: 0;
   text-align: left;
   color: #5c554c !important;
@@ -76,51 +77,56 @@
 #root main .portrait-closing .portrait-closing__action {
   display: inline-flex;
   align-items: center;
-  min-height: 48px;
-  padding: 12px 24px;
-  margin-top: clamp(24px, 3vw, 56px);
+  min-height: 46px;
+  padding: 11px 17px;
+  margin-top: 25px;
   border: 1px solid #805b30;
   border-radius: 3px;
   background: #805b30 !important;
   color: #fffaf1 !important;
-  font: 400 clamp(16px, 1.2vw, 24px)/1.5 var(--cis-serif, "Noto Serif TC", serif) !important;
+  font: 500 15px/1.5 var(--gov-serif, "Noto Serif TC", serif) !important;
   text-decoration: none;
 }
 #root main .portrait-closing .portrait-closing__action:hover { background: #674622 !important; }
 #root main .portrait-closing .portrait-closing__action:focus-visible { outline: 2px solid #674622; outline-offset: 4px; }
-#root main .portrait-closing h2 > span { display: block; }
-@media (max-width: 760px) {
-  #root main .portrait-closing h2 > span { display: inline; }
-  #root main .portrait-closing { display: flex; flex-direction: column; align-items: stretch; }
-  #root .portrait-closing__copy { order: -1; width: auto; margin: 0 24px; padding: 40px 0 0; }
-  #root main .portrait-closing h2 { font-size: clamp(27px, 5vw, 36px) !important; }
-  #root main .portrait-closing .portrait-closing__lead { margin-top: 22px; font-size: 17px !important; }
-  .portrait-closing__art { position: relative; z-index: 0; margin-top: 20px; }
-  .portrait-closing__art::after {
-    background: linear-gradient(180deg, #fcf5eb, transparent 22%), linear-gradient(90deg, #fcf5eb 0%, #fcf5eb 55%, transparent 63%);
-  }
-}
-
-/* Locale-specific line breaking keeps the shared portrait boundary clear. */
-#root main .portrait-closing:lang(en) h2 {
-  font-size: clamp(28px, 2.6vw, 54px) !important;
-  line-height: 1.3 !important;
-  overflow-wrap: break-word;
-}
-#root main .portrait-closing:lang(ja) h2,
-#root main .portrait-closing:lang(ko) h2 {
-  font-size: clamp(26px, 2.7vw, 56px) !important;
-  line-height: 1.5 !important;
-}
+/* Use the same available title width in every language; wrapping is natural. */
+#root main .portrait-closing h2 > span { display: inline; }
 #root main .portrait-closing:lang(ko) h2,
 #root main .portrait-closing:lang(ko) .portrait-closing__lead {
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
-@media (max-width: 760px) {
-  #root main .portrait-closing:lang(en) h2,
-  #root main .portrait-closing:lang(ja) h2,
-  #root main .portrait-closing:lang(ko) h2 {
-    font-size: clamp(27px, 5vw, 36px) !important;
+@media (min-width: 761px) and (max-width: 1200px) {
+  #root .portrait-closing__copy {
+    width: min(590px, 58%);
+    max-width: 590px;
+    margin: 49px 0 0 36px;
   }
+  #root main .portrait-closing h2 { font-size: 36px !important; line-height: 1.42 !important; }
+  #root main .portrait-closing .portrait-closing__lead { max-width: 31em; }
+}
+@media (max-width: 760px) {
+  #root main .portrait-closing { flex-direction: column; align-items: stretch; }
+  #root .portrait-closing__copy {
+    order: 1;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 30px 28px 36px;
+  }
+  #root main .portrait-closing h2 { font-size: 28px !important; line-height: 1.48 !important; }
+  #root main .portrait-closing .portrait-closing__lead { max-width: 42em; }
+  .portrait-closing__art { position: relative; z-index: 0; margin: 0; }
+  .portrait-closing__art::after {
+    background: linear-gradient(180deg, #fcf5eb, transparent 22%), linear-gradient(90deg, #fcf5eb 0%, #fcf5eb 55%, transparent 63%);
+  }
+}
+@media (max-width: 560px) {
+  #root main .portrait-closing .portrait-closing__eyebrow { margin-bottom: 17px; }
+  #root main .portrait-closing .portrait-closing__lead {
+    margin-top: 18px;
+    font-size: 16px !important;
+    line-height: 1.9 !important;
+  }
+  #root main .portrait-closing .portrait-closing__action { margin-top: 21px; padding: 11px 14px; }
 }
