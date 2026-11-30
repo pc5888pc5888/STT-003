@@ -52,6 +52,16 @@ export function PublicationOverview() {
   </div>;
 }
 
+function PublicationTitle({ title, level }: { title: string; level: "h1" | "h2" }) {
+  const Heading = level;
+  const [mainTitle, subtitle] = title.split("｜");
+  if (!subtitle) return <Heading>{title}</Heading>;
+  return <Heading className="stt-publication-title" aria-label={title} lang="zh-Hant" translate="no">
+    <span className="stt-publication-title__main">{mainTitle.trim()}</span>
+    <span className="stt-publication-title__subtitle">{subtitle}</span>
+  </Heading>;
+}
+
 export function BooksPage() {
   return <div className="stt-library">
     <ContentTypeHero
@@ -74,8 +84,8 @@ export function BooksPage() {
         <figure><img src={book.image} alt={book.title} data-publication-cover={book.title} loading="eager" decoding="async" /></figure>
         <div className="stt-book-info">
           <p className="stt-book-type">{book.publicationType}</p>
-          <h2>{book.title}</h2>
-          <p lang="en" className="stt-book-en">{book.enTitle}</p>
+          <PublicationTitle title={book.title} level="h2" />
+          {!book.title.includes("｜") && <p lang="en" className="stt-book-en">{book.enTitle}</p>}
           <p className="stt-book-positioning">{book.positioning}</p>
           <p className="stt-book-summary">{book.summary.slice(0,2).join(" ")}</p>
           <div className="stt-book-tags" aria-label="治理主題">{book.theme.map(item=><span key={item}>{item}</span>)}</div>
@@ -95,18 +105,14 @@ export function BookDetailPage() {
   const book = BOOKS.find(item => item.slug === slug);
   if (!book) return <NotFound />;
   const readingLabel = book.isSample ? "線上試閱本書" : "線上翻閱本書";
-  const [mainTitle, subtitle] = book.title.split("｜");
   return <div className="stt-library stt-publication-detail">
     <section className={"stt-publication-hero book-"+book.slug}>
       <div className="stt-publication-hero__inner">
         <div className="stt-publication-hero__copy">
           <p className="stt-library-kicker">STT PUBLICATIONS / STT GOVERNANCE LIBRARY</p>
           <p className="stt-book-type">{book.publicationType}</p>
-          {subtitle ? <h1 className="stt-publication-title" aria-label={book.title} lang="zh-Hant" translate="no">
-            <span className="stt-publication-title__main">{mainTitle.trim()}</span>
-            <span className="stt-publication-title__subtitle">{subtitle}</span>
-          </h1> : <h1>{book.title}</h1>}
-          {!subtitle && <p className="stt-publication-en" lang="en">{book.enTitle}</p>}
+          <PublicationTitle title={book.title} level="h1" />
+          {!book.title.includes("｜") && <p className="stt-publication-en" lang="en">{book.enTitle}</p>}
           <dl className="stt-publication-meta">
             {book.author && <div><dt>作者／編著</dt><dd>{book.author}</dd></div>}
             {book.year && <div><dt>出版年份</dt><dd>{book.year}</dd></div>}

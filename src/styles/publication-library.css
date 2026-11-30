@@ -128,10 +128,14 @@
 .stt-publications-intro{max-width:860px;padding:52px 0 18px}
 #root .stt-publications-intro h2{font:500 clamp(28px,3vw,42px)/1.45 var(--cis-serif,serif);margin:0 0 14px;color:#24364d}
 #root .stt-publications-intro p{line-height:1.95}
-.stt-publication-assets{padding-top:26px}
-.stt-publication-card{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.28fr);gap:30px;align-items:start;padding:28px 0 36px}
+.stt-publication-assets{grid-template-columns:minmax(0,1fr);gap:0;padding-top:26px}
+.stt-publication-card{display:grid;grid-template-columns:minmax(180px,260px) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start;padding:48px 0}
 .stt-publication-card figure{margin:0;min-height:0;padding:18px}
 #root .stt-publication-card img{height:300px}
+.stt-publication-card .stt-book-info{min-width:0;container-type:inline-size}
+#root .stt-book-info .stt-publication-title{margin:0 0 24px;text-align:left}
+#root .stt-book-info .stt-publication-title__main{font-size:clamp(28px,5cqw,44px)}
+#root .stt-book-info .stt-publication-title__subtitle{margin-top:12px;font-size:clamp(18px,3cqw,24px)}
 #root .stt-book-type{font:600 11px/1.7 var(--cis-ui,system-ui)!important;letter-spacing:.12em;text-transform:uppercase;color:var(--library-gold)!important;margin:0 0 10px}
 #root .stt-book-en{font:15px/1.75 Georgia,serif;color:var(--library-muted);margin:0 0 14px}
 #root .stt-book-positioning{font:500 17px/1.85 var(--cis-serif,serif);color:#263a52;margin:0 0 12px}
@@ -189,6 +193,8 @@
 @media(max-width:760px){
   .stt-publications-intro{padding-top:36px}
   .stt-publication-card{padding-top:18px}
+  #root .stt-book-info .stt-publication-title__main{font-size:clamp(24px,6.4cqw,32px)}
+  #root .stt-book-info .stt-publication-title__subtitle{font-size:18px}
   .stt-publication-hero__inner{width:calc(100% - 48px);padding:54px 0 44px}
   .stt-publication-hero__copy h1{font-size:32px;line-height:1.36}
   #root .stt-publication-title__main{font-size:clamp(26px,6.4cqw,40px);white-space:normal;overflow-wrap:normal}
