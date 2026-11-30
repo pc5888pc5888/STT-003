@@ -50,7 +50,7 @@ export default function GovernedHero({ kicker, title, subtitle, lead, image, id,
     {page?.context&&<div className="cis-context"><p>{page.context}</p></div>}
   </>;
   return <>
-    <section className={`cis-hero gcsda-hero${route === "/" ? " gcsda-hero--home" : ""} cis-title-${lines.length}${picture ? " cis-with-image" : " cis-text-only"}${page?.portrait ? " cis-portrait" : ""}${clearLeft ? " cis-clear-left" : ""}${profileParity ? " cis-profile-parity" : ""}${ownerOriginal ? " cis-owner-original" : ""}${profileHires ? " cis-profile-hires" : ""}`} aria-labelledby={titleId} data-gcsda-hero="20261021.1">
+    <section className={`cis-hero gcsda-hero${route === "/" || route === "/en" ? " gcsda-hero--home" : ""} cis-title-${lines.length}${picture ? " cis-with-image" : " cis-text-only"}${page?.portrait ? " cis-portrait" : ""}${clearLeft ? " cis-clear-left" : ""}${profileParity ? " cis-profile-parity" : ""}${ownerOriginal ? " cis-owner-original" : ""}${profileHires ? " cis-profile-hires" : ""}`} aria-labelledby={titleId} data-gcsda-hero="20261021.1">
       <div className="cis-hero-inner">
         <div className="cis-hero-copy">
           {kicker && <p className="cis-kicker">{kicker}</p>}

@@ -895,3 +895,8 @@
   #root .g4 .g4-founder-page .gcsda-hero.cis-hero.cis-profile-hires .cis-hero-art img{position:relative!important;inset:auto!important;display:block!important;width:100%!important;height:auto!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center!important;filter:none!important;transform:none!important;opacity:1!important;}
   #root .g4 .g4-founder-page .gcsda-hero.cis-hero.cis-profile-hires .cis-hero-copy{position:relative!important;order:1!important;top:auto!important;left:auto!important;transform:none!important;align-self:stretch!important;width:100%!important;max-width:none!important;margin:0!important;padding:32px clamp(24px,4vw,44px) 40px!important;background:#fbfaf7!important;}
 }
+
+/* The STT homepage is the typography reference for both GCSDA home editions. */
+#root .g4 .gcsda-hero.cis-hero.gcsda-hero--home .cis-title {
+  font-family:"Noto Serif TC","Noto Serif CJK TC","Songti TC",PMingLiU,serif!important;
+}
