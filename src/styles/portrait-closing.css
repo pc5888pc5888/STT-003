@@ -96,6 +96,11 @@
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
+/* Narrow desktops retain the reference origin and type scale while keeping
+   longer translated titles inside the artwork's clear reading area. */
+@media (min-width: 1201px) and (max-width: 1360px) {
+  #root main .portrait-closing h2 { max-width: calc(60vw - 56px); }
+}
 @media (min-width: 761px) and (max-width: 1200px) {
   #root .portrait-closing__copy {
     width: min(590px, 58%);
