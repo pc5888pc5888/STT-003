@@ -64,7 +64,7 @@ export const BOOKS: BookRecord[] = [
   {
     id: "internal-compliance",
     slug: "internal-compliance",
-    title: "內在法遵 Internal Compliance",
+    title: "內在法遵 Internal Compliance｜為你的內心，打造一座不可侵犯的至聖所",
     enTitle: "Digital Canonical Edition",
     image: "/books/internal-compliance.jpg",
     kicker: "STT PUBLICATIONS · INTERNAL COMPLIANCE",
@@ -93,7 +93,7 @@ export const BOOKS: BookRecord[] = [
   {
     id: "ai-governance",
     slug: "ai-governance",
-    title: "內在法遵 AI Governance",
+    title: "內在法遵 AI Governance｜為你的未來，建立人機共治的憲制秩序",
     enTitle: "AI Governance",
     image: "/books/ai-governance.webp",
     kicker: "STT PUBLICATIONS · AI GOVERNANCE",
@@ -122,7 +122,7 @@ export const BOOKS: BookRecord[] = [
   {
     id: "family-governance",
     slug: "family-governance",
-    title: "內在法遵 Family Governance",
+    title: "內在法遵 Family Governance ｜為你的家族，留下比財富更能穿越世代的秩序",
     enTitle: "Family Governance",
     image: "/books/family-governance.webp",
     kicker: "STT PUBLICATIONS · FAMILY GOVERNANCE",

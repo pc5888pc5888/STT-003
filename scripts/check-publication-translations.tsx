@@ -15,7 +15,7 @@ for (const path of paths) {
 for (const locale of ["en", "ja", "ko"] as const) {
   const missing = [...sources].filter(text => !publicationCopy(locale, text));
   assert.deepEqual(missing, [], `${locale}: every publication text must be available without a translation API`);
-  assert.equal(publicationCopy(locale, "內在法遵 Internal Compliance")?.match(/Internal Compliance/g)?.length ?? 0, 1);
+  assert.equal(publicationCopy(locale, "內在法遵 Internal Compliance｜為你的內心，打造一座不可侵犯的至聖所")?.match(/Internal Compliance/g)?.length ?? 0, 1);
   assert(!publicationCopy(locale, "莊鈞翔博士｜Chuang Chun-Hsiang, Ph.D.")?.includes("Ph.D. Ph.D."));
 }
 console.log(JSON.stringify({ pages: paths.length, languages: 3, completePageTranslations: paths.length * 3, coveredSourceSegments: sources.size, status: "PASS" }));

@@ -250,7 +250,7 @@ export default function HomeCanonical() {
           <div className="stt-g1-evidence-strip">
             <img
               src="/visual-approved/bank-20.png"
-              alt="內在法遵 Internal Compliance 出版封面"
+              alt="內在法遵 Internal Compliance｜為你的內心，打造一座不可侵犯的至聖所 出版封面"
             />
             <div>
               <span>RESEARCH EVIDENCE</span>

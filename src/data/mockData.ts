@@ -489,7 +489,7 @@ export const articles: Article[] = [
 export const books: Book[] = [
   {
     id: "b1",
-    title: "內在法遵 Internal Compliance《 為你的內心，打造一座不可侵犯的至聖所 》",
+    title: "內在法遵 Internal Compliance｜為你的內心，打造一座不可侵犯的至聖所",
     description: "真正導致失誤與崩壞的，往往不是制度本身，而是「人」。為您的內在王國，出版永恆的秩序與不可侵犯的至聖所。將法遵精神昇華至心靈境界，轉譯為當代企業家必讀的內在管理聖經。",
     price: 349,
     cover: "/images/paper_internal_compliance_002.png",
