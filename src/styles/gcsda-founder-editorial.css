@@ -37,9 +37,11 @@
 
 #root .g4 .g4-founder-editorial .g4-founder-sectionhead .g4-title{
   margin-top:22px!important;
-  font-size:clamp(31px,3.1vw,46px)!important;
-  line-height:1.48!important;
-  letter-spacing:-.018em!important;
+  font-family:var(--gov-serif)!important;
+  font-size:28px!important;
+  font-weight:500!important;
+  line-height:1.55!important;
+  letter-spacing:0!important;
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-rule{
@@ -58,8 +60,8 @@
   max-width:none!important;
   margin:0!important;
   padding:0 0 30px!important;
-  font-size:18px!important;
-  line-height:2.05!important;
+  font-size:17px!important;
+  line-height:1.9!important;
   color:var(--founder-muted)!important;
   text-indent:2em!important;
 }
@@ -82,9 +84,11 @@
 
 #root .g4 .g4-founder-editorial .g4-founder-thesis-head .g4-title{
   max-width:760px;
-  font-size:clamp(34px,3.55vw,52px)!important;
-  line-height:1.42!important;
-  letter-spacing:-.022em!important;
+  font-family:var(--gov-serif)!important;
+  font-size:28px!important;
+  font-weight:500!important;
+  line-height:1.55!important;
+  letter-spacing:0!important;
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-quote{
@@ -93,8 +97,8 @@
   margin:8px 0 0!important;
   padding:32px 0 0 34px;
   border-top:1px solid var(--founder-rule);
-  font-size:19px!important;
-  line-height:2!important;
+  font-size:17px!important;
+  line-height:1.95!important;
   color:#51483f!important;
 }
 
@@ -115,7 +119,7 @@
 #root .g4 .g4-founder-editorial .g4-founder-thesis-copy .g4-lead{
   max-width:none!important;
   font-size:17px!important;
-  line-height:2!important;
+  line-height:1.9!important;
   color:#5f574e!important;
 }
 
@@ -162,14 +166,14 @@
 
 #root .g4 .g4-founder-editorial .g4-founder-domain h3{
   margin:28px 0 0!important;
-  font:500 22px/1.55 "Noto Serif TC",Georgia,serif!important;
+  font:500 22px/1.55 var(--gov-serif)!important;
   color:var(--founder-ink)!important;
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-domain p{
   margin:16px 0 0!important;
-  font-size:15px!important;
-  line-height:1.95!important;
+  font-size:16px!important;
+  line-height:1.9!important;
   color:#6c6257!important;
 }
 
@@ -185,8 +189,11 @@
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-credentials-intro .g4-title{
-  font-size:clamp(30px,3vw,44px)!important;
-  line-height:1.45!important;
+  font-family:var(--gov-serif)!important;
+  font-size:28px!important;
+  font-weight:500!important;
+  line-height:1.55!important;
+  letter-spacing:0!important;
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-credentials-intro>.g4-lead{
@@ -195,7 +202,7 @@
   padding-left:28px;
   border-left:1px solid var(--founder-rule);
   font-size:17px!important;
-  line-height:2!important;
+  line-height:1.9!important;
   color:#655c52!important;
   text-indent:2em!important;
 }
@@ -227,14 +234,15 @@
   margin:30px 0 0!important;
   padding-bottom:22px;
   border-bottom:1px solid rgba(201,173,130,.5);
-  font:500 23px/1.5 "Noto Serif TC",Georgia,serif!important;
+  font:500 22px/1.55 var(--gov-serif)!important;
   color:#2c271f!important;
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-credential__body{
   margin-top:22px;
-  font-size:15px;
-  line-height:2;
+  font-family:var(--gov-serif);
+  font-size:16px;
+  line-height:1.9;
   color:#675e54;
 }
 
@@ -251,7 +259,18 @@
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-record__head .g4-title{
-  font-size:clamp(31px,3vw,44px)!important;
+  font-family:var(--gov-serif)!important;
+  font-size:28px!important;
+  font-weight:500!important;
+  line-height:1.55!important;
+  letter-spacing:0!important;
+}
+
+/* Match STT's distinct current-position heading without enlarging publications. */
+#root .g4 .g4-founder-editorial .g4-founder-section--record .g4-founder-record__head .g4-title{
+  font-size:clamp(34px,3.8vw,52px)!important;
+  font-weight:400!important;
+  line-height:1.43!important;
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-record-list{
@@ -268,14 +287,17 @@
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-record-row b{
-  font:500 11px/1.8 Georgia,serif;
-  letter-spacing:.12em;
+  font:400 14px/1.9 Georgia,"Times New Roman",serif;
+  letter-spacing:0;
   color:#835c2e;
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-record-row div{
-  font-size:16px;
-  line-height:1.85;
+  font-family:var(--gov-serif);
+  font-size:17px;
+  font-weight:400;
+  line-height:1.9;
+  letter-spacing:0;
   color:#4f473f;
 }
 
@@ -285,7 +307,8 @@
   padding-left:22px;
   border-left:1px solid #c9ad82;
   text-indent:0!important;
-  font-size:14px!important;
+  font-size:17px!important;
+  line-height:2!important;
   color:#766d62!important;
 }
 
@@ -298,13 +321,13 @@
 
 #root .g4 .g4-founder-editorial .g4-founder-boundary-note h3{
   margin:0!important;
-  font:500 20px/1.55 "Noto Serif TC",Georgia,serif!important;
+  font:500 22px/1.55 var(--gov-serif)!important;
 }
 
 #root .g4 .g4-founder-editorial .g4-founder-boundary-note p{
   margin:12px 0 0!important;
-  font-size:15px!important;
-  line-height:1.95!important;
+  font-size:16px!important;
+  line-height:1.9!important;
   color:#675e54!important;
 }
 
@@ -349,16 +372,27 @@
     padding:28px 24px 30px!important;
   }
   #root .g4 .g4-founder-editorial .g4-founder-prose .g4-lead{
-    font-size:16px!important;
     padding-bottom:24px!important;
   }
   #root .g4 .g4-founder-editorial .g4-founder-quote{
     padding-left:26px;
-    font-size:16px!important;
   }
   #root .g4 .g4-founder-editorial .g4-founder-record-row{
     grid-template-columns:42px minmax(0,1fr);
     gap:14px;
+  }
+}
+
+/* Text follows STT's 560px breakpoint; the existing 640px layout is retained. */
+@media(max-width:560px){
+  #root .g4 .g4-founder-editorial :is(.g4-founder-sectionhead,.g4-founder-thesis-head,.g4-founder-credentials-intro,.g4-founder-record__head) .g4-title{
+    font-size:24px!important;
+  }
+  #root .g4 .g4-founder-editorial .g4-founder-prose .g4-lead,
+  #root .g4 .g4-founder-editorial .g4-founder-thesis-copy .g4-lead,
+  #root .g4 .g4-founder-editorial .g4-founder-credentials-intro>.g4-lead,
+  #root .g4 .g4-founder-editorial .g4-founder-quote{
+    font-size:16px!important;
   }
 }
 

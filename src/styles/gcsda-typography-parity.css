@@ -1,0 +1,73 @@
+/* STT's established text hierarchy, applied to the association's own content.
+   Hero geometry, identity, images, footer and navigation structure stay separate. */
+#root .g4 main .gcsda-hero.cis-hero:not(.cis-profile-parity) .cis-title {
+  font-family: var(--cis-serif) !important;
+}
+
+#root .g4 .g4-row b {
+  font-family: var(--gov-serif) !important;
+}
+
+/* Home section cards and links correspond to STT's home output cards/buttons. */
+#root .g4 main:has(.gcsda-hero--home) .g4-value h2 {
+  font-family: var(--gov-serif) !important;
+  font-size: 22px !important;
+  font-weight: 500 !important;
+  line-height: 1.55 !important;
+}
+
+#root .g4 main:has(.gcsda-hero--home) :is(.g4-value,.g4-card) p {
+  font-size: 17px !important;
+  line-height: 1.95 !important;
+}
+
+#root .g4 main:has(.gcsda-hero--home) .g4-actions > a {
+  font-family: var(--gov-serif) !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  line-height: 1.95 !important;
+  letter-spacing: .03em !important;
+}
+
+#root .g4 main .g4-line-entry .g4-line-boundary {
+  font-size: 14px !important;
+  line-height: 1.9 !important;
+}
+
+/* Formal paragraphs follow the same language-specific reading rules as STT.
+   Headings, cards, hero leads, quotations and controls are not paragraphs. */
+#root .g4 main {
+  --gcsda-prose-indent: 2em;
+  --gcsda-prose-justify: auto;
+  --gcsda-prose-hyphens: manual;
+}
+
+#root .g4.g4-en main {
+  --gcsda-prose-indent: 0;
+  --gcsda-prose-justify: inter-word;
+  --gcsda-prose-hyphens: auto;
+}
+
+#root .g4 main :is(.g4-lead,.g4-note > p) {
+  text-indent: var(--gcsda-prose-indent) !important;
+  text-align: justify !important;
+  text-align-last: start !important;
+  text-justify: var(--gcsda-prose-justify) !important;
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
+  line-break: strict;
+  hyphens: var(--gcsda-prose-hyphens);
+  white-space: normal;
+  text-wrap: wrap;
+  letter-spacing: normal !important;
+  line-height: 1.9 !important;
+  margin-inline: 0 !important;
+  margin-block: 0 1em !important;
+}
+
+@media (max-width: 560px) {
+  #root .g4 main:has(.gcsda-hero--home) :is(.g4-value,.g4-card) p {
+    font-size: 16px !important;
+    line-height: 1.9 !important;
+  }
+}

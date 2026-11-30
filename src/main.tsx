@@ -12,6 +12,7 @@ import "./styles/gcsda-header-refinement.css";
 import "./styles/institutional-layout.css";
 
 import "./styles/portrait-closing.css";
+import "./styles/gcsda-typography-parity.css";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
