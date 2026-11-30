@@ -55,10 +55,9 @@ export function PublicationOverview() {
 function PublicationTitle({ title, level }: { title: string; level: "h1" | "h2" }) {
   const Heading = level;
   const [mainTitle, subtitle] = title.split("｜");
-  if (!subtitle) return <Heading>{title}</Heading>;
-  return <Heading className="stt-publication-title" aria-label={title} lang="zh-Hant" translate="no">
+  return <Heading className={"stt-publication-title" + (subtitle ? "" : " stt-publication-title--single")} aria-label={subtitle ? title : undefined} lang={subtitle ? "zh-Hant" : undefined} translate={subtitle ? "no" : undefined}>
     <span className="stt-publication-title__main">{mainTitle.trim()}</span>
-    <span className="stt-publication-title__subtitle">{subtitle}</span>
+    {subtitle && <span className="stt-publication-title__subtitle">{subtitle}</span>}
   </Heading>;
 }
 
