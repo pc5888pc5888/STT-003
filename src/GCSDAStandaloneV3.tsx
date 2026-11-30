@@ -165,8 +165,8 @@ const founderPositions = [
 
 const founderSelectedPublications = [
   "內在法遵 Internal Compliance｜為你的內心，打造一座不可侵犯的至聖所",
-  "內在法遵 AI Governance｜為你的判斷，守住最後不可外包的決定權",
-  "內在法遵 Family Governance｜為你的家族，留下比財富更能穿越世代的秩序",
+  "內在法遵 AI Governance｜為你的未來，建立人機共治的憲制秩序",
+  "內在法遵 Family Governance ｜為你的家族，留下比財富更能穿越世代的秩序",
   "2026 永續家族治理實務錄",
   "臺灣企業接班人的佈局規劃與傳承家族價值",
 ] as const;
