@@ -258,7 +258,9 @@ function Shell({children}:{children:ReactNode}){
     meta.content=pageDescriptions[loc.pathname]||"中華企業策略永續發展學會官方網站。";
     applyGcsdaMetadata(loc.pathname);
     setOpen(false);
-    if (loc.hash === "#site-footer") {
+    if (loc.pathname === "/membership" && loc.hash === "#membership-rules") {
+      return scrollToMembershipRules();
+    } else if (loc.hash === "#site-footer") {
       document.getElementById("site-footer")?.scrollIntoView({ behavior: "instant" });
     } else {
       window.scrollTo({top:0,behavior:"auto"});
@@ -429,6 +431,49 @@ function Governance(){return <div className="g4-page"><PageHead eyebrow="INSTITU
 
 function Council(){return <div className="g4-page"><PageHead eyebrow="STRATEGIC GOVERNANCE COUNCIL" title="跨域專業，不等於權責混同。" lead="策略治理聯席會以議題為中心，連結法律、會計、策略、產業與學術專業，在各自責任邊界內形成交流、研究與治理實務的共同語言。"/><section className="g4-section"><div className="g4-wrap"><div className="g4-grid">{[["01","議題導向","從企業治理、策略、法遵、永續與其他正式議題出發，不以固定專家名單製造全能顧問印象。"],["02","專業邊界","不同專業者只在其資格、經驗與責任範圍內提供意見；必要時由具正式資格者承接專業工作。"],["03","紀錄與成果","正式講座、交流紀錄或研究成果完成後再公開，不以尚未發生的合作或研究裝飾網站。"]].map(x=><div className="g4-card" key={x[0]}><span>{x[0]}</span><h2>{x[1]}</h2><p>{x[2]}</p></div>)}</div><div className="g4-council-evidence" id="council-members"><div className="g4-kicker">COUNCIL COMMUNITY</div><h2 className="g4-title">策略治理聯席會成員</h2><p className="g4-lead">聯席會以跨域專業交流為核心；不同專業者仍在各自資格、職權與責任邊界內參與討論與協作。</p><figure className="g4-council-photo"><img data-gcsda-council-photo src={GCSDA_COUNCIL_PHOTO_SRC} alt="策略治理聯席會成員團體照；下方依照片由左至右列出人物姓名與職銜" width="1672" height="941" loading="eager" decoding="async"/><figcaption>策略治理聯席會成員團體照，人物辨識依照片由左至右列示如下。（學會提供）</figcaption></figure><div className="g4-kicker" style={{marginTop:34}}>PHOTO IDENTIFICATION · LEFT TO RIGHT</div><h3 className="g4-title" style={{fontSize:"clamp(26px,3vw,36px)"}}>照片人物辨識｜由左至右</h3><div className="g4-directory" data-council-photo-identification>{councilPhotoMembers.map(([n,name,role,title])=><div className="g4-person" key={n}><small>{n} · {role}</small><h3>{name}</h3><p>{title}</p></div>)}</div></div><div className="g4-note"><h2>制度界線</h2><p>策略治理聯席會屬學會之專業協作／交流機制；除非正式章程或會員大會／理事會決議另有明文，不取代會員大會、理事會或監事會之法定職權。</p></div></div></section></div>}
 
+// Keep the existing page intact. Only an explicit membership-rules link scrolls here.
+function scrollToMembershipRules(){
+  const section=document.getElementById("membership-rules");
+  if(!section)return;
+  const target=section.querySelector<HTMLElement>(".g4-wrap")||section;
+  let stopped=false;
+  let frame=0;
+  const align=()=>{
+    if(stopped)return;
+    cancelAnimationFrame(frame);
+    frame=requestAnimationFrame(()=>{
+      if(stopped||!target.isConnected)return;
+      const header=document.querySelector<HTMLElement>(".g4-head");
+      const top=window.scrollY+target.getBoundingClientRect().top-(header?.getBoundingClientRect().height||0)-20;
+      window.scrollTo({top:Math.max(0,top),behavior:"instant"});
+    });
+  };
+  // The existing form resolves asynchronously and can move the section below it.
+  const observer=new ResizeObserver(align);
+  const main=document.getElementById("main-content");
+  if(main)observer.observe(main);
+  const stop=()=>{
+    if(stopped)return;
+    stopped=true;
+    cancelAnimationFrame(frame);
+    observer.disconnect();
+    window.removeEventListener("wheel",stop);
+    window.removeEventListener("touchstart",stop);
+    window.removeEventListener("pointerdown",stop);
+    window.removeEventListener("keydown",stop);
+    window.removeEventListener("load",align,true);
+  };
+  window.addEventListener("wheel",stop,{passive:true});
+  window.addEventListener("touchstart",stop,{passive:true});
+  window.addEventListener("pointerdown",stop,{passive:true});
+  window.addEventListener("keydown",stop);
+  window.addEventListener("load",align,true);
+  document.fonts.ready.then(align);
+  align();
+  const timer=window.setTimeout(stop,8000);
+  return()=>{window.clearTimeout(timer);stop();};
+}
+
 function Membership(){
   const loc=useLocation();
   const formRef=useRef<HTMLFormElement>(null);
@@ -583,7 +628,7 @@ function Membership(){
       </div>
     </section>
 
-    <section className="g4-section soft"><div className="g4-wrap"><div className="g4-kicker">MEMBERSHIP FRAMEWORK</div><h2 className="g4-title">會員制度</h2><div className="g4-grid">{[["個人會員","年滿二十五歲、贊同宗旨，依章程完成申請與審查。","入會費 NT$2,000｜常年會費 NT$2,000"],["榮譽會員","由學會依章程與正式程序邀請之公私立機構、團體或個人。","資格與權利義務以章程為準"],["贊助會員","贊同宗旨且對學會無償捐贈之個人、機構或團體。","資格與權利義務以章程為準"]].map((x,i)=><div className="g4-card" key={x[0]}><span>0{i+1}</span><h3>{x[0]}</h3><p>{x[1]}</p><p style={{color:"#835c2e"}}>{x[2]}</p></div>)}</div></div></section>
+    <section id="membership-rules" className="g4-section soft"><div className="g4-wrap"><div className="g4-kicker">MEMBERSHIP FRAMEWORK</div><h2 className="g4-title">會員制度</h2><div className="g4-grid">{[["個人會員","年滿二十五歲、贊同宗旨，依章程完成申請與審查。","入會費 NT$2,000｜常年會費 NT$2,000"],["榮譽會員","由學會依章程與正式程序邀請之公私立機構、團體或個人。","資格與權利義務以章程為準"],["贊助會員","贊同宗旨且對學會無償捐贈之個人、機構或團體。","資格與權利義務以章程為準"]].map((x,i)=><div className="g4-card" key={x[0]}><span>0{i+1}</span><h3>{x[0]}</h3><p>{x[1]}</p><p style={{color:"#835c2e"}}>{x[2]}</p></div>)}</div></div></section>
   </div>;
 }
 
