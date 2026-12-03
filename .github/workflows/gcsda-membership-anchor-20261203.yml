@@ -1,0 +1,100 @@
+name: GCSDA membership anchor repair 20261203
+on:
+  push:
+    branches: [gcsda-release-20261005]
+    paths: [.github/workflows/gcsda-membership-anchor-20261203.yml]
+permissions:
+  contents: write
+concurrency:
+  group: gcsda-membership-anchor-20261203
+  cancel-in-progress: false
+jobs:
+  repair:
+    if: github.repository == 'pc5888pc5888/STT-003'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: gcsda-release-20261005
+      - name: Add membership anchor without changing the application or other routes
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          p = Path('src/GCSDAStandaloneV3.tsx')
+          raw = p.read_bytes()
+          expected = '55e894381d6fab06563f4bf4ae16a3fb52e2fde1'
+          actual = hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
+          assert actual == expected, 'Source changed; stop instead of overwriting other work'
+          s = raw.decode()
+          old = '    if (loc.hash === "#site-footer") {'
+          new = '    if (loc.pathname === "/membership" && loc.hash === "#membership-rules") {\n      return scrollToMembershipRules();\n    } else if (loc.hash === "#site-footer") {'
+          assert s.count(old) == 1
+          s = s.replace(old, new, 1)
+          old = '<section className="g4-section soft"><div className="g4-wrap"><div className="g4-kicker">MEMBERSHIP FRAMEWORK</div>'
+          new = '<section id="membership-rules" className="g4-section soft"><div className="g4-wrap"><div className="g4-kicker">MEMBERSHIP FRAMEWORK</div>'
+          assert s.count(old) == 1
+          s = s.replace(old, new, 1)
+          helper = '''// Keep the existing page intact. Only an explicit membership-rules link scrolls here.
+          function scrollToMembershipRules(){
+            const section=document.getElementById("membership-rules");
+            if(!section)return;
+            const target=section.querySelector<HTMLElement>(".g4-wrap")||section;
+            let stopped=false;
+            let frame=0;
+            const align=()=>{
+              if(stopped)return;
+              cancelAnimationFrame(frame);
+              frame=requestAnimationFrame(()=>{
+                if(stopped||!target.isConnected)return;
+                const header=document.querySelector<HTMLElement>(".g4-head");
+                const top=window.scrollY+target.getBoundingClientRect().top-(header?.getBoundingClientRect().height||0)-20;
+                window.scrollTo({top:Math.max(0,top),behavior:"instant"});
+              });
+            };
+            // The existing form resolves asynchronously and can move the section below it.
+            const observer=new ResizeObserver(align);
+            const main=document.getElementById("main-content");
+            if(main)observer.observe(main);
+            const stop=()=>{
+              if(stopped)return;
+              stopped=true;
+              cancelAnimationFrame(frame);
+              observer.disconnect();
+              window.removeEventListener("wheel",stop);
+              window.removeEventListener("touchstart",stop);
+              window.removeEventListener("pointerdown",stop);
+              window.removeEventListener("keydown",stop);
+              window.removeEventListener("load",align,true);
+            };
+            window.addEventListener("wheel",stop,{passive:true});
+            window.addEventListener("touchstart",stop,{passive:true});
+            window.addEventListener("pointerdown",stop,{passive:true});
+            window.addEventListener("keydown",stop);
+            window.addEventListener("load",align,true);
+            document.fonts.ready.then(align);
+            align();
+            const timer=window.setTimeout(stop,8000);
+            return()=>{window.clearTimeout(timer);stop();};
+          }
+
+          '''
+          assert s.count('function Membership(){') == 1
+          s = s.replace('function Membership(){', helper + 'function Membership(){', 1)
+          p.write_text(s)
+          assert s.count('id="membership-rules"') == 1
+          print('PASS: exact source matched; one section ID and scoped scroll behavior added')
+          PY
+      - name: Validate production build
+        run: |
+          npm ci --ignore-scripts
+          npm run build
+      - name: Commit only the verified website source
+        run: |
+          git diff --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/GCSDAStandaloneV3.tsx
+          git commit -m 'Fix GCSDA membership-rules deep link without changing application flow'
+          git push origin HEAD:gcsda-release-20261005
+          echo "REPAIR_COMMIT=$(git rev-parse HEAD)"
