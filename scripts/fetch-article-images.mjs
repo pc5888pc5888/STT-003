@@ -9,12 +9,14 @@ let cursor = 0, downloaded = 0, cached = 0;
 async function worker() {
   while (cursor < manifest.length) {
     const item = manifest[cursor++];
-    if (!/^\/article-images\/[a-f0-9]+\.(?:png|jpg|jpeg|webp)$/i.test(item.path)) throw new Error('Invalid image path');
-    const url = new URL(item.sourceUrl);
-    if (url.protocol !== 'https:' || !['chuyi-mmedia.s3.ap-southeast-1.amazonaws.com', 'stt-003.vercel.app', 'uploads.posu.tw'].includes(url.hostname)) throw new Error('Unexpected original image host');
+    const originalLocalCover = /^\/article-images\/legal-ai-20261214-(0[1-9]|1[0-2])\.webp$/i.test(item.path);
+    if (!originalLocalCover && !/^\/article-images\/[a-f0-9]+\.(?:png|jpg|jpeg|webp)$/i.test(item.path)) throw new Error('Invalid image path');
     const target = path.join('public', item.path);
     const existing = await fs.readFile(target).catch(() => null);
     if (existing && valid(existing, item)) { cached++; continue; }
+    if (originalLocalCover) throw new Error('Original user-uploaded image missing or modified: ' + item.path);
+    const url = new URL(item.sourceUrl);
+    if (url.protocol !== 'https:' || !['chuyi-mmedia.s3.ap-southeast-1.amazonaws.com', 'stt-003.vercel.app', 'uploads.posu.tw'].includes(url.hostname)) throw new Error('Unexpected original image host');
     let bytes;
     for (let attempt = 0; attempt < 3; attempt++) {
       try {
