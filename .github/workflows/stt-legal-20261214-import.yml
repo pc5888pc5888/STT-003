@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - stt-legal-ai-12-20261214.zip
+      - .github/workflows/stt-legal-20261214-import.yml
   workflow_dispatch:
 
 permissions:
@@ -53,7 +54,7 @@ jobs:
           git add public/data/article-index.json
           git add public/data/article-assets.json
           git add public/data/articles/legal-ai-20261214-*.json
-          git add public/article-images/legal-ai-20261214-*.webp
+          git add -f public/article-images/legal-ai-20261214-*.webp
           git add src/data/articleReadingRules.json
           git add scripts/validate-article-archive.mjs
           git add scripts/fetch-article-images.mjs
