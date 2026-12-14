@@ -11,7 +11,7 @@ import { normalizeArticleParagraphIndentation } from '../data/articleTypography'
 export function ArticleContent({ article: source }: { article: ArticleDocument }) {
   const article = articleReadingView(source);
   const intro = article.intro!;
-  const artwork = source.id.startsWith('legal-ai-20261214-') ? undefined : COLUMN_ARTWORK[article.series as keyof typeof COLUMN_ARTWORK];
+  const artwork = COLUMN_ARTWORK[article.series as keyof typeof COLUMN_ARTWORK];
   const series = SERIES.find(item => item.key === article.series);
   const isSttPublication = article.sourceRelation === 'stt';
   const related = ARTICLE_INDEX.filter(item => item.series === article.series && item.id !== article.id).slice(0, 3);
