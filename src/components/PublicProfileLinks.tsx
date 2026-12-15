@@ -5,6 +5,7 @@ import "./public-profile-links.css";
 const profiles = {
   vocus: "https://vocus.cc/salon/STTGovernance",
   linkedin: "https://www.linkedin.com/in/stt-governance/",
+  lineToday: "https://liff.line.me/1454987169-1WAXAP3K/v3/user/UZGV6KM4?utm_source=copyshare",
 };
 
 const navigationLabels = {
@@ -25,6 +26,7 @@ export function PublicProfileAnchors() {
   const names = language === "zh" ? undefined : translations[language];
   const salon = names?.["STT 方格子沙龍"] ?? "STT 方格子沙龍";
   const profile = names?.["莊鈞翔博士的 LinkedIn"] ?? "莊鈞翔博士的 LinkedIn";
+  const newsletter = names?.["LINE TODAY｜策略智庫電子報"] ?? "LINE TODAY｜策略智庫電子報";
 
   return (
     <>
@@ -33,6 +35,9 @@ export function PublicProfileAnchors() {
       </a>
       <a data-stt-no-translate="true" href={profiles.linkedin} target="_blank" rel="noopener noreferrer">
         {profile} <span aria-hidden="true">↗</span>
+      </a>
+      <a data-stt-no-translate="true" href={profiles.lineToday} target="_blank" rel="noopener noreferrer">
+        {newsletter} <span aria-hidden="true">↗</span>
       </a>
     </>
   );
