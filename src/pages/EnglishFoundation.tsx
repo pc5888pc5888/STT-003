@@ -6,7 +6,7 @@ import { FormEvent, useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation, useSearchParams } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import UnifiedTitleHero from "../components/UnifiedTitleHero";
-import { STT_OFFICIAL_LOGO_SRC, STT_LOGO_ALT, STT_MASTHEAD_SRCSET } from "../sttLogo";
+import AdaptiveBrand from "../components/AdaptiveBrand";
 import { applyGovernedMetadata } from "../seo";
 
 const STT_LINE_ADD_FRIEND_URL = "https://line.me/R/ti/p/%40783xkknh";
@@ -38,7 +38,7 @@ export function EnglishShell({ children }: { children: ReactNode }) {
       <header className="stt-g0-header">
         <div className="stt-g0-header__inner">
           <Link to="/en" className="stt-g0-brand" aria-label="STT Governance English home">
-            <img src={STT_OFFICIAL_LOGO_SRC} srcSet={STT_MASTHEAD_SRCSET} sizes="338px" alt={STT_LOGO_ALT} width={7680} height={1897} decoding="sync" fetchPriority="high" />
+            <AdaptiveBrand locale="en" />
           </Link>
           <nav className="stt-g0-desktop-nav" aria-label="Primary navigation">
             {EN_NAVIGATION.map((item) => (
@@ -77,7 +77,7 @@ export function EnglishShell({ children }: { children: ReactNode }) {
       </header>
       <main id="main-content" tabIndex={-1} className="stt-g0-main">{children}</main>
       <InstitutionalFooter
-        name="STT Governance｜策略智庫智慧治理"
+        name="STT Governance"
         description="Governance Judgment & Institutional Design"
         navigationLabel="Footer navigation"
         utilitiesLabel="Site information"
