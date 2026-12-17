@@ -6,7 +6,7 @@ import { FormEvent, useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation, useSearchParams } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import UnifiedTitleHero from "../components/UnifiedTitleHero";
-import { STT_OFFICIAL_LOGO_SRC, STT_LOGO_ALT, STT_MASTHEAD_SRCSET } from "../sttLogo";
+import AdaptiveBrand from "../components/AdaptiveBrand";
 import { applyGovernedMetadata } from "../seo";
 
 const STT_LINE_ADD_FRIEND_URL = "https://line.me/R/ti/p/%40783xkknh";
@@ -37,7 +37,7 @@ export function JapaneseShell({children}:{children:ReactNode}){
     <header className="stt-g0-header">
       <div className="stt-g0-header__inner">
         <Link to="/ja" className="stt-g0-brand" aria-label="STT Governance 日本語版ホーム">
-          <img src={STT_OFFICIAL_LOGO_SRC} srcSet={STT_MASTHEAD_SRCSET} sizes="338px" alt={STT_LOGO_ALT} width={7680} height={1897} decoding="sync" fetchPriority="high" />
+          <AdaptiveBrand locale="ja" />
         </Link>
         <nav className="stt-g0-desktop-nav" aria-label="メインナビゲーション">
           {JA_NAVIGATION.map(item=><NavLink key={item.path} to={item.path} reloadDocument={item.path==="/humanistic-interview/"} className={({isActive})=>`stt-g0-nav-link${isActive?" is-active":""}`}>{item.label}</NavLink>)}
@@ -70,7 +70,7 @@ export function JapaneseShell({children}:{children:ReactNode}){
     <main id="main-content" tabIndex={-1} className="stt-g0-main">{children}</main>
 
     <InstitutionalFooter
-        name="STT Governance｜策略智庫智慧治理"
+        name="STT Governance"
         description="ガバナンス判断と制度設計"
         navigationLabel="フッターナビゲーション"
         utilitiesLabel="サイト情報"

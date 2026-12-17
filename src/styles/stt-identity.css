@@ -242,3 +242,21 @@
   --nav-gold-deep:var(--news-copper);
   --nav-line:var(--news-gold);
 }
+
+/* Keep the entire masthead within the sticky header, including its top edge. */
+#root .stt-g0-shell .stt-g0-header .stt-g0-brand {align-self:center!important;min-height:0!important;max-height:calc(var(--stt-header-height) - 16px)!important;}
+#root .stt-g0-shell .stt-g0-header .stt-g0-brand img {width:auto!important;max-width:100%!important;height:auto!important;max-height:calc(var(--stt-header-height) - 16px)!important;object-fit:contain!important;}
+
+/* Adaptive institutional identity: original mark, live localized text. */
+#root .stt-adaptive-brand{display:flex;align-items:center;gap:12px;min-width:0;width:100%;color:#0B2345;}
+#root .stt-g0-shell .stt-g0-header .stt-g0-brand .stt-adaptive-brand img{width:42px!important;height:auto!important;max-height:56px!important;flex:0 0 42px;}
+#root .stt-adaptive-brand__text{display:flex;flex-direction:column;min-width:0;gap:3px;line-height:1.2;}
+#root .stt-adaptive-brand__text strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(20px,2vw,29px);font-weight:600;white-space:nowrap;}
+#root .stt-adaptive-brand__text small{font-size:clamp(9px,1vw,12px);color:#965632;white-space:normal;overflow-wrap:anywhere;}
+@media(max-width:620px){#root .stt-adaptive-brand{gap:8px;}#root .stt-g0-shell .stt-g0-header .stt-g0-brand .stt-adaptive-brand img{width:30px!important;flex-basis:30px;}#root .stt-adaptive-brand__text strong{font-size:20px;}}
+/* Distinguish editorial, knowledge and institutional content without replacing artwork. */
+#root .stt-publication-overview .stt-library-path{border-top:3px solid #D7B27F;}
+#root .stt-publication-overview .stt-library-path:nth-child(2){border-top-color:#965632;}
+#root .stt-publication-overview .stt-library-path:nth-child(3){border-top-color:#0B2345;}
+#root .stt-g3-ai-boundary{border-top:2px solid #D7B27F;}
+#root .stt-publications-intro{border-top:2px solid #965632;}
