@@ -155,6 +155,16 @@ export function PublicShell({ children }: ShellProps) {
       </header>
       <PageTranslationStatus />
       <main id="main-content" tabIndex={-1} className="stt-g0-main">{children}</main>
+      {location.pathname === "/columns/news" && (
+        <aside aria-label="STT Governance NEWS" style={{maxWidth:1100,width:"calc(100% - 40px)",margin:"40px auto",padding:0}}>
+          <img src="/identity/20261217/stt-news.png" alt="STT Governance NEWS｜策略智庫電子報｜策略智庫智慧治理" width={1536} height={512} loading="lazy" style={{display:"block",width:"100%",height:"auto",objectFit:"contain"}} />
+        </aside>
+      )}
+      {location.pathname === "/about" && (
+        <aside aria-label="STT Governance 品牌識別" style={{maxWidth:900,width:"calc(100% - 40px)",margin:"40px auto",padding:0}}>
+          <img src="/identity/20261217/stt-social.png" alt="STT Governance NEWS｜策略智庫電子報｜策略智庫智慧治理" width={1200} height={630} loading="lazy" style={{display:"block",width:"100%",height:"auto",objectFit:"contain"}} />
+        </aside>
+      )}
       <InstitutionalFooter
         name="STT Governance｜策略智庫智慧治理"
         description="治理判讀與制度設計"
