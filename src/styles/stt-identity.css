@@ -242,3 +242,7 @@
   --nav-gold-deep:var(--news-copper);
   --nav-line:var(--news-gold);
 }
+
+/* Keep the entire masthead within the sticky header, including its top edge. */
+#root .stt-g0-shell .stt-g0-header .stt-g0-brand {align-self:center!important;min-height:0!important;max-height:calc(var(--stt-header-height) - 16px)!important;}
+#root .stt-g0-shell .stt-g0-header .stt-g0-brand img {width:auto!important;max-width:100%!important;height:auto!important;max-height:calc(var(--stt-header-height) - 16px)!important;object-fit:contain!important;}
