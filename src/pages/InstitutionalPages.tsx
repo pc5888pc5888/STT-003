@@ -66,14 +66,15 @@ export function EricPage(){
     <UnifiedTitleHero
       kicker=""
       title="創辦人暨執行長｜莊鈞翔博士"
-      subtitle="STT Governance 創辦人暨執行長"
+      subtitle="Corporate Governance Strategist & GRC Architect｜企業治理策略家暨治理、風險與法遵制度設計專家"
       image="/visual-approved/portrait-stt-20261102-hd.webp"
       imageFit="contain"
       imagePosition="right bottom"
       id="eric-title"
     />
 
-    <Section kicker="ABOUT ERIC" title="制度設計與重大決策判讀">
+    <Section kicker="ABOUT ERIC" title="以治理理解企業，以制度承接決策，以技術延伸治理能力。">
+      <p>莊鈞翔博士以企業策略與法商整合為基礎，從企業策略、法律制度、組織權責、家族傳承及人工智慧等面向進行整合性治理判讀，將重大決策轉化為可執行、可監督、可追溯的制度安排。</p>
       <p className="stt-eric-quote"><strong>「AI 負責判斷之效率，人類重構決策之價值。」—— 莊鈞翔博士</strong></p>
       <p style={{marginTop:18}}>真正困難的決策，往往不是因為資訊不足，而是問題、證據、權力、責任與後果同時交錯，卻沒有人先把它們放回正確的位置。</p>
       <p style={{marginTop:18}}>莊鈞翔博士為 STT Governance 創辦人暨執行長，長期深耕企業治理、策略判讀、法遵風險、組織決策、家族治理與數位治理。以公司治理策略與內部合規架構的雙重視角，他所處理的核心，不是替決策者增加更多意見，而是在重大事情進入不可逆結果之前，先釐清真正的問題、證據基礎、權力來源、責任歸屬、可行選項與不可承擔風險，再建立可執行、可追溯並能承擔後果的治理結構。</p>
@@ -99,11 +100,13 @@ export function EricPage(){
 
     <Section kicker="AI GOVERNANCE & TECHNICAL PRACTICE" title="技術可以擴張，決策主權不能外包">
       <p><strong>策略智庫智慧治理 STT Governance</strong>深度導入前沿科技，全面賦能文獻研究、跨版本比對與幕僚分析。</p>
-      <p style={{marginTop:18}}><strong>莊鈞翔博士</strong>對 AI 的技術實踐已超越一般工具應用，他將核心研究聚焦於企業級模型整合、智能代理（Agentic AI）與自動化工作流之動態治理架構；目前，莊博士已實質推進並完成 <strong>21 項 Anthropic AI / Claude 核心技術學程</strong>，並取得 <strong>Google Gemini 專家資格</strong>。</p>
+      <p style={{marginTop:18}}><strong>莊鈞翔博士</strong>對 AI 的技術實踐已超越一般工具應用，他將核心研究聚焦於企業級模型整合、智能代理（Agentic AI）與自動化工作流之動態治理架構；目前，莊博士已實質推進並完成 <strong>27 項 Anthropic／Claude Academy 專業研修課程（截至 2026 年 12 月 17 日）</strong>，並取得 <strong>Google for Education｜Gemini Certified Educator 資格</strong>。</p>
       <p style={{marginTop:18}}>基於誠信揭露，所有技術實務、核心課程與認證成果，<strong>均依其客觀實質屬性分項獨立呈現如下：</strong></p>
+      <p>Claude Academy 研修屬課程完成徽章（Course Completion Badge），並非職業執照或獨立專業認證。</p>
       <div className="stt-inst-grid stt-eric-ai-grid">
-        <article><strong>Claude Technical Practice</strong><em className="stt-inst-card-subtitle">Claude 技術實務</em><p>涵蓋 Claude 101、Claude Platform 101、Claude Code 101、Claude Code in Action、Anthropic API、Amazon Bedrock、Google Vertex AI 與 Claude Cowork 等技術應用。</p></article>
-        <article><strong>AI Fluency & Education</strong><em className="stt-inst-card-subtitle">AI 素養與教育脈絡</em><p>涵蓋 AI Fluency Framework & Foundations、AI Capabilities & Limitations，以及面向 Builders、Educators、Students、K-12、Nonprofits 與 Small Businesses 等應用與教學脈絡。</p></article>
+        <article><strong>Enterprise AI Governance &amp; Human-Agent Collaboration</strong><em className="stt-inst-card-subtitle">企業級 AI 治理與人機協作</em><p>Deploying Claude Enterprise with confidence: The five decisions that shape your rollout｜Claude 企業級部署與五項關鍵導入決策（2026.12.16）；Building effective human-agent teams (beta)｜高效人機代理團隊建構（2026.12.17）；Introduction to evals｜AI 評估機制概論（2026.12.17）。</p><p>研修聚焦企業導入決策、組織權責配置、人工監督及 AI 輸出評估。</p></article>
+        <article><strong>Claude Technical Practice</strong><em className="stt-inst-card-subtitle">Claude 技術實務</em><p>涵蓋 Claude 101、Claude Platform 101、Claude Code 101、Claude Code in Action、Anthropic API、Amazon Bedrock、Google Vertex AI 與 Claude Cowork 等技術應用。Introduction to Claude Tag｜Claude Tag 應用概論（2026.12.16）；Tool use with the Messages API｜Messages API 工具調用實務（2026.12.17）。</p></article>
+        <article><strong>AI Fluency & Education</strong><em className="stt-inst-card-subtitle">AI 素養與教育脈絡</em><p>涵蓋 AI Fluency Framework & Foundations、AI Capabilities & Limitations，以及面向 Builders、Educators、Students、K-12、Nonprofits 與 Small Businesses 等應用與教學脈絡。AI Fluency for creative work｜創意工作與 AI 素養應用（2026.12.16）。</p></article>
         <article><strong>Agentic AI & Model Protocol</strong><em className="stt-inst-card-subtitle">智能代理與模型協定</em><p>涵蓋 Model Context Protocol (MCP)、MCP Advanced Topics、Agent Skills、Subagents 與多模型工作流治理。</p></article>
         <article><strong>Google for Education</strong><em className="stt-inst-card-subtitle">Google 教育應用認證</em><p>Gemini Certified Educator ｜ Gemini 教育應用專家資格。</p></article>
       </div>
