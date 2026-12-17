@@ -18,7 +18,7 @@ import GovernanceNavigator from "./pages/GovernanceNavigator";
 import Method from "./pages/Method";
 import Engagement from "./pages/Engagement";
 import { AboutPage, EricPage, InstitutionsPage, PrivacyPage, ProfessionalBoundaryPage } from "./pages/InstitutionalPages";
-import { STT_OFFICIAL_LOGO_SRC } from "./sttLogo";
+import { STT_OFFICIAL_LOGO_SRC, STT_LOGO_ALT } from "./sttLogo";
 import { applyGovernedMetadata } from "./seo";
 import { EnglishAbout, EnglishEngagement, EnglishHome, EnglishMethod, EnglishShell, EnglishStart } from "./pages/EnglishFoundation";
 import { JapaneseAbout, JapaneseEngagement, JapaneseHome, JapaneseMethod, JapaneseShell, JapaneseStart } from "./pages/JapaneseFoundation";
@@ -115,7 +115,7 @@ export function PublicShell({ children }: ShellProps) {
       <a className="site-skip-link" href="#main-content">跳至主要內容</a>
       <header className="stt-g0-header">
         <div className="stt-g0-header__inner">
-          <Link to="/" className="stt-g0-brand" aria-label="STT Governance｜策略智庫智慧治理 首頁"><img src={STT_OFFICIAL_LOGO_SRC} alt="STT Governance｜策略智庫智慧治理" /></Link>
+          <Link to="/" className="stt-g0-brand" aria-label="STT Governance｜策略智庫智慧治理 首頁"><img src={STT_OFFICIAL_LOGO_SRC} alt={STT_LOGO_ALT} width={7680} height={1897} decoding="async" fetchPriority="high" /></Link>
           <nav className="stt-g0-desktop-nav" aria-label="主要導覽">
             {PRIMARY_NAVIGATION.map((item) => (
               <NavLink key={item.path} to={item.path} reloadDocument={item.path === HUMANISTIC_INTERVIEW_URL}

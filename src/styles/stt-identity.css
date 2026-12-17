@@ -1,0 +1,244 @@
+/* 03 色彩字體版式系統 / 04 網站數位介面應用.
+   Scope the palette to STT. The artwork is a single transparent source. */
+#root .stt-g0-shell {
+  --news-navy:#0B2345;
+  --news-copper:#965632;
+  --news-gold:#D7B27F;
+  --news-brown:#5A321B;
+  --news-paper:#F8F6EF;
+  --cis-paper:var(--news-paper);
+  --cis-ink:var(--news-navy);
+  --cis-muted:var(--news-brown);
+  --cis-gold:var(--news-copper);
+  --cis-line:var(--news-gold);
+  --stt-g0-paper:var(--news-paper);
+  --stt-g0-ink:var(--news-navy);
+  --stt-g0-ink-2:var(--news-navy);
+  --stt-g0-muted:var(--news-brown);
+  --stt-g0-gold:var(--news-copper);
+  --stt-g0-gold-deep:var(--news-copper);
+  --stt-g0-line:var(--news-gold);
+  --font-serif:var(--gov-serif);
+  --font-sans:var(--gov-sans);
+  --stt-header-height:92px;
+  font-family:var(--gov-sans);
+  color:var(--news-navy);
+  background:var(--news-paper);
+}
+
+/* The original 7680 × 1897 masthead has its own clear space. */
+#root .stt-g0-shell .stt-g0-header .stt-g0-brand {
+  min-width:0!important;
+  height:auto!important;
+  overflow:visible;
+}
+#root .stt-g0-shell .stt-g0-header .stt-g0-brand img {
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+  background:transparent!important;
+  filter:none!important;
+  box-shadow:none!important;
+  opacity:1!important;
+  transform:none!important;
+}
+#root .stt-g0-shell .stt-g0-header .stt-g0-brand:focus-visible {
+  outline:2px solid var(--news-copper)!important;
+  outline-offset:2px;
+}
+#root .stt-g0-shell .stt-g0-header .stt-g0-nav-link {
+  font-family:var(--gov-sans)!important;
+  word-break:normal;
+  overflow-wrap:anywhere;
+  text-wrap:balance;
+}
+#root .stt-g0-shell .stt-g0-header .stt-g0-lang-cluster a {
+  font-family:var(--gov-sans);
+  min-height:40px;
+  display:inline-flex;
+  align-items:center;
+}
+#root .stt-g0-shell .stt-g0-header .stt-g0-header__inner>.stt-g0-primary-cta {
+  color:var(--news-navy)!important;
+  font-family:var(--gov-sans)!important;
+  font-weight:600!important;
+  letter-spacing:0!important;
+  background:var(--news-gold)!important;
+  border:1px solid var(--news-gold)!important;
+  box-shadow:none!important;
+}
+#root .stt-g0-shell .stt-g0-header .stt-g0-header__inner>.stt-g0-primary-cta:is(:hover,:focus-visible) {
+  color:white!important;
+  background:var(--news-copper)!important;
+  border-color:var(--news-copper)!important;
+}
+#root .stt-g0-shell .stt-g0-header .stt-g0-menu-button {
+  width:44px;
+  height:44px;
+  color:var(--news-navy);
+}
+@media (min-width:1121px) {
+  #root .stt-en-shell .stt-g0-header .stt-g0-desktop-nav {
+    grid-template-columns:1.04fr .95fr 1.2fr 1.24fr 1.06fr 1.02fr .74fr!important;
+  }
+  #root .stt-en-shell .stt-g0-header .stt-g0-nav-link {
+    padding-inline:3px!important;
+  }
+}
+@media (max-width:1120px) {
+  #root .stt-g0-shell { --stt-header-height:82px; }
+  #root .stt-g0-shell .stt-g0-header .stt-g0-header__inner {
+    min-height:82px!important;
+    height:82px!important;
+    grid-template-rows:auto!important;
+    grid-template-columns:minmax(0,1fr) auto!important;
+    padding-inline:clamp(12px,3.5vw,28px)!important;
+    gap:8px!important;
+  }
+  #root .stt-g0-shell .stt-g0-header .stt-g0-header__inner>.stt-g0-primary-cta {
+    display:none!important;
+  }
+  #root .stt-g0-shell .stt-g0-header .stt-g0-brand {
+    width:min(302px,100%)!important;
+    max-width:100%!important;
+  }
+  #root .stt-g0-shell .stt-g0-header .stt-g0-menu-button {
+    grid-column:2!important;
+    justify-self:end;
+  }
+  #root .stt-g0-shell .stt-g0-mobile-menu {
+    max-height:calc(100vh - 83px);
+    max-height:calc(100dvh - 83px);
+    overflow-y:auto;
+    overscroll-behavior:contain;
+  }
+}
+
+/* Use Noto Serif for editorial titles, Noto Sans for body and tertiary text.
+   Preserve the imported article markup, portraits and publication art. */
+#root .stt-g0-main :is(h1,h2):not(.stt-article-body *) {
+  color:var(--news-navy)!important;
+  font-family:var(--gov-serif)!important;
+}
+#root .stt-g0-main :is(h3,p,li,dd,dt,label,input,select,textarea):not(.stt-intact-hero *, .stt-eric-quote, .stt-archive-subtitle, [data-stt-prose-role="heading"]) {
+  font-family:var(--gov-sans)!important;
+}
+#root .stt-g0-main .stt-article-body :is(p,li,dd) :is(span,font,b,strong,i,em,a) {
+  font-family:inherit!important;
+}
+#root .stt-g0-main :is(.cis-title,.cis-title-line,.stt-library-heading h1,.stt-archive-heading h1,.research-hero h1) {
+  color:var(--news-navy)!important;
+}
+#root .stt-g0-main :is(.cis-kicker,.stt-library-kicker,.research-eyebrow,.research-section-kicker,.stt-archive-kicker) {
+  color:var(--news-copper)!important;
+  text-wrap:balance;
+}
+#root .stt-g0-main .cis-hero .cis-lead {color:var(--news-navy)!important}
+#root .stt-g0-main .cis-actions>a {
+  border-color:var(--news-copper);
+  border-radius:999px;
+  font-family:var(--gov-sans)!important;
+  color:var(--news-navy)!important;
+}
+#root .stt-g0-main .cis-actions>a.cis-primary {
+  background:var(--news-gold)!important;
+  color:var(--news-navy)!important;
+  border-color:var(--news-gold);
+}
+#root .stt-g0-main .cis-actions>a:is(:hover,:focus-visible) {
+  background:var(--news-copper)!important;
+  color:white!important;
+  border-color:var(--news-copper);
+}
+#root .stt-g0-main .stt-library {
+  --library-ink:var(--news-navy);
+  --library-muted:var(--news-brown);
+  --library-gold:var(--news-copper);
+  --library-line:var(--news-gold);
+  background-color:var(--news-paper);
+}
+#root .stt-g0-main .research-shell {
+  --research-ink:var(--news-navy);
+  --research-copy:var(--news-navy);
+  --research-gold:var(--news-copper);
+  --research-line:var(--news-gold);
+  background-color:var(--news-paper);
+}
+#root .stt-g0-main .stt-archive-breadcrumb {
+  max-width:960px;
+  margin-inline:auto;
+  margin-bottom:24px;
+}
+#root .stt-g0-main .stt-archive .stt-archive-copyright {
+  padding:22px 12px!important;
+  text-align:center!important;
+  background:var(--news-paper)!important;
+  border-block:1px solid var(--news-gold)!important;
+}
+#root .stt-g0-main .stt-archive .stt-archive-copyright p {
+  font-size:14px!important;
+  text-align:center!important;
+  text-wrap:balance;
+  color:var(--news-brown)!important;
+  margin:0!important;
+}
+#root .stt-g0-main .stt-g1-home {
+  --g1-paper:var(--news-paper);
+  --g1-ink:var(--news-navy);
+  --g1-muted:var(--news-brown);
+  --g1-gold:var(--news-copper);
+  --g1-gold-deep:var(--news-copper);
+  --g1-line:var(--news-gold);
+}
+#root .stt-g0-main .stt-g2-problems {
+  --g2-paper:var(--news-paper);
+  --g2-ink:var(--news-navy);
+  --g2-muted:var(--news-brown);
+  --g2-gold:var(--news-copper);
+  --g2-gold-deep:var(--news-copper);
+  --g2-line:var(--news-gold);
+}
+#root .stt-g0-main .stt-g3-method {
+  --g3-paper:var(--news-paper);
+  --g3-ink:var(--news-navy);
+  --g3-muted:var(--news-brown);
+  --g3-gold:var(--news-copper);
+  --g3-gold-deep:var(--news-copper);
+  --g3-line:var(--news-gold);
+}
+#root .stt-g0-main .stt-g4-engagement {
+  --g4-paper:var(--news-paper);
+  --g4-ink:var(--news-navy);
+  --g4-muted:var(--news-brown);
+  --g4-gold:var(--news-copper);
+  --g4-gold-deep:var(--news-copper);
+  --g4-line:var(--news-gold);
+}
+#root .stt-g0-main .stt-inst-page {
+  --inst-paper:var(--news-paper);
+  --inst-ink:var(--news-navy);
+  --inst-muted:var(--news-brown);
+  --inst-gold:var(--news-copper);
+  --inst-gold-deep:var(--news-copper);
+  --inst-line:var(--news-gold);
+}
+#root .stt-g0-main .stt-insights-g6 {
+  --ins-paper:var(--news-paper);
+  --ins-ink:var(--news-navy);
+  --ins-muted:var(--news-brown);
+  --ins-gold:var(--news-copper);
+  --ins-gold-deep:var(--news-copper);
+  --ins-line:var(--news-gold);
+}
+#root .stt-g0-main .stt-navigator-page {
+  --nav-paper:var(--news-paper);
+  --nav-ink:var(--news-navy);
+  --nav-muted:var(--news-brown);
+  --nav-gold:var(--news-copper);
+  --nav-gold-deep:var(--news-copper);
+  --nav-line:var(--news-gold);
+}

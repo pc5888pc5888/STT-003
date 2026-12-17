@@ -6,7 +6,7 @@ import { FormEvent, useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation, useSearchParams } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import UnifiedTitleHero from "../components/UnifiedTitleHero";
-import { STT_OFFICIAL_LOGO_SRC } from "../sttLogo";
+import { STT_OFFICIAL_LOGO_SRC, STT_LOGO_ALT } from "../sttLogo";
 import { applyGovernedMetadata } from "../seo";
 
 const STT_LINE_ADD_FRIEND_URL = "https://line.me/R/ti/p/%40783xkknh";
@@ -37,7 +37,7 @@ export function KoreanShell({children}:{children:ReactNode}){
     <header className="stt-g0-header">
       <div className="stt-g0-header__inner">
         <Link to="/ko" className="stt-g0-brand" aria-label="STT Governance 한국어 홈">
-          <img src={STT_OFFICIAL_LOGO_SRC} alt="STT Governance"/>
+          <img src={STT_OFFICIAL_LOGO_SRC} alt={STT_LOGO_ALT} width={7680} height={1897} decoding="async" fetchPriority="high" />
         </Link>
         <nav className="stt-g0-desktop-nav" aria-label="주요 내비게이션">
           {KO_NAVIGATION.map(item=><NavLink key={item.path} to={item.path} reloadDocument={item.path==="/humanistic-interview/"} className={({isActive})=>`stt-g0-nav-link${isActive?" is-active":""}`}>{item.label}</NavLink>)}
@@ -120,7 +120,7 @@ function Section({kicker,title,children}:{kicker?:string;title:string;children:R
 export function KoreanHome(){
   return <div className="stt-inst-page stt-ko-page">
     <UnifiedTitleHero
-      kicker="STT GOVERNANCE · JUDGMENT · INSTITUTIONAL DESIGN"
+      kicker="LAW • STRATEGY • BUSINESS • MANAGEMENT"
       title="중요한 의사결정이 되돌릴 수 없게 되기 전에, 통치 가능한 구조로."
       lead="STT Governance는 기업, 가족, 주요 의사결정자가 행동에 들어가기 전에 실제 문제, 증거, 권한, 책임, 선택지를 명확히 하고, 그 판단이 설명되고 승계되며 추적될 수 있는 거버넌스 구조를 설계합니다."
       image="/visual-bank/stt/user-approved-six/home.png"

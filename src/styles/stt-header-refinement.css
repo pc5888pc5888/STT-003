@@ -2,9 +2,9 @@
    Purpose: wide, translucent, design-led navigation without sacrificing information architecture. */
 
 :root{
-  --stt-header-glass:rgba(255,253,249,.76);
-  --stt-header-glass-strong:rgba(255,253,249,.88);
-  --stt-header-line:rgba(155,110,56,.18);
+  --stt-header-glass:rgba(248,246,239,.88);
+  --stt-header-glass-strong:rgba(248,246,239,.94);
+  --stt-header-line:#D7B27F;
   --stt-header-shadow:0 14px 40px rgba(55,42,27,.055);
 }
 
@@ -29,7 +29,7 @@
     margin:0 auto!important;
     padding:0 12px!important;
     display:grid!important;
-    grid-template-columns:minmax(230px,300px) minmax(0,1fr) auto auto!important;
+    grid-template-columns:clamp(316px,23vw,338px) minmax(0,1fr) auto auto!important;
     grid-template-rows:92px!important;
     column-gap:14px!important;
     align-items:center!important;
@@ -38,9 +38,9 @@
   #root .stt-g0-shell .stt-g0-header .stt-g0-brand{
     grid-column:1!important;
     grid-row:1!important;
-    width:min(290px,100%)!important;
-    max-width:290px!important;
-    height:66px!important;
+    width:100%!important;
+    max-width:338px!important;
+    height:auto!important;
     min-width:0!important;
     display:flex!important;
     align-items:center!important;
@@ -83,7 +83,7 @@
     justify-content:center!important;
     text-align:center!important;
     white-space:normal!important;
-    color:#51483e!important;
+    color:#0B2345!important;
     background:transparent!important;
     border:0!important;
     font-size:13px!important;
@@ -92,7 +92,7 @@
 
   #root .stt-g0-shell .stt-g0-header .stt-g0-nav-link:hover,
   #root .stt-g0-shell .stt-g0-header .stt-g0-nav-link.is-active{
-    color:#7e572d!important;
+    color:#965632!important;
     background:rgba(255,255,255,.14)!important;
   }
 
@@ -107,7 +107,7 @@
   }
 
   #root .stt-g0-shell .stt-g0-header .stt-g0-nav-link.is-active::after{
-    background:#a37743!important;
+    background:#965632!important;
   }
 
   #root .stt-g0-shell .stt-g0-header .stt-g0-header__inner>.stt-g0-primary-cta{
@@ -121,10 +121,10 @@
     justify-self:end!important;
     align-items:center!important;
     padding:10px 18px!important;
-    border:1px solid rgba(155,110,56,.82)!important;
+    border:1px solid #965632!important;
     border-radius:999px!important;
     background:rgba(255,255,255,.30)!important;
-    color:#795226!important;
+    color:#5A321B!important;
     box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)!important;
     white-space:nowrap!important;
     font-size:13px!important;
@@ -144,7 +144,7 @@
   }
 
   #root .stt-g0-shell .stt-g0-header .stt-g0-lang-cluster a{
-    color:#825d32!important;
+    color:#5A321B!important;
     font-size:11px!important;
     font-weight:600!important;
     letter-spacing:.03em!important;
@@ -160,14 +160,14 @@
   #root .stt-g0-shell .stt-g0-header .stt-g0-header__inner{
     width:calc(100% - 12px)!important;
     padding:0 6px!important;
-    grid-template-columns:minmax(165px,200px) minmax(0,1fr) auto auto!important;
+    grid-template-columns:clamp(276px,24vw,320px) minmax(0,1fr) auto auto!important;
     column-gap:6px!important;
   }
 
   #root .stt-g0-shell .stt-g0-header .stt-g0-brand{
-    width:min(195px,100%)!important;
-    max-width:195px!important;
-    height:54px!important;
+    width:100%!important;
+    max-width:320px!important;
+    height:auto!important;
   }
 
   #root .stt-g0-shell .stt-g0-header .stt-g0-desktop-nav{
@@ -227,7 +227,7 @@
   }
 
   #root .stt-g0-shell .stt-g0-header .stt-g0-mobile-menu{
-    background:rgba(255,253,249,.97)!important;
+    background:rgba(248,246,239,.98)!important;
     -webkit-backdrop-filter:blur(18px)!important;
     backdrop-filter:blur(18px)!important;
   }
@@ -279,7 +279,7 @@
   /* The publication overview heroes use the same visual rule:
      the hero remains the source of truth; the header only reveals it through glass. */
   #root .stt-g0-shell .stt-g0-header{
-    background:rgba(255,253,249,.76)!important;
+    background:rgba(248,246,239,.88)!important;
   }
 
   #root .stt-g0-shell .stt-g0-header .stt-g0-desktop-nav{

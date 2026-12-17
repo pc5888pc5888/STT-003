@@ -30,6 +30,7 @@ import "./styles/institutional-layout.css";
 
 import "./styles/portrait-closing.css";
 import "./styles/stt-prose.css";
+import "./styles/stt-identity.css";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode><AppProviders><App /></AppProviders></React.StrictMode>

@@ -1,3 +1,4 @@
+import { STT_MARK_SRC, STT_SHARE_SRC } from "./sttLogo";
 import { ARTICLE_INDEX, ARTICLE_BY_PATH, articleSchema } from "./data/articleArchive";
 import AUTHOR_PROFILE from "./data/authorProfile.json";
 import { RETAINED_META } from "./data/retainedRouteMetadata";
@@ -20,7 +21,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/": {
     title: "STT Governance｜策略智庫智慧治理",
     description: "STT Governance 協助企業、家族與重大決策者，在結果尚未不可逆之前，釐清問題、證據、權力、責任與選項，建立可承擔、可追溯的治理結構。",
-    image: "/visual-bank/stt/user-approved-six/home.png",
+    image: STT_SHARE_SRC,
     label: "首頁",
   },
   "/problems": {
@@ -128,32 +129,32 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/start": {
     title: "開始治理判讀｜STT Governance",
     description: "先告訴 STT 現在發生了什麼、最不希望接下來發生什麼，以及希望事情最後變成什麼。第一次只整理問題與下一步，不要求大量敏感資料。",
-    image: "/images/STT-Governance-Official-Logo.png",
+    image: STT_SHARE_SRC,
     label: "開始治理判讀",
   },
   "/navigator": {
     title: "治理導航｜STT Governance",
     description: "用自然語言描述目前情況，由 STT Governance Navigator 協助辨識較接近的治理主題與正式網站入口；導航不取代正式治理判讀。",
-    image: "/images/STT-Governance-Official-Logo.png",
+    image: STT_SHARE_SRC,
     label: "治理導航",
   },
   "/privacy": {
     title: "隱私與資料使用｜STT Governance",
     description: "STT Governance 網站表單與網站資料使用說明。",
-    image: "/images/STT-Governance-Official-Logo.png",
+    image: STT_SHARE_SRC,
     label: "隱私與資料使用",
     robots: "noindex,follow",
   },
   "/professional-boundary": {
     title: "專業服務與資訊邊界｜STT Governance",
     description: "STT Governance 的治理判讀、制度設計與外部專業協作邊界。",
-    image: "/images/STT-Governance-Official-Logo.png",
+    image: STT_SHARE_SRC,
     label: "專業服務與資訊邊界",
   },
   "/en": {
     title: "STT Governance | Governance Judgment & Institutional Design",
     description: "STT Governance helps enterprises, families and major decision-makers clarify problems, evidence, authority, accountability and viable options before decisions become irreversible.",
-    image: "/visual-bank/stt/user-approved-six/home.png",
+    image: STT_SHARE_SRC,
     label: "Home",
     language: "en",
     locale: "en_US",
@@ -201,7 +202,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/en/start": {
     title: "Start a Governance Review | STT Governance",
     description: "Describe what is happening, what outcome you most want to avoid, and what state you hope to achieve. The first submission is for problem framing and next-step triage.",
-    image: "/images/STT-Governance-Official-Logo.png",
+    image: STT_SHARE_SRC,
     label: "Start a Governance Review",
     language: "en",
     locale: "en_US",
@@ -209,7 +210,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/ja": {
     title: "STT Governance｜ガバナンス判断と制度設計",
     description: "STT Governanceは、重大意思決定が不可逆になる前に、問題、証拠、権限、責任、選択肢を整理し、追跡可能なガバナンス構造を設計します。",
-    image: "/visual-bank/stt/user-approved-six/home.png",
+    image: STT_SHARE_SRC,
     label: "ホーム",
     language: "ja",
     locale: "ja_JP",
@@ -257,7 +258,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/ja/start": {
     title: "ガバナンス判断を始める｜STT Governance",
     description: "現在何が起きているか、最も避けたい結果は何か、適切に処理された場合にどのような状態を目指すかを説明してください。",
-    image: "/images/STT-Governance-Official-Logo.png",
+    image: STT_SHARE_SRC,
     label: "ガバナンス判断を始める",
     language: "ja",
     locale: "ja_JP",
@@ -265,7 +266,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/ko": {
     title: "STT Governance｜거버넌스 판단과 제도 설계",
     description: "STT Governance는 중대한 의사결정이 되돌릴 수 없게 되기 전에 문제, 증거, 권한, 책임, 선택지를 정리하고 추적 가능한 거버넌스 구조를 설계합니다.",
-    image: "/visual-bank/stt/user-approved-six/home.png",
+    image: STT_SHARE_SRC,
     label: "홈",
     language: "ko",
     locale: "ko_KR",
@@ -313,7 +314,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/ko/start": {
     title: "거버넌스 판단 시작｜STT Governance",
     description: "현재 어떤 일이 일어나고 있는지, 가장 피하고 싶은 결과는 무엇인지, 적절히 처리될 경우 어떤 상태에 도달하고 싶은지 설명해 주세요.",
-    image: "/images/STT-Governance-Official-Logo.png",
+    image: STT_SHARE_SRC,
     label: "거버넌스 판단 시작",
     language: "ko",
     locale: "ko_KR",
@@ -460,11 +461,11 @@ export function applyGovernedMetadata(pathname: string) {
     upsertMeta('meta[property="og:type"]', { property: "og:type", content: ARTICLE_BY_PATH[normalized] ? "article" : normalized === "/eric-chuang" ? "profile" : "website" });
     upsertMeta('meta[property="og:locale"]', { property: "og:locale", content: formal.locale ?? (isEnglish ? "en_US" : isJapanese ? "ja_JP" : isKorean ? "ko_KR" : "zh_TW") });
     upsertMeta('meta[property="og:url"]', { property: "og:url", content: canonical });
-    upsertMeta('meta[property="og:image"]', { property: "og:image", content: `${STT_CANONICAL_ORIGIN}${formal.image ?? "/images/STT-Governance-Official-Logo.png"}` });
+    upsertMeta('meta[property="og:image"]', { property: "og:image", content: `${STT_CANONICAL_ORIGIN}${formal.image ?? STT_SHARE_SRC}` });
     upsertMeta('meta[name="twitter:card"]', { name: "twitter:card", content: "summary_large_image" });
     upsertMeta('meta[name="twitter:title"]', { name: "twitter:title", content: formal.title });
     upsertMeta('meta[name="twitter:description"]', { name: "twitter:description", content: formal.description });
-    upsertMeta('meta[name="twitter:image"]', { name: "twitter:image", content: `${STT_CANONICAL_ORIGIN}${formal.image ?? "/images/STT-Governance-Official-Logo.png"}` });
+    upsertMeta('meta[name="twitter:image"]', { name: "twitter:image", content: `${STT_CANONICAL_ORIGIN}${formal.image ?? STT_SHARE_SRC}` });
     upsertCanonical(canonical);
   } else {
     upsertMeta('meta[name="robots"]', { name: "robots", content: "noindex,follow" });
@@ -480,7 +481,7 @@ export function applyGovernedMetadata(pathname: string) {
     name: "STT Governance｜策略智庫智慧治理",
     alternateName: "STT Governance",
     url: `${STT_CANONICAL_ORIGIN}/`,
-    logo: `${STT_CANONICAL_ORIGIN}/images/STT-Governance-Official-Logo.png`,
+    logo: `${STT_CANONICAL_ORIGIN}${STT_MARK_SRC}`,
   });
 
   if (formal && normalized !== "/" && normalized !== "/en") {

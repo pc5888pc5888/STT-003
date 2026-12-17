@@ -6,7 +6,7 @@ import { FormEvent, useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation, useSearchParams } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import UnifiedTitleHero from "../components/UnifiedTitleHero";
-import { STT_OFFICIAL_LOGO_SRC } from "../sttLogo";
+import { STT_OFFICIAL_LOGO_SRC, STT_LOGO_ALT } from "../sttLogo";
 import { applyGovernedMetadata } from "../seo";
 
 const STT_LINE_ADD_FRIEND_URL = "https://line.me/R/ti/p/%40783xkknh";
@@ -37,7 +37,7 @@ export function JapaneseShell({children}:{children:ReactNode}){
     <header className="stt-g0-header">
       <div className="stt-g0-header__inner">
         <Link to="/ja" className="stt-g0-brand" aria-label="STT Governance 日本語版ホーム">
-          <img src={STT_OFFICIAL_LOGO_SRC} alt="STT Governance"/>
+          <img src={STT_OFFICIAL_LOGO_SRC} alt={STT_LOGO_ALT} width={7680} height={1897} decoding="async" fetchPriority="high" />
         </Link>
         <nav className="stt-g0-desktop-nav" aria-label="メインナビゲーション">
           {JA_NAVIGATION.map(item=><NavLink key={item.path} to={item.path} reloadDocument={item.path==="/humanistic-interview/"} className={({isActive})=>`stt-g0-nav-link${isActive?" is-active":""}`}>{item.label}</NavLink>)}
@@ -120,7 +120,7 @@ function Section({kicker,title,children}:{kicker?:string;title:string;children:R
 export function JapaneseHome(){
   return <div className="stt-inst-page stt-ja-page">
     <UnifiedTitleHero
-      kicker="STT GOVERNANCE · JUDGMENT · INSTITUTIONAL DESIGN"
+      kicker="LAW • STRATEGY • BUSINESS • MANAGEMENT"
       title="重要な意思決定が不可逆になる前に、統治可能な構造へ。"
       lead="STT Governanceは、企業・ファミリー・重大意思決定者が行動に移る前に、真の問題、証拠、権限、責任、選択肢を整理し、その判断が説明でき、引き継がれ、追跡できるガバナンス構造へと整えます。"
       image="/visual-bank/stt/user-approved-six/home.png"

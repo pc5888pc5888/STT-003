@@ -6,7 +6,7 @@ import { FormEvent, useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation, useSearchParams } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import UnifiedTitleHero from "../components/UnifiedTitleHero";
-import { STT_OFFICIAL_LOGO_SRC } from "../sttLogo";
+import { STT_OFFICIAL_LOGO_SRC, STT_LOGO_ALT } from "../sttLogo";
 import { applyGovernedMetadata } from "../seo";
 
 const STT_LINE_ADD_FRIEND_URL = "https://line.me/R/ti/p/%40783xkknh";
@@ -38,7 +38,7 @@ export function EnglishShell({ children }: { children: ReactNode }) {
       <header className="stt-g0-header">
         <div className="stt-g0-header__inner">
           <Link to="/en" className="stt-g0-brand" aria-label="STT Governance English home">
-            <img src={STT_OFFICIAL_LOGO_SRC} alt="STT Governance" />
+            <img src={STT_OFFICIAL_LOGO_SRC} alt={STT_LOGO_ALT} width={7680} height={1897} decoding="async" fetchPriority="high" />
           </Link>
           <nav className="stt-g0-desktop-nav" aria-label="Primary navigation">
             {EN_NAVIGATION.map((item) => (
@@ -131,7 +131,7 @@ export function EnglishHome() {
   return (
     <div className="stt-inst-page stt-en-page">
       <UnifiedTitleHero
-        kicker="STT GOVERNANCE · JUDGMENT · INSTITUTIONAL DESIGN"
+        kicker="LAW • STRATEGY • BUSINESS • MANAGEMENT"
         title="Make important decisions governable before they become irreversible."
         lead="STT Governance helps enterprises, families and major decision-makers clarify the real problem, evidence, authority, accountability and viable options before action is taken, then builds a governance structure whose authority, reasoning and accountability can be carried forward and traced."
         image="/visual-bank/stt/user-approved-six/home.png"

@@ -1,11 +1,11 @@
 /* STT Humanistic 20Q — mobile visual bridge
    Presentation only. Preserve approved artwork, questions and submission behavior. */
 :root{
-  --stt-paper:#fffdfa;
-  --stt-ink:#252525;
-  --stt-soft:#5f5a54;
-  --stt-gold:#c4a67a;
-  --stt-gold-deep:#8b642f;
+  --stt-paper:#F8F6EF;
+  --stt-ink:#0B2345;
+  --stt-soft:#5A321B;
+  --stt-gold:#D7B27F;
+  --stt-gold-deep:#965632;
   --stt-line:#e7dfd2;
 }
 html,body{background:var(--stt-paper)!important;color:var(--stt-ink)!important}
@@ -214,4 +214,25 @@ html,body{background:var(--stt-paper)!important;color:var(--stt-ink)!important}
   .qbody textarea{
     max-width:100%!important;
   }
+}
+
+/* Keep the twenty answers and progress controls independent of the return mark. */
+:root {
+  --paper:var(--stt-paper);
+  --ink:var(--stt-ink);
+  --gold:var(--stt-gold-deep);
+  --muted:var(--stt-soft);
+}
+.app .topbar {background:rgba(248,246,239,.96)!important;border-bottom-color:var(--stt-gold)!important}
+.topbar .stt-return-home {display:inline-flex;gap:6px;align-items:center;color:var(--stt-ink)!important;white-space:nowrap;text-decoration:none}
+.topbar .stt-return-mark {width:32px;height:auto;display:block;object-fit:contain}
+.app :is(.lead,.tip,.soft-note,textarea,input,button,.review-item,.step-label) {
+  font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+.topbar .progress-bar {background:var(--stt-gold-deep)}
+.topbar a:focus-visible {outline:2px solid var(--stt-gold-deep);outline-offset:3px}
+@media(max-width:700px){
+  .topbar .stt-return-mark {width:26px}
+  .app .topbar .brand {white-space:normal!important;max-width:36vw!important;letter-spacing:0!important}
+  .app .topbar .step-label {white-space:normal;max-width:24vw;line-height:1.4}
 }

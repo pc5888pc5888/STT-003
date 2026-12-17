@@ -42,11 +42,11 @@
 #root .stt-archive-heading-rule {margin-inline:0;}
 /* The masthead, directory and utility bar share the content edge on both sites. */
 #root #site-footer.institutional-footer {
-  --footer-ink: #302a24;
-  --footer-link: #584b3d;
-  --footer-accent: #78552f;
-  --footer-rule: #d5c9b9;
-  background: #f5f1e9 !important;
+  --footer-ink: #0B2345;
+  --footer-link: #0B2345;
+  --footer-accent: #965632;
+  --footer-rule: #D7B27F;
+  background: #F8F6EF !important;
   color: var(--footer-ink) !important;
   border: 0;
   border-top: 1px solid var(--footer-rule);
@@ -75,9 +75,9 @@
 #root #site-footer .footer-identity p {
   margin: 0;
   max-width: 48em;
-  font: 400 14px/1.8 var(--cis-serif, "Noto Serif TC", Georgia, serif);
+  font: 400 14px/1.8 var(--gov-sans);
   letter-spacing: 0;
-  color: #665a4d;
+  color: #5A321B;
 }
 #root #site-footer nav { background: transparent !important; }
 #site-footer .footer-directory {
@@ -103,7 +103,7 @@
   min-height: 34px;
   padding: 3px 0;
   margin: 0;
-  font: 400 15px/1.6 var(--cis-serif, "Noto Serif TC", Georgia, serif);
+  font: 400 15px/1.6 var(--gov-sans);
   text-align: left;
   text-decoration: none;
   letter-spacing: 0;

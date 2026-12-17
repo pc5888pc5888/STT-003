@@ -1,3 +1,4 @@
+import { STT_MARK_SRC, STT_SHARE_SRC } from "./src/sttLogo";
 import { ARTICLE_BY_PATH, articleSchema } from "./src/data/articleArchive";
 import AUTHOR_PROFILE from "./src/data/authorProfile.json";
 import tailwindcss from "@tailwindcss/vite";
@@ -31,7 +32,7 @@ function schemaTags(route: string, label: string, image?: string, language: "zh-
       name: "STT Governance｜策略智庫智慧治理",
       alternateName: "STT Governance",
       url: `${STT_CANONICAL_ORIGIN}/`,
-      logo: `${STT_CANONICAL_ORIGIN}/images/STT-Governance-Official-Logo.png`,
+      logo: `${STT_CANONICAL_ORIGIN}${STT_MARK_SRC}`,
     },
   ];
 
@@ -119,7 +120,7 @@ function formalSeoPages(): Plugin {
         if (!meta) return;
 
         const canonical = `${STT_CANONICAL_ORIGIN}${route === "/" ? "/" : route}`;
-        const image = `${STT_CANONICAL_ORIGIN}${meta.image ?? "/images/STT-Governance-Official-Logo.png"}`;
+        const image = `${STT_CANONICAL_ORIGIN}${meta.image ?? STT_SHARE_SRC}`;
         const language = meta.language ?? "zh-Hant-TW";
         const locale = meta.locale ?? (language === "en" ? "en_US" : language === "ja" ? "ja_JP" : language === "ko" ? "ko_KR" : "zh_TW");
         const languagePair = LANGUAGE_PAIRS[route];
