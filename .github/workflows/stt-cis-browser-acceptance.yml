@@ -1,0 +1,28 @@
+name: STT CIS browser acceptance
+on:
+  push:
+    branches: [stt-cis-acceptance-20261217]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/cis-browser-audit.mjs
+        env:
+          STT_BASE_URL: https://stt-003.vercel.app
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stt-cis-browser-evidence
+          path: cis-audit/
+          if-no-files-found: warn
+          retention-days: 14
