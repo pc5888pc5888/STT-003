@@ -29,7 +29,7 @@ export default function InstitutionalFooter(props: FooterProps) {
     <footer id="site-footer" className="institutional-footer">
       <div className="footer-wrap">
         <div className="footer-identity">
-          <div style={{display:"flex",alignItems:"center",gap:16,minWidth:0}}><a href="/" aria-label={props.name} style={{display:"block",flex:"0 0 56px"}}><img src={STT_MARK_SRC} alt="" width={940} height={1259} loading="lazy" style={{display:"block",width:56,height:"auto",objectFit:"contain",filter:"none",transform:"none",opacity:1}} /></a><strong style={{minWidth:0,overflowWrap:"anywhere",color:"#0B2345"}}>{props.name}</strong></div>
+          <div style={{display:"flex",alignItems:"center",gap:16,minWidth:0}}><a href="/" aria-label={props.name} style={{display:"block",flex:"0 0 56px"}}><img src={STT_MARK_SRC} alt="" width={940} height={1259} loading="eager" style={{display:"block",width:56,height:"auto",objectFit:"contain",filter:"none",transform:"none",opacity:1}} /></a><strong style={{minWidth:0,overflowWrap:"anywhere",color:"#0B2345"}}>{props.name}</strong></div>
           <p>{props.description}</p>
         </div>
         <nav className="footer-directory" aria-label={props.navigationLabel}>
