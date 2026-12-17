@@ -64,9 +64,10 @@ export function EricPage(){
   usePageMeta("莊鈞翔博士｜治理判讀與制度設計｜STT Governance","莊鈞翔博士為 STT Governance 創辦人暨執行長，並負責制度設計與重大決策判讀；研究與實務聚焦企業策略、公司治理與法遵、家族企業接班及 AI 治理。");
   return <div className="stt-inst-page stt-eric-page">
     <UnifiedTitleHero
-      kicker=""
+      kicker="CHUANG CHUN HSIANG Ph.D."
       title="創辦人暨執行長｜莊鈞翔博士"
       subtitle="Corporate Governance Strategist & GRC Architect｜企業治理策略家暨治理、風險與法遵制度設計專家"
+      lead="以治理理解企業，以制度承接決策，以技術延伸治理能力。"
       image="/visual-approved/portrait-stt-20261102-hd.webp"
       imageFit="contain"
       imagePosition="right bottom"
@@ -74,7 +75,7 @@ export function EricPage(){
     />
 
     <Section kicker="ABOUT ERIC" title="以治理理解企業，以制度承接決策，以技術延伸治理能力。">
-      <p>莊鈞翔博士以企業策略與法商整合為基礎，從企業策略、法律制度、組織權責、家族傳承及人工智慧等面向進行整合性治理判讀，將重大決策轉化為可執行、可監督、可追溯的制度安排。</p>
+      <p>一位以企業策略與法商整合為基礎，關注企業、家族與組織的長期治理秩序，並將人工智慧納入制度設計與決策輔助體系的治理策略家。</p>
       <p className="stt-eric-quote"><strong>「AI 負責判斷之效率，人類重構決策之價值。」—— 莊鈞翔博士</strong></p>
       <p style={{marginTop:18}}>真正困難的決策，往往不是因為資訊不足，而是問題、證據、權力、責任與後果同時交錯，卻沒有人先把它們放回正確的位置。</p>
       <p style={{marginTop:18}}>莊鈞翔博士為 STT Governance 創辦人暨執行長，長期深耕企業治理、策略判讀、法遵風險、組織決策、家族治理與數位治理。以公司治理策略與內部合規架構的雙重視角，他所處理的核心，不是替決策者增加更多意見，而是在重大事情進入不可逆結果之前，先釐清真正的問題、證據基礎、權力來源、責任歸屬、可行選項與不可承擔風險，再建立可執行、可追溯並能承擔後果的治理結構。</p>
@@ -87,6 +88,16 @@ export function EricPage(){
       <p style={{marginTop:18}}><strong>策略智庫智慧治理 STT Governance</strong>在此架構之上，引導法律、財務、信託或科技等多元專業，在最精準的時機與節點配置進入，畢竟，<strong>「專業可以分工，但最終治理責任絕不能失焦。」</strong></p>
     </Section>
 
+    <Section kicker="LAW · STRATEGY · BUSINESS · MANAGEMENT" title="四大治理專業支柱">
+      <p>法律 · 策略 · 商業 · 管理｜治理為本・管理為終</p>
+      <div className="stt-inst-grid">
+        <article><h3>LAW｜法律與制度秩序</h3><p>從法律關係、契約安排、權利義務、法令遵循及責任歸屬出發，理解企業經營與組織決策所面對的制度條件，使法律不僅作為事後爭議處理的依據，也成為企業事前風險辨識與治理制度設計的重要基礎。</p></article>
+        <article><h3>STRATEGY｜策略與重大決策</h3><p>關注企業發展方向、重大策略選擇、經營權配置、家族傳承與組織轉型，從不同決策方案所涉及的利益、風險、責任與長期影響，思考企業如何在不確定環境中建立具有一致性與延續性的治理方向。</p></article>
+        <article><h3>BUSINESS｜商業與價值創造</h3><p>從企業經營、商業模式、資源配置、利害關係人及永續發展等面向，理解企業價值形成與延續的條件，使商業活動與企業的治理責任、長期利益及社會信任相互連結。</p></article>
+        <article><h3>MANAGEMENT｜管理與制度落實</h3><p>著重組織權責配置、內部控制、管理監督、作業流程及人工智慧應用，使企業策略與治理決策得以透過清楚的制度安排進入組織運作，並建立相應的執行、評估、監督及責任機制。</p></article>
+      </div>
+      <p><strong>法律建立秩序，策略確立方向，商業創造價值，管理落實制度，而治理使四者得以長期共存。</strong></p>
+    </Section>
     <Section kicker="CORE GOVERNANCE DOMAINS" title="核心治理領域">
       <div className="stt-inst-grid stt-eric-domain-grid">
         <article><span className="stt-eric-domain-number">01</span><h3>企業治理與重大決策</h3><p>釐清重大選擇中的權力、責任、風險、證據與不可承擔結果。</p></article>
@@ -118,7 +129,7 @@ export function EricPage(){
     </Section>
 
     <Section kicker="PROFESSIONAL QUALIFICATIONS & TECHNICAL PRACTICE" title="專業資格與技術實務">
-      <p>以下資格與技術實務用來證明跨領域理解與持續專業訓練；它們是治理判讀能力的佐證，而不是治理權力本身的來源。</p>
+      <p>截至 2026 年 12 月 17 日，莊博士的專業資格與研修包括 27 項 Anthropic／Claude Academy 人工智慧專業課程、Google for Education｜Gemini Certified Educator 教育應用資格，以及四項永續、減碳與法遵管理資格，合計 32 項專業資格與研修。它們是持續專業訓練的佐證，而不是治理權力本身的來源。</p>
       <div className="stt-inst-grid">
         <article><strong>永續發展碳管理 SDCMM</strong><p>CEO 國際認證中心｜甲級管理師認證。</p></article>
         <article><strong>ESG 不動產淨零 RENZM</strong><p>CEO 國際認證中心｜甲級管理師認證。</p></article>
