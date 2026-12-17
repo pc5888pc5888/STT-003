@@ -5,6 +5,7 @@ import "./public-profile-links.css";
 const profiles = {
   vocus: "https://vocus.cc/salon/STTGovernance",
   linkedin: "https://www.linkedin.com/in/stt-governance/",
+  substack: "https://substack.com/@sttnews",
   lineToday: "https://liff.line.me/1454987169-1WAXAP3K/v3/user/UZGV6KM4?utm_source=copyshare",
 };
 
@@ -36,6 +37,7 @@ export function PublicProfileAnchors() {
       <a data-stt-no-translate="true" href={profiles.linkedin} target="_blank" rel="noopener noreferrer">
         {profile} <span aria-hidden="true">↗</span>
       </a>
+      <a data-stt-no-translate="true" href={profiles.substack} target="_blank" rel="noopener noreferrer">Substack · STT NEWS <span aria-hidden="true">↗</span></a>
       <a data-stt-no-translate="true" href={profiles.lineToday} target="_blank" rel="noopener noreferrer">
         {newsletter} <span aria-hidden="true">↗</span>
       </a>
