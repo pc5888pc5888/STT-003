@@ -33,7 +33,7 @@ for (const entry of articles) {
       assert.equal(article.path, '/columns/articles/' + String(number).padStart(6, '0'));
       assert.equal(article.sourcePublisher, 'STT Governance｜策略智庫智慧治理');
       assert.equal(article.sourceUrl, 'https://stt-003.vercel.app' + article.path);
-      assert.ok(new RegExp('^/article-images/' + article.id + '\\.(webp|jpeg)
+      assert.ok(['.webp', '.jpeg'].some(ext => article.cover.src === '/article-images/' + article.id + ext));
       const rule = readingRules[article.id];
       assert.ok(rule && rule.intro.title === article.title);
       assert.equal(crypto.createHash('sha256').update(article.html).digest('hex'), rule.sourceSha256);
