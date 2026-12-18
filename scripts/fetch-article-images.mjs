@@ -9,7 +9,7 @@ let cursor = 0, downloaded = 0, cached = 0;
 async function worker() {
   while (cursor < manifest.length) {
     const item = manifest[cursor++];
-    const originalLocalCover = /^\/article-images\/legal-ai-20261214-(0[1-9]|1[0-2])\.webp$/i.test(item.path);
+    const originalLocalCover = /^\/article-images\/legal-ai-202612(?:14|18)-(0[1-9]|1[0-2])\.(?:webp|jpeg)$/i.test(item.path);
     if (!originalLocalCover && !/^\/article-images\/[a-f0-9]+\.(?:png|jpg|jpeg|webp)$/i.test(item.path)) throw new Error('Invalid image path');
     const target = path.join('public', item.path);
     const existing = await fs.readFile(target).catch(() => null);
