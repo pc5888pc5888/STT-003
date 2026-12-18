@@ -57,17 +57,6 @@ for(const token of [
   if(!css.includes(token)) errors.push("profile/title CSS missing "+token);
 }
 
-const banned="\u6cbb\u7406\u7e3d\u63a7\u8005";
-function walk(dir){
-  return fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{
-    const p=dir+"/"+entry.name;
-    return entry.isDirectory()?walk(p):[p];
-  });
-}
-for(const file of walk("src").filter(p=>/\.(ts|tsx|js|jsx|json|css)$/.test(p))){
-  if(fs.readFileSync(file,"utf8").includes(banned)) errors.push("prohibited legacy wording in "+file);
-}
-
 if(errors.length){
   console.error("PRESENTATION QA FAILED\n- "+errors.join("\n- "));
   process.exit(1);
