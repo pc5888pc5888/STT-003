@@ -24,7 +24,7 @@ export function ArticleContent({ article: source }: { article: ArticleDocument }
         {intro.subtitles.map((text, index) => <p className="stt-archive-subtitle" key={index}>{text}</p>)}
         <div className="stt-archive-heading-rule" aria-hidden="true" />
         {intro.subjects.map((text, index) => <p className="stt-archive-interview" key={index}>{text}</p>)}
-        <p className="stt-archive-author"><span>作者</span><span aria-hidden="true">｜</span><Link to="/eric-chuang">莊鈞翔 博士</Link></p>
+        {isSttPublication && article.series === 'legal' ? <div className="stt-archive-author" style={{display:'block',lineHeight:1.8}}><p><strong>中華企業策略永續發展學會 創會理事長</strong></p><p><strong>企業治理策略師・內在法遵架構者</strong></p><p>作者<Link to="/eric-chuang"><strong>莊鈞翔 博士</strong></Link></p></div> : <p className="stt-archive-author"><span>作者</span><span aria-hidden="true">｜</span><Link to="/eric-chuang">莊鈞翔 博士</Link></p>}
         <div className="stt-archive-publication"><span>{isSttPublication ? '發表日期' : '原刊日期'} <time dateTime={isoDate(article.date)}>{article.date}</time></span>{isSttPublication ? <span className="stt-archive-source">{article.sourcePublisher || 'STT Governance｜策略智庫智慧治理'}</span> : <a className="stt-archive-source" href={article.sourceUrl} target="_blank" rel="noopener noreferrer">原刊於 {article.sourcePublisher || 'M 傳媒'} ↗<span className="stt-library-sr-only">（另開分頁）</span></a>}</div>
       </header>
       <figure className="stt-archive-cover"><img src={article.cover.src} alt={article.cover.alt} width={article.cover.width} height={article.cover.height} decoding="async" fetchPriority="high" /></figure>
