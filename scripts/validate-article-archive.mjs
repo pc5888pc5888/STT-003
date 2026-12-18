@@ -76,7 +76,6 @@ for (const entry of articles) {
 }
 assert.ok(legacy.articles.some(x => x.id === 'mmedia-cee607'), 'Preserve legacy exception');
 console.log('Article archive: 303 documents (270 external + 33 STT), 342 original-image hashes, source provenance, safe markup, IDs and legacy preservation PASS');
-).test(article.cover.src));
       const rule = readingRules[article.id];
       assert.ok(rule && rule.intro.title === article.title);
       assert.equal(crypto.createHash('sha256').update(article.html).digest('hex'), rule.sourceSha256);
