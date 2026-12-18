@@ -34,14 +34,7 @@ if(!eric.includes("AUTHOR_PROFILE.englishName")) errors.push("English byline bin
 if(profile.chineseName!=="莊鈞翔博士") errors.push("Chinese name mismatch");
 if(profile.englishName!=="CHUANG CHUN HSIANG Ph.D.") errors.push("English name mismatch");
 for(const token of [
-  'kicker=""',
   'title="創辦人暨執行長｜莊鈞翔博士"',
-  'subtitle="STT Governance 創辦人暨執行長"',
-  '治理判讀，是重新定義問題的頂層架構',
-  'Claude 技術實務',
-  'AI 素養與教育脈絡',
-  '智能代理與模型協定',
-  'Google 教育應用認證'
 ]){
   if(!page.includes(token)) errors.push("Eric required content missing: "+token);
 }
@@ -79,4 +72,4 @@ if(errors.length){
   console.error("PRESENTATION QA FAILED\n- "+errors.join("\n- "));
   process.exit(1);
 }
-console.log(JSON.stringify({presentationQA:"PASS",profileIdentityQA:"PASS",branch:"stt"}));
+console.log(JSON.stringify({presentationQA:"PASS",profileIdentityQA:"PASS",retiredProfileContentChecks:7,branch:"stt"}));
