@@ -3,9 +3,9 @@
   "edition": "legal-insights-20261221",
   "modifiedAt": "2026-12-21",
   "sourceArchive": {
-    "filename": "STT_36_new_layout (3).zip",
-    "sha256": "ce3479be0f294053b2c0884b7d8eca11eb9de5c201cf3203baa69612f4ac6c92",
-    "bytes": 984094,
+    "filename": "STT_36_new_layout(1).zip",
+    "sha256": "b4e95c6e5cf209c4d59cc40e977493a571fa01915ad16aff95a3dd82a0c0d3a5",
+    "bytes": 980579,
     "format": "36 standalone HTML files and 3 supplied CSV reference tables"
   },
   "supplementarySources": [
@@ -936,8 +936,8 @@
       "subtitle": "生成式 AI 的返工成本、專業交付與契約品質",
       "sourceFile": "source/01.html",
       "sourceArchiveEntry": "01_AI做完的工作最後還是得有人重做.html",
-      "sourceSha256": "5d0944892206a0dbd911ef13004843decc2a4a2962572c2793e8140a7e092381",
-      "sourceBytes": 78335,
+      "sourceSha256": "09ec59b603940b4b78510f2d9fc47483062186777085b6194081f4cd963ce04c",
+      "sourceBytes": 78255,
       "cover": {
         "src": "/article-images/da428c274a8f7054.png",
         "width": 2667,
@@ -1088,8 +1088,8 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 256,
-          "textSha256": "5c74516ecd2c706fca3f34cd186a15a5cbf88a60339b16e5f431cf2c8a8824af"
+          "textCharacters": 261,
+          "textSha256": "89d39321aa1653b13734966c61662395ac49e6d97df4d73c05efd522874706a2"
         },
         {
           "tag": "main",
@@ -1100,8 +1100,8 @@
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1463,
-          "textSha256": "44bc8e9fa628b4abd2f06ed5f8f19f06cf028123f2fa4d6133161276e71c585d"
+          "textCharacters": 1395,
+          "textSha256": "f0682d1cf2277f7fd4364def14d796e86be33e73710c1d4d0cb04282a9cef243"
         },
         {
           "tag": "section",
@@ -1116,23 +1116,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "2d055515b21a855825cc231ba2b98549ea4c678e6b4f95dccca50580f8d870b9",
-      "expectedHtmlBytes": 48579,
+      "expectedHtmlSha256": "c4d1fd46df66bae56f145c0622382e1756f8fad2593c4953410476bf3cb42f02",
+      "expectedHtmlBytes": 48499,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "471acc476b342eeb6ea8ee397c8dcbcb827780f7ade9c3627d2f1bce90e3fd92",
       "expectedTocCount": 10,
-      "expectedTextHash": "103d8e1fb374c386bd6a54b9b1191f9f4261f8644d05e220efd9b5c8424ed76d",
-      "sourceTextTokensSha256": "3ff033be698e76c9c3a08a198f77522c21862fc7ba5f0c29f44b699a50347111",
-      "renderedTextTokensSha256": "3ff033be698e76c9c3a08a198f77522c21862fc7ba5f0c29f44b699a50347111",
+      "expectedTextHash": "3c198119eb2161fa58459f23454158557e6e7734498371295ec80719aa372a3b",
+      "sourceTextTokensSha256": "869bd4f2adb5759a9c0d45abcbdadcebcc32ec14dace717f2fab3896d579c703",
+      "renderedTextTokensSha256": "869bd4f2adb5759a9c0d45abcbdadcebcc32ec14dace717f2fab3896d579c703",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 94,
+        "p": 93,
         "main": 1,
         "h2": 10,
         "aside": 2,
@@ -1150,7 +1150,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 94,
+        "p": 93,
         "h2": 10,
         "aside": 2,
         "a": 15,
@@ -1175,8 +1175,8 @@
       "subtitle": "過度迎合、片面資訊與人際法律判斷的偏差",
       "sourceFile": "source/02.html",
       "sourceArchiveEntry": "02_當AI開始替你的錯誤找理由.html",
-      "sourceSha256": "7a96c6eef9d7ed984f36720ef8361fe6b7f3759f66f258cbcece09b9a623deb4",
-      "sourceBytes": 75497,
+      "sourceSha256": "b430f10c1a1ade958f568b8eaa37edad6f58338fd78c0db1a5089eb4840edb17",
+      "sourceBytes": 75405,
       "cover": {
         "src": "/article-images/39ea02b68b69ad13.jpg",
         "width": 1344,
@@ -1327,20 +1327,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 226,
-          "textSha256": "aac2719a5a7aee1f4d16621cf0146fd2773ac721f9a219f8fe536a02b3e9c1f0"
+          "textCharacters": 228,
+          "textSha256": "cf436de506356d787692b6e140d2163816b7b4486626d4e3793705e5160ea82f"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9539,
-          "textSha256": "0e92b1b544aaf260365ca64cf0d72e2e063c02d765359a1ad45169c39b28c043"
+          "textCharacters": 9543,
+          "textSha256": "f1078569d51f32b0dc13d0434126fba5c6bb26122c931311e5b025aeb5d7f89a"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1422,
-          "textSha256": "401c8fbfce4e05edac74de0b23a42ca4e0a6a536bd33006f16b4c262ea7db5a8"
+          "textCharacters": 1349,
+          "textSha256": "481199d159fb692978d2532b666acab9064cc7f5a6bd95835a8819fb1fe7843e"
         },
         {
           "tag": "section",
@@ -1355,23 +1355,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "16617c108e0e0c3ea84e33f361c6f4f008c6405aaca2e99d70ad6bba57a1b6c7",
-      "expectedHtmlBytes": 45643,
+      "expectedHtmlSha256": "c899994fcdb0361f650aff11ae60f97c1b775f66fdb42ce86dd1ba4c3b8c2db1",
+      "expectedHtmlBytes": 45551,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "812022fea853762cc3894b9b5220bcfb9adf8317ec940e59aa4be33fe31ed8f1",
       "expectedTocCount": 7,
-      "expectedTextHash": "a46ead171bb8e6d2c0b684a7c9d1015b4e664f1df09c3b4c906bebe4585b923b",
-      "sourceTextTokensSha256": "760e6a772e433d5a70ba75e38d471e6c903c90fc9b2563c3fe2015b80138b618",
-      "renderedTextTokensSha256": "760e6a772e433d5a70ba75e38d471e6c903c90fc9b2563c3fe2015b80138b618",
+      "expectedTextHash": "a2e0290a9cd23713021de7c79f3f3438dc5c3633ac3d418cf2e9e087241910f2",
+      "sourceTextTokensSha256": "315bb1fda4a286d867752614e5008b05d343015bd71cf2fa9f52cd60b3f6a8ac",
+      "renderedTextTokensSha256": "315bb1fda4a286d867752614e5008b05d343015bd71cf2fa9f52cd60b3f6a8ac",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 92,
+        "p": 91,
         "main": 1,
         "h2": 7,
         "aside": 2,
@@ -1389,7 +1389,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 92,
+        "p": 91,
         "h2": 7,
         "aside": 2,
         "a": 16,
@@ -1414,8 +1414,8 @@
       "subtitle": "免費額度、平台收益與 AI 服務市場入口",
       "sourceFile": "source/03.html",
       "sourceArchiveEntry": "03_免費使用AI的盡頭是一門什麼生意.html",
-      "sourceSha256": "9e19bfe28c8a7f8847af40eea9d3752ff9d726c92d3dd99810b12ffa894d2343",
-      "sourceBytes": 75185,
+      "sourceSha256": "4e57046515710c65a633bb04f0a481fb7684aad477307442bced222a613d8805",
+      "sourceBytes": 75087,
       "cover": {
         "src": "/article-images/b52194406104017c.jpeg",
         "width": 1344,
@@ -1566,8 +1566,8 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 232,
-          "textSha256": "0c602e4427aa02828168d48cd56fe6c6a642b5875fb0f0c3668688bec3e424b8"
+          "textCharacters": 234,
+          "textSha256": "a308df2cfbd1bb84d94d028b69c06b5cdc0cdf69518b1b0ab959c48211dc931c"
         },
         {
           "tag": "main",
@@ -1578,8 +1578,8 @@
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1323,
-          "textSha256": "b85d8d2c14c6fb43ffdcfe153af0148f2eab2e0662abe797028202e984b0c458"
+          "textCharacters": 1252,
+          "textSha256": "e8f7e6ea49378769393ada19958cf6b695debc2ec0636e0f7b1a78ab14f45540"
         },
         {
           "tag": "section",
@@ -1594,23 +1594,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "5bdcaee88f5dd96f12884c9e0a60b8772b2f9f3433c07145924cf73be23b0836",
-      "expectedHtmlBytes": 45285,
+      "expectedHtmlSha256": "41448429200a727e663e6a98111feb33b00b772335f0b78d98fb744088ebe93a",
+      "expectedHtmlBytes": 45187,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "b81cb54375f30c7a0f03e46ffc3d4d1eef527584612208fb9b2d188ff07caf41",
       "expectedTocCount": 6,
-      "expectedTextHash": "b89559e123ddb1454a2794ef8df8ff8418cf35c296a1c98aa1c4837f8c6f37ba",
-      "sourceTextTokensSha256": "2a7ba8f5a842f8b72c0fedce90e7f0b28b2ab00a7dd033a304dae2524ca74ba1",
-      "renderedTextTokensSha256": "2a7ba8f5a842f8b72c0fedce90e7f0b28b2ab00a7dd033a304dae2524ca74ba1",
+      "expectedTextHash": "1668ac15fb0ca5d0f7a65c0c9585cb5e6d647c99cbf84fc2b2c196192a9e6aa3",
+      "sourceTextTokensSha256": "56d922711f1a81983ce28a2729ea08dde7d78dca40cb42147d0864b99ae5c133",
+      "renderedTextTokensSha256": "56d922711f1a81983ce28a2729ea08dde7d78dca40cb42147d0864b99ae5c133",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 93,
+        "p": 92,
         "main": 1,
         "h2": 6,
         "aside": 2,
@@ -1628,7 +1628,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 93,
+        "p": 92,
         "h2": 6,
         "aside": 2,
         "a": 17,
@@ -1653,8 +1653,8 @@
       "subtitle": "AI 代理操作、電子交易與意思表示",
       "sourceFile": "source/04.html",
       "sourceArchiveEntry": "04_AI已經會替你辦事你批准的究竟是哪一步.html",
-      "sourceSha256": "e9aa66a1b3152187e8843a2e4de928214cb8e01081bc4e37c64e5ad86824af59",
-      "sourceBytes": 75313,
+      "sourceSha256": "a40392a20f6e301f7829f5ccac099bedd86e8db2e6828f25e4c4c8cd2a466768",
+      "sourceBytes": 75227,
       "cover": {
         "src": "/article-images/7547ec50fd63b07a.jpg",
         "width": 1344,
@@ -1805,8 +1805,8 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 215,
-          "textSha256": "b6d2942b024cc9af71b333fea41aa90f5ab80afa3029488908eac6eb90843021"
+          "textCharacters": 218,
+          "textSha256": "6ea856f590494cce5c3739c71c882f7574b8e8bfa0bac6033bff424e118c3854"
         },
         {
           "tag": "main",
@@ -1817,8 +1817,8 @@
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1379,
-          "textSha256": "21afd1f9e3bfdf4d283627989ebb2e41911b773489d6d9f0c8d865cb89a7ea5a"
+          "textCharacters": 1311,
+          "textSha256": "08d8a679597cb05eb6a37f779f0e7b91ba1935cfce544b5d1c9eb488e4873da7"
         },
         {
           "tag": "section",
@@ -1833,23 +1833,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "ac696197796de7eaa97ccd86f88cf643d6e044e4059d415f7912034c9df2960a",
-      "expectedHtmlBytes": 45412,
+      "expectedHtmlSha256": "05a3c73732cb2741580d45d4149b998efdfaea9208cb5d278520c0a9abe0cb02",
+      "expectedHtmlBytes": 45326,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "1278c7320d8ef815a217195e01e582f433723056f27a8ec054e01490de3805cd",
       "expectedTocCount": 6,
-      "expectedTextHash": "146bd7f1ddfc965a5a311e535baa60a6dc140d2285afbcb80356c9ca9ed2842a",
-      "sourceTextTokensSha256": "bb96352a36e9efb03c5e8a544c3f9559d8aa103272fe1617adf62faa48b30a15",
-      "renderedTextTokensSha256": "bb96352a36e9efb03c5e8a544c3f9559d8aa103272fe1617adf62faa48b30a15",
+      "expectedTextHash": "16c41223e3370e6538a70ba0c74bd2b652c231666dd2743f7816b4440ff7f461",
+      "sourceTextTokensSha256": "290e785a3ae21e8b109172e110524ff18982f8bc6c8a3f91a2e101b1f23352f7",
+      "renderedTextTokensSha256": "290e785a3ae21e8b109172e110524ff18982f8bc6c8a3f91a2e101b1f23352f7",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 94,
+        "p": 93,
         "main": 1,
         "h2": 6,
         "aside": 2,
@@ -1867,7 +1867,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 94,
+        "p": 93,
         "h2": 6,
         "aside": 2,
         "a": 17,
@@ -1892,8 +1892,8 @@
       "subtitle": "AI 購物推薦、競爭利益與消費者看得見的市場",
       "sourceFile": "source/05.html",
       "sourceArchiveEntry": "05_購物清單只剩三個選項.html",
-      "sourceSha256": "02b663b3c58851545b1d976456e76b15b1d5ff272f772222a1343ebb93a116a5",
-      "sourceBytes": 75182,
+      "sourceSha256": "01a13158bc3711869cc04300e4bd12e2cf7c7b10cb1494f8865529a522f9cc04",
+      "sourceBytes": 74965,
       "cover": {
         "src": "/article-images/4279fbcb8c1450b5.jpeg",
         "width": 1344,
@@ -2044,8 +2044,8 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 225,
-          "textSha256": "d0e9b3d71d7ebf679208a8360bf7f455a95c0f57aa69f393967afbe0c4c783be"
+          "textCharacters": 229,
+          "textSha256": "73c6d403958c615baae440e2345e68b54c6bed8cf4c44bd0d011864654b2841b"
         },
         {
           "tag": "main",
@@ -2056,8 +2056,8 @@
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1356,
-          "textSha256": "bebdf330dbc94818831e8e42751367ce1bfdbf7aeef9cfb21c1e7c62c3316fb3"
+          "textCharacters": 1207,
+          "textSha256": "c7fb2240998552cd68eb00e2725169b2db82d5f62907a06ddeab68442bb14ffb"
         },
         {
           "tag": "section",
@@ -2072,23 +2072,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "b6858d24c83b1d9907c1a2b75e4830eb072b9f84595a69831d559b39792bfc15",
-      "expectedHtmlBytes": 45297,
+      "expectedHtmlSha256": "36b14d30c5aa494a36d78e883e5de8b6e13e12d4c953a71f7264e4164ca91a2b",
+      "expectedHtmlBytes": 45080,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "dee425d6d100c528bf81e14a124565b1b2e506f62705dfa609d0fdf01bc84edd",
       "expectedTocCount": 6,
-      "expectedTextHash": "4c377855d5230a2c5f8143355b7e7e76da0066f97972cd62f8aef85d62ee300c",
-      "sourceTextTokensSha256": "1fd5b16438a8d2210d8271f0f26e7110699e257111ca38e344baec9e2c178836",
-      "renderedTextTokensSha256": "1fd5b16438a8d2210d8271f0f26e7110699e257111ca38e344baec9e2c178836",
+      "expectedTextHash": "b05e34783bea131ad656eba5e6dfa177662f7a81e50fb9aa310b463067c17969",
+      "sourceTextTokensSha256": "41c35c0d7c8ec5ebe21036bf3e0fd25b202450aa58f66ea4fc063e5f195a504b",
+      "renderedTextTokensSha256": "41c35c0d7c8ec5ebe21036bf3e0fd25b202450aa58f66ea4fc063e5f195a504b",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 94,
+        "p": 92,
         "main": 1,
         "h2": 6,
         "aside": 2,
@@ -2106,7 +2106,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 94,
+        "p": 92,
         "h2": 6,
         "aside": 2,
         "a": 16,
@@ -2131,8 +2131,8 @@
       "subtitle": "外部 AI 使用、企業營業秘密與第三方保密關係",
       "sourceFile": "source/06.html",
       "sourceArchiveEntry": "06_一份報價單離開公司的那一刻.html",
-      "sourceSha256": "9cd328d12c4120e978e43be96883081a13207433ceef94b4fb60743f4325de20",
-      "sourceBytes": 75547,
+      "sourceSha256": "72d6b618ff489dfc6ee623d0f70456594ddcc6a6dee44c86600ec2753c2667e8",
+      "sourceBytes": 75455,
       "cover": {
         "src": "/article-images/ca8de442b9d9c2b4.jpeg",
         "width": 1344,
@@ -2283,8 +2283,8 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 222,
-          "textSha256": "c5618ebcb49229c2fa5223e27014bc047115d2308f13e70b3255605319064868"
+          "textCharacters": 226,
+          "textSha256": "a36618949c8c2257624d5e47c4d04fb170dbd5940e72bee4ab63d075b658e256"
         },
         {
           "tag": "main",
@@ -2295,8 +2295,8 @@
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1577,
-          "textSha256": "ff7df26a4c8890c8631e72d86d13e0c19122ef4e320bf73a5fba42221abad1f2"
+          "textCharacters": 1506,
+          "textSha256": "ea2b710a25015e1b17ed22148e221303d4cfdac0521dabb05da3d90b768353f5"
         },
         {
           "tag": "section",
@@ -2311,23 +2311,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "f43bd77a9f6222f9b218de56d40942615cea0052dd2190a10e9204ca6d650258",
-      "expectedHtmlBytes": 45576,
+      "expectedHtmlSha256": "7790e8d54d86486c4fff50b39de83932a6b5620ac0f274b9dfed5b2533a60298",
+      "expectedHtmlBytes": 45484,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "41664d5ff6703902e43b58ca90e3746a7f0ecc11bc1fa883bc5c2ea322a22d1a",
       "expectedTocCount": 4,
-      "expectedTextHash": "a32e59d9da4e883a0c4ea67c60deeccca5415ec614035a6ab47cdb1c3a2e81b7",
-      "sourceTextTokensSha256": "cf1f4c1837fe8015a3ca4e633cd4235c797727a9ecf41a0375bb96228ed60d88",
-      "renderedTextTokensSha256": "cf1f4c1837fe8015a3ca4e633cd4235c797727a9ecf41a0375bb96228ed60d88",
+      "expectedTextHash": "928229f6ae1fe2c44ad1303d2367458423b1dfd4d1b1323677646f8771d0a8f9",
+      "sourceTextTokensSha256": "7cf901dca387f58c31765ff18067dc6077d3408154812f2a8a592c2d2b4c3d75",
+      "renderedTextTokensSha256": "7cf901dca387f58c31765ff18067dc6077d3408154812f2a8a592c2d2b4c3d75",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 96,
+        "p": 95,
         "main": 1,
         "h2": 4,
         "aside": 2,
@@ -2345,7 +2345,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 96,
+        "p": 95,
         "h2": 4,
         "aside": 2,
         "a": 16,
@@ -2370,8 +2370,8 @@
       "subtitle": "取消訂閱、記憶刪除、契約終止與難以倒轉的結果",
       "sourceFile": "source/07.html",
       "sourceArchiveEntry": "07_停止訂閱以後還有哪些事停不下來.html",
-      "sourceSha256": "d7e8206aed4bc51ef9667aaf71c6401e98f1713293c2e1336772a34f8d4c8259",
-      "sourceBytes": 76053,
+      "sourceSha256": "8745a7f3532ba380132c9deeb4a494fb8cad4eded8e06043febbb7210b45ce23",
+      "sourceBytes": 75952,
       "cover": {
         "src": "/article-images/28b45f6827f463a0.jpeg",
         "width": 1344,
@@ -2522,8 +2522,8 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 236,
-          "textSha256": "291220d4d10cf940d3e02c422a7745c08302dadbb7193fda2344719538bdc18e"
+          "textCharacters": 239,
+          "textSha256": "5831207abd916b80225172bc60e36287d1fffb79dff43b79d998946d249eb259"
         },
         {
           "tag": "main",
@@ -2534,8 +2534,8 @@
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1605,
-          "textSha256": "581fdcae14bbf337e6c5cbca8095575521eb730dad1fa880a8564b81dec97126"
+          "textCharacters": 1532,
+          "textSha256": "1109d84a5606d8ec3835f3a38d68a6c9a2f8341126538f832caf373835f4090d"
         },
         {
           "tag": "section",
@@ -2550,23 +2550,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "cbffcb3b8feb4cf3e805496eb8d8c889af8b283747ea4b3e40f3067079ed99c2",
-      "expectedHtmlBytes": 46178,
+      "expectedHtmlSha256": "7760789c97c6c850693994f28e5d21988f9850042599c0a346574adf75646f40",
+      "expectedHtmlBytes": 46077,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "56df1e3c0870e061a5afd70ac49d504aca2f912566a7be5353357442031345bd",
       "expectedTocCount": 7,
-      "expectedTextHash": "0f50ebaede2fe005c1f60b1d771f16c9cac516ec8e8eb7e44517d976b82ac570",
-      "sourceTextTokensSha256": "960d4a2d2c69f3d274a84f27db5011e061da774f7083a1f7b2b85b4190126830",
-      "renderedTextTokensSha256": "960d4a2d2c69f3d274a84f27db5011e061da774f7083a1f7b2b85b4190126830",
+      "expectedTextHash": "b4018ba64d76f5b43404f1aae79d0e93d116d9e5aac3ddfc073f2b78543ed8ed",
+      "sourceTextTokensSha256": "5d68262e15eb9a069412f9122f5c04ec66416784e56ae2bd16726d19196649ee",
+      "renderedTextTokensSha256": "5d68262e15eb9a069412f9122f5c04ec66416784e56ae2bd16726d19196649ee",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 95,
+        "p": 94,
         "main": 1,
         "h2": 7,
         "aside": 2,
@@ -2584,7 +2584,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 95,
+        "p": 94,
         "h2": 7,
         "aside": 2,
         "a": 17,
@@ -2609,8 +2609,8 @@
       "subtitle": "個人財務試算、家庭現金流與受監理金融建議",
       "sourceFile": "source/08.html",
       "sourceArchiveEntry": "08_退休計畫算得很漂亮帳單卻要自己付.html",
-      "sourceSha256": "e0e30b7bebec4ed8faa20831206d8107709a60f54e0848c321cbdd901e6e934f",
-      "sourceBytes": 75027,
+      "sourceSha256": "aac94791d9670c60580138a64c0cd3cee42b8bf919ff5e94a521533ef96c0de8",
+      "sourceBytes": 74917,
       "cover": {
         "src": "/article-images/d5799abc8e516dc9.jpg",
         "width": 1344,
@@ -2761,8 +2761,8 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 221,
-          "textSha256": "07ee9fde970815dca39c43dca56f2e1f4aeac5c4f3ba846202a5e12d9aa91c2e"
+          "textCharacters": 222,
+          "textSha256": "76e4ca6effd9fe09dcddaa8dfd01cb82441682914061e90ca5622562f8e90d2b"
         },
         {
           "tag": "main",
@@ -2773,8 +2773,8 @@
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1352,
-          "textSha256": "cd37b9226e761fb7f44723b1b290def0f13588a412bcc8d347135694a18bd5c0"
+          "textCharacters": 1278,
+          "textSha256": "f6a63ce3ac9a01ed80c5194575edbdc6907693d2f069c76e8d914b908b5502bf"
         },
         {
           "tag": "section",
@@ -2789,23 +2789,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "14d7d46a4afb391d70c6d2377539dc36bf48e8f67b332cc1bd07371b43af0e04",
-      "expectedHtmlBytes": 45194,
+      "expectedHtmlSha256": "887f616af2be7e467dd8713e2fe46693efeed8f73a6736e8fa72d193d2889871",
+      "expectedHtmlBytes": 45084,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "d7cef0c1f5305f7e58c6eb315b8f1f453a043b793453d7fa20a144e9a79924ac",
       "expectedTocCount": 8,
-      "expectedTextHash": "95bd6dc631eecbfbaa2f1bb897836c8e29c267f9ce4f327a5c42b508f97d16b1",
-      "sourceTextTokensSha256": "1508853363d7b857307c1b5634001e78943e69d43151b96128735357edeaa6f2",
-      "renderedTextTokensSha256": "1508853363d7b857307c1b5634001e78943e69d43151b96128735357edeaa6f2",
+      "expectedTextHash": "2c2916248754831338ffcbb194c0047affaeb4230856b7c4ca9afb2d8afeb86d",
+      "sourceTextTokensSha256": "4c36ef82843899c926b02c0f4dc4b097a90061127be732b71c07eb4b22e4a2cf",
+      "renderedTextTokensSha256": "4c36ef82843899c926b02c0f4dc4b097a90061127be732b71c07eb4b22e4a2cf",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 93,
+        "p": 92,
         "main": 1,
         "h2": 8,
         "aside": 2,
@@ -2823,7 +2823,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 93,
+        "p": 92,
         "h2": 8,
         "aside": 2,
         "a": 16,
@@ -2848,8 +2848,8 @@
       "subtitle": "AI 履歷、招聘篩選與工作能力的可信度",
       "sourceFile": "source/09.html",
       "sourceArchiveEntry": "09_履歷送到了機會卻沒有抵達.html",
-      "sourceSha256": "8698df2f50c4675d157330d0da8e4d78d0e1da17a71ffc23e29f07fa3289ac6a",
-      "sourceBytes": 74699,
+      "sourceSha256": "8065487272aa853d50f56f79a5d1dd5dde2cf04566ba4187aa922d3ca10ae6cc",
+      "sourceBytes": 74628,
       "cover": {
         "src": "/article-images/708b5a278900634e.jpg",
         "width": 1344,
@@ -3000,20 +3000,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 219,
-          "textSha256": "c88677f0816a79010a31209734e4a1280e833c47b5ee4726c541715f737d66cb"
+          "textCharacters": 223,
+          "textSha256": "d2fed2c722319923745766290a1aea1eb097a89190996b17da4b79f002a26948"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9246,
-          "textSha256": "21fa11e44c0c53fa87a0604ca9abadccd4c522354556a463d362e62c5dee7247"
+          "textCharacters": 9253,
+          "textSha256": "3c636f693b32a2496240f0c431e95c030885469860a75e21f8973965189e449c"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1326,
-          "textSha256": "36957a289ff9dd4648fd5fac9c2f3837f0563badb07599033d740fc05f0fd4ba"
+          "textCharacters": 1255,
+          "textSha256": "6a9c329c3f95b5cf139b8d20e44d0034e7821447d1cdbe33a054f6a3421f4c7c"
         },
         {
           "tag": "section",
@@ -3028,23 +3028,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "e11fc8bea0dbbf0efaeb87e687bf5eca7a805bea69413855bc2b62b5e4504f48",
-      "expectedHtmlBytes": 44815,
+      "expectedHtmlSha256": "a9b536242aec62be5f36705de0ece588ff75ee297d5db14773253237b2fa8eb0",
+      "expectedHtmlBytes": 44744,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "720d11e0ecdd5ec86f78dc46b02f1210f4bc802fe396b52cc8f3c9c03411f728",
       "expectedTocCount": 6,
-      "expectedTextHash": "335837359af2718e65401f3d0fd18f71789bc0d96bcb2f01715d8b18480e4c33",
-      "sourceTextTokensSha256": "077aa246121f5f5802794ca69d03b44bb323adecd5961b01247b91487b9d804c",
-      "renderedTextTokensSha256": "077aa246121f5f5802794ca69d03b44bb323adecd5961b01247b91487b9d804c",
+      "expectedTextHash": "81d7844c2784e3f0041dbf3f06d99449a33a8658845e9f36369bef89f37180f7",
+      "sourceTextTokensSha256": "f96b5887c74de1c0a5add6255842532893ccad4e798a2b476a43910df8946e02",
+      "renderedTextTokensSha256": "f96b5887c74de1c0a5add6255842532893ccad4e798a2b476a43910df8946e02",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 95,
+        "p": 94,
         "main": 1,
         "h2": 6,
         "aside": 2,
@@ -3062,7 +3062,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 95,
+        "p": 94,
         "h2": 6,
         "aside": 2,
         "a": 16,
@@ -3087,8 +3087,8 @@
       "subtitle": "AI 法律求助、法源時點、程序期限與權利保存",
       "sourceFile": "source/10.html",
       "sourceArchiveEntry": "10_法律問題問了AI期限仍在倒數.html",
-      "sourceSha256": "713e3f311bf22cbbf36a4bb0a2dd6194e84cb3e762287fc6d60090baaec83ad8",
-      "sourceBytes": 75728,
+      "sourceSha256": "a50445500ab5618b045f85ebe4fff05abd46b540895f060ed22ef81ab9615bad",
+      "sourceBytes": 75547,
       "cover": {
         "src": "/article-images/c0e190adf1fc5c07.jpeg",
         "width": 1344,
@@ -3239,8 +3239,8 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 219,
-          "textSha256": "be738373536ae92364a77aad5e42e3504f55b23dbcfb86085f93f7f177bc9dcd"
+          "textCharacters": 226,
+          "textSha256": "2028ea01f483a4d344f6b2754091f87c9ea169fb130a69d54c20023cbbd2922d"
         },
         {
           "tag": "main",
@@ -3251,8 +3251,8 @@
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1492,
-          "textSha256": "1d9deabee0d72a7655cc3896c9883ae2da934b9350582a310ff5d411ffa72df3"
+          "textCharacters": 1352,
+          "textSha256": "ac1e8ab0f17af7bb04c98cc31292f7b55007a835a0bd20c4df941dafd64bf34c"
         },
         {
           "tag": "section",
@@ -3267,23 +3267,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "8ec5ea41f51c6da0e4e1184a1f8d0f0c0e08c3da34740a7d75bbc15971f6495c",
-      "expectedHtmlBytes": 45867,
+      "expectedHtmlSha256": "d631920b76aeec852280ec5ec1b5b5e1e627530ee191149541aa2c3b8c31f96c",
+      "expectedHtmlBytes": 45686,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "a8b8179a5b013fc186bb6c0f0dab858e0c4cc95e74cad260a2df4d9f3d3c2d92",
       "expectedTocCount": 7,
-      "expectedTextHash": "f5159eb8117268f680b5e4b9352badf667cf94347116f8e7c6e97212452b355e",
-      "sourceTextTokensSha256": "d37ad37d2330a367a8902925c6f4efe4a9e9ac8e92c7d5d1e2af2a702922d8db",
-      "renderedTextTokensSha256": "d37ad37d2330a367a8902925c6f4efe4a9e9ac8e92c7d5d1e2af2a702922d8db",
+      "expectedTextHash": "8124a4c8ef556b8919d3f1ec06d9317dcd499f63300e0ac29a94104da612dfb9",
+      "sourceTextTokensSha256": "cdbf778ac858ade7d84940a51e82e1dfa0aa2a244056896a65d269a10c1a6724",
+      "renderedTextTokensSha256": "cdbf778ac858ade7d84940a51e82e1dfa0aa2a244056896a65d269a10c1a6724",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 96,
+        "p": 94,
         "main": 1,
         "h2": 7,
         "aside": 2,
@@ -3301,7 +3301,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 96,
+        "p": 94,
         "h2": 7,
         "aside": 2,
         "a": 17,
@@ -3326,8 +3326,8 @@
       "subtitle": "AI 健康建議、醫療判斷與無法回復的處置時間",
       "sourceFile": "source/11.html",
       "sourceArchiveEntry": "11_AI說可以先觀察病情卻不會跟著停下來.html",
-      "sourceSha256": "686ad7e74ec385cf249cfb591d2d15d06efc7b98acc61832219951e8802379a8",
-      "sourceBytes": 75436,
+      "sourceSha256": "ebc33d87cd7220cd46e9a4c54e924c9161493c2a1f966452f930027222d2f4fe",
+      "sourceBytes": 75240,
       "cover": {
         "src": "/article-images/ae47803e2806f1e8.jpg",
         "width": 1344,
@@ -3478,8 +3478,8 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 218,
-          "textSha256": "15bfffdc651c52403924c35479b3dd970eebba494491d9f3cc4d56af7205d7af"
+          "textCharacters": 221,
+          "textSha256": "2562e05c0f70fcab692bbca3227abdfc2a9611ea71d1f83d2529f120b78b6f88"
         },
         {
           "tag": "main",
@@ -3490,8 +3490,8 @@
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1484,
-          "textSha256": "8e6e0cbf6a8a6ba724fdd37f33ee0bcdd8d60e10423c1958a90ad2390615637d"
+          "textCharacters": 1343,
+          "textSha256": "51cd61869d6aa2e75662ad6d11506d51a01cdc708c629425886ffbf34a8649a5"
         },
         {
           "tag": "section",
@@ -3506,23 +3506,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "c796ef40c220a402858b3edc7a79f200e9a0303dbb50e14df903705fb7f979f9",
-      "expectedHtmlBytes": 45563,
+      "expectedHtmlSha256": "060b1a9018a2e89c918953f27523687397c59406d954f0544fc963ee8169013c",
+      "expectedHtmlBytes": 45367,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "50cf9e95ddd0537526d6bce1ef5957651e4a621d2764ad577a282b74b818942f",
       "expectedTocCount": 7,
-      "expectedTextHash": "d8cdf1a43472f4842b108490f6c05a434f8f130f99e4ebd1b4f88a5cf51e4326",
-      "sourceTextTokensSha256": "caedbaf9f165957e52c70e87dc69c1934fae37d87fae43277b0b73501631871f",
-      "renderedTextTokensSha256": "caedbaf9f165957e52c70e87dc69c1934fae37d87fae43277b0b73501631871f",
+      "expectedTextHash": "318bc2e32d6f3f3b5993e98dc7a9c0150c99eb6a84807add7b25f54676390942",
+      "sourceTextTokensSha256": "71f9cabb2d0257d5bd23c90ed99d377a2a07ffc7b825e0cb88eb9c7af5772648",
+      "renderedTextTokensSha256": "71f9cabb2d0257d5bd23c90ed99d377a2a07ffc7b825e0cb88eb9c7af5772648",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 95,
+        "p": 93,
         "main": 1,
         "h2": 7,
         "aside": 2,
@@ -3540,7 +3540,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 95,
+        "p": 93,
         "h2": 7,
         "aside": 2,
         "a": 17,
@@ -3565,8 +3565,8 @@
       "subtitle": "AI 情感陪伴、資料信任與家庭照護的新界線",
       "sourceFile": "source/12.html",
       "sourceArchiveEntry": "12_比家人更早知道心事的是誰.html",
-      "sourceSha256": "0b3260ad061fdf4bc462601bb8c1b9175fcd258ad3c9541cd9a065a21890ab7a",
-      "sourceBytes": 75736,
+      "sourceSha256": "e620c4991fc5b4d04b2b1cba0cd576731f9881a45ac7ef5b4c62aadbf8dca129",
+      "sourceBytes": 75668,
       "cover": {
         "src": "/article-images/0ad2924c8da5cb91.jpg",
         "width": 1344,
@@ -3717,20 +3717,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 230,
-          "textSha256": "d983e3b615c56cf100166017988e6c8aadfff80e74e1c8819c17c822bdfc321c"
+          "textCharacters": 236,
+          "textSha256": "9a4f48c697d115c52c3f33d24e7ca042fad7e5512ff0e017ca8b0f572a747e36"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9520,
-          "textSha256": "b022da794073e7c38243c8cc233f9e0bd6e12c8d8ef7a9f9c95b316a02f65c9d"
+          "textCharacters": 9528,
+          "textSha256": "79890d770b94040c488f9cc55753147400cf3bbf8b0046f6bb5a1d80b61906a0"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1434,
-          "textSha256": "dc414eaede52c262f1c51db2890613d2bb2492f7ad11ed84ec531452ffabf5b8"
+          "textCharacters": 1361,
+          "textSha256": "ec860287a4f01d549a5316e80dd8fb58a7288b2240a32269ad53681439e19305"
         },
         {
           "tag": "section",
@@ -3745,23 +3745,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "cc493bfbba5238406bf8cddc0f635cda2faa648b451d08433f3fb1afc0a08752",
-      "expectedHtmlBytes": 45915,
+      "expectedHtmlSha256": "86662031949142bfcd4a4d19622eb264f9aa81299bc08fd321df471ea34061fc",
+      "expectedHtmlBytes": 45847,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "de22d879d38a39bc6d05c7e46711489ca10e8d1e43020aee3974d30558569276",
       "expectedTocCount": 8,
-      "expectedTextHash": "225f5abbded6e474f705a550dded4e2d6a749c7c3691d2c25115c1b20936ce25",
-      "sourceTextTokensSha256": "2b56084592c2059bd0aac87c5d4aaddae86ec4d4c48330aff052f4d0c2f017dc",
-      "renderedTextTokensSha256": "2b56084592c2059bd0aac87c5d4aaddae86ec4d4c48330aff052f4d0c2f017dc",
+      "expectedTextHash": "03484588145afbbd4332bb254229de8b881a13cf014dddf9ddbb74b71c666bbf",
+      "sourceTextTokensSha256": "71989236cee6e837f29190e65c4f4f678e24896912556bef9e267bf79f94b4d1",
+      "renderedTextTokensSha256": "71989236cee6e837f29190e65c4f4f678e24896912556bef9e267bf79f94b4d1",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 92,
+        "p": 91,
         "main": 1,
         "h2": 8,
         "aside": 2,
@@ -3779,7 +3779,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 92,
+        "p": 91,
         "h2": 8,
         "aside": 2,
         "a": 17,
@@ -3804,8 +3804,8 @@
       "subtitle": "資料與行動的對象錯配、代理交易保障及外部數位足跡",
       "sourceFile": "source/13.html",
       "sourceArchiveEntry": "13_AI認錯了資料為什麼付款與住址揭露仍然繼續.html",
-      "sourceSha256": "5b0b845172a621f6aa54077fb0a330b75ed4b637d7a82aaed1598ff4db273ee0",
-      "sourceBytes": 76674,
+      "sourceSha256": "16a1e4a1b1cf1205410d5572343fdf246a30b8e151b754f9b3b5d4b5906b76cb",
+      "sourceBytes": 76653,
       "cover": {
         "src": "/article-images/8fd5002e01c26214.jpeg",
         "width": 1344,
@@ -3956,20 +3956,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 213,
-          "textSha256": "5afdf0874e3cde5353a0a002d59c1ce5e13e4da593d1e76a429e7c1b33241a28"
+          "textCharacters": 218,
+          "textSha256": "63848c97fcdc3f7f61a19e6b140975fdbe6d48c2fcd6955a19d290a3ed58712d"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9907,
-          "textSha256": "1beb899f085135671613a262e900bb7e842baae76b03c0309f429b8c8af2553e"
+          "textCharacters": 9913,
+          "textSha256": "09eda2a48d67f6f7f398fa8d58a59377d1bc23eeaf886f10ffd4c1378335651f"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1090,
-          "textSha256": "8a4ffec9aed6843a8cdd9bd6caaaeb7a82281a8c866c5bba08f137afc5b42d24"
+          "textCharacters": 1072,
+          "textSha256": "48274849e21fce561cd3862b4823b0726680fbe75b3515499b203653f353e9a4"
         },
         {
           "tag": "section",
@@ -3984,16 +3984,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "862ccbabecc2de5f70fe7d39f4a19b244d0e3ea951588d25f126cd825a22abda",
-      "expectedHtmlBytes": 47109,
+      "expectedHtmlSha256": "e108a1d2dc7d1f05e6fa92ea32e8c61c28b167efff33985fac8d8e0ac75909d4",
+      "expectedHtmlBytes": 47088,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "52ab0524c4ddd0b0c4c2e11d23dbb8df6f24e103709e6728546877a5e3015368",
       "expectedTocCount": 16,
-      "expectedTextHash": "3d92d46c70f87b08f8d634fcd172b410c9cb410a1aa9bbab9a0184b2dfae6c0d",
-      "sourceTextTokensSha256": "6e9648f0d921a64f2d3dd01b3d40872863d5664aeb6919a61d92d1f734529c24",
-      "renderedTextTokensSha256": "6e9648f0d921a64f2d3dd01b3d40872863d5664aeb6919a61d92d1f734529c24",
+      "expectedTextHash": "efe7a714d56f1662805d837bb75659c4247bd66fe005e0cb8d8ed4477d99435d",
+      "sourceTextTokensSha256": "90848346c7abaf72df489df2d29a2b09ec6ee5e8f16197c097bb8a17d3a645fd",
+      "renderedTextTokensSha256": "90848346c7abaf72df489df2d29a2b09ec6ee5e8f16197c097bb8a17d3a645fd",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -4043,8 +4043,8 @@
       "subtitle": "替代存取途徑、分享可發現性與跨產品資料路徑",
       "sourceFile": "source/14.html",
       "sourceArchiveEntry": "14_不讀取不公開的承諾禁得起另一條路的檢驗嗎.html",
-      "sourceSha256": "c6a683462c62324ad1e6de7632e11b46a387cb513030fa21a1a77c2ac5e80459",
-      "sourceBytes": 80045,
+      "sourceSha256": "5fa69c10dec53fda5121c898d55eaa0606c716c9cfd6be374f805165e64fca96",
+      "sourceBytes": 80009,
       "cover": {
         "src": "/article-images/8ab079463ff96a35.jpeg",
         "width": 1344,
@@ -4195,20 +4195,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 275,
-          "textSha256": "0d835f33b791217a3840e34e70fb58ed37ad72326d955b81e5bc19ff35347fc4"
+          "textCharacters": 280,
+          "textSha256": "4f065f0718bf251ce18d77ad298496dbb0e8d0254d016d43c9cab35b9bf06620"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 10689,
-          "textSha256": "576a10ecc169609118e9664789cc653ff9a354e171ada8dda07bd2f554eba1cc"
+          "textCharacters": 10696,
+          "textSha256": "0a8afe36f8ee5507250a5f50e9af893e48ccc89e0ea3b35ca58ba22f1e498597"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1303,
-          "textSha256": "d0a11da59e32a3835c17790406cf57fb91cb9ff880a7d97545369ac4fb04cedc"
+          "textCharacters": 1279,
+          "textSha256": "833ea8d75b6239c26cb0f80a38a87a0239a8239de0b3e31a5e7690544a218c74"
         },
         {
           "tag": "section",
@@ -4223,16 +4223,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "9a604d57ab5f8f616d27b38ed487317929b479c3c5cbfc6c99cf386cdd721910",
-      "expectedHtmlBytes": 50554,
+      "expectedHtmlSha256": "7fb10c0778de7969dda5e980efc4e995134ad849168373c6f8d5f40366a4f26c",
+      "expectedHtmlBytes": 50518,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "c76ea0c8c24855d0f4ffdb59c63e254c1918f252bf5994d78d801a149678c920",
       "expectedTocCount": 18,
-      "expectedTextHash": "cf087a3655a3d02778baf29d5256b6fa5ad62484a8a0329c3753d7bc05203e16",
-      "sourceTextTokensSha256": "68078f8d3f77bfdf4f94403779ed1ef48119da107088d40e653716a097862dc6",
-      "renderedTextTokensSha256": "68078f8d3f77bfdf4f94403779ed1ef48119da107088d40e653716a097862dc6",
+      "expectedTextHash": "5ad9fcfa68a734e59699a110e7fb218ed049583d8c5e2704559b4942a9bfacea",
+      "sourceTextTokensSha256": "6d34632269b1cc188e9166f30c90ef383bdf695486986c51dc3dbdc045e4990b",
+      "renderedTextTokensSha256": "6d34632269b1cc188e9166f30c90ef383bdf695486986c51dc3dbdc045e4990b",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -4282,8 +4282,8 @@
       "subtitle": "殘留憑證、惡意記憶與備份復原的再觸發風險",
       "sourceFile": "source/15.html",
       "sourceArchiveEntry": "15_漏洞補好了被劫持的AI就能重新上線嗎.html",
-      "sourceSha256": "81734bc9462852bd903d835b9d40c6d9c731c8b490e4358bbe59be77e8d9e74d",
-      "sourceBytes": 79965,
+      "sourceSha256": "cf6521908f23df165686097acbf121a1e5ccda8ecc2ec5969da1892652c38ecc",
+      "sourceBytes": 79908,
       "cover": {
         "src": "/article-images/3d035659e99e904a.jpeg",
         "width": 1344,
@@ -4434,20 +4434,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 280,
-          "textSha256": "b5c48fdccb8f0084468bdedf7f3ee97c47289fbb1a0ad2c2754b577fbca0e12d"
+          "textCharacters": 284,
+          "textSha256": "a711c617e84ba08a00f0d0549418c43f66653669f9970281667e6e3f9bf501a9"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 10784,
-          "textSha256": "a0446ad8f6193c1272ae28824f12b54c300fc9495d93569780bc630429b4b603"
+          "textCharacters": 10790,
+          "textSha256": "c6d21457c6f43f22ceb1ccc4431a7327d7bbfd9bb3232be5956af24f314317f2"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1195,
-          "textSha256": "c6f9f1ba746ee2e7f208b5c3695859f05ca880727377eab105c428f136fb87bb"
+          "textCharacters": 1166,
+          "textSha256": "af2bb2a894bd884842271e5fbcf2ab4fc003f9d1078b396245aa86e8ee90981b"
         },
         {
           "tag": "section",
@@ -4462,16 +4462,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "40c2b301951841083a052ff0a369424a8a71807c4aac0f9b9fcf571791d1c43f",
-      "expectedHtmlBytes": 50494,
+      "expectedHtmlSha256": "5b45d26551885e7e29c4118a8c959c81ce927377860c9abb32d8dfd692b7f169",
+      "expectedHtmlBytes": 50437,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "e07411f116cbad0842f56773448209cce762552c528a40281c9c3f001173f53e",
       "expectedTocCount": 18,
-      "expectedTextHash": "d5504fdb2a0dfd97f52bb9e2c56bc327b293cee1f53a823004751d1e0c19fcdc",
-      "sourceTextTokensSha256": "e47660ee6d060c2b241ee10ca30d871d4dac63e7d7990a1cec7df9c3336c4bd5",
-      "renderedTextTokensSha256": "e47660ee6d060c2b241ee10ca30d871d4dac63e7d7990a1cec7df9c3336c4bd5",
+      "expectedTextHash": "87b439b567c386ada1647206c7eb4e82968dc7f171ffd1e9e5ba19d962e004e1",
+      "sourceTextTokensSha256": "523d5318651426ca0ddbfd09568aeb5d73534f362698939a95234e79e68247f2",
+      "renderedTextTokensSha256": "523d5318651426ca0ddbfd09568aeb5d73534f362698939a95234e79e68247f2",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -4521,8 +4521,8 @@
       "subtitle": "非使用者、代理行為歸屬與兒少資料的拆分",
       "sourceFile": "source/16.html",
       "sourceArchiveEntry": "16_別人的幾段對話能被拼成你的人物檔案嗎.html",
-      "sourceSha256": "d1fec470b1ca94efc0a79b32296f7854b1ff45832b40ee35022d706e653f020a",
-      "sourceBytes": 84211,
+      "sourceSha256": "cecbaa5f51891a6fc4e059072f7d0b8eb70cc0b26303832043bede73e49280ad",
+      "sourceBytes": 84130,
       "cover": {
         "src": "/article-images/6bf82c9bd8743ac9.jpeg",
         "width": 1344,
@@ -4673,20 +4673,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 272,
-          "textSha256": "46b0a5f9bf47f16d1d41ca14e0bdde1d3abc9fdeb6a1b44a1da34ea298d2f357"
+          "textCharacters": 275,
+          "textSha256": "0a66c11c5806df917d1c6ae0db2bb3764ce6b4052cf3125d194e151dc55e3598"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 12036,
-          "textSha256": "93b0f523408ee21e180c5c9cb557fc3eaaa660c784b94196be6a09257c852659"
+          "textCharacters": 12035,
+          "textSha256": "13545279c0f05069a6c56bbef1424736da7f451b2774959913a1768e5c523169"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1336,
-          "textSha256": "ca76fdeeb04acc0aafd7c4a3afff1c81ff9fe832ed28d94a42f99c316ef02471"
+          "textCharacters": 1307,
+          "textSha256": "9196a8d89f1f5ca82f9635fffc29b592ecbfd2765b02245953767a4354283048"
         },
         {
           "tag": "section",
@@ -4701,16 +4701,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "7f8b7436d12078e19000d5c57ec8efffd108acf9c7f463a204af85683835eeaf",
-      "expectedHtmlBytes": 54813,
+      "expectedHtmlSha256": "3c94a9ecebd506d8816af26c29d6678b99aea56cddcb09c888516bb0a74ca68f",
+      "expectedHtmlBytes": 54732,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "8de65106b5de77f15b18e50ce5de5cde3d2e9e947a379bfc4598557780826afd",
       "expectedTocCount": 20,
-      "expectedTextHash": "ebb0c5a0d530edb82046f78168dff2565e72581b86d2b8efca10e46a72b1a355",
-      "sourceTextTokensSha256": "507ae5d382c811a401febd3fe548555a8580b0a8f8474e2b1af28ed9a752ddd1",
-      "renderedTextTokensSha256": "507ae5d382c811a401febd3fe548555a8580b0a8f8474e2b1af28ed9a752ddd1",
+      "expectedTextHash": "93a36b5b3296691758d329afcf1258962ffaf2bec4450610843455b021fbe206",
+      "sourceTextTokensSha256": "01da117ab115de900303d0e9cd2d22a34859dc9b3e6e71892e6f3149ac4bd86c",
+      "renderedTextTokensSha256": "01da117ab115de900303d0e9cd2d22a34859dc9b3e6e71892e6f3149ac4bd86c",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -4760,8 +4760,8 @@
       "subtitle": "服務身分、帳號依賴與可驗證的退出範圍",
       "sourceFile": "source/17.html",
       "sourceArchiveEntry": "17_名字像同一個AI登入與扣款的究竟是誰.html",
-      "sourceSha256": "a3282be2516631eb4ab459ecad38af9de528c1e2dace19901dcda360f8755bff",
-      "sourceBytes": 83464,
+      "sourceSha256": "62f6b994a7772c142e8f1684cb5ad4c678e7a33eb9d2b3de82bca6a7465f0d3d",
+      "sourceBytes": 83407,
       "cover": {
         "src": "/article-images/f868c4bdd0c67bb2.jpeg",
         "width": 1344,
@@ -4912,20 +4912,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 273,
-          "textSha256": "27988f81c13abd1cfaed8b22e152f720d15d3dd5bb54ca4b5970605c430e1b80"
+          "textCharacters": 276,
+          "textSha256": "9a7af7d34fd9185f6bd387f9ebbf478db7bb653d277f51b04bf00d9cc512edfc"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 11860,
-          "textSha256": "0e9239ad4bf64ce065b903180e15a616f0885ca61060cf61bd7855ae2d7548b3"
+          "textCharacters": 11862,
+          "textSha256": "051a0ceeba2fa16c48eed84e7d8d61bae1823219c8089ff57c5c294bf580f32c"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1291,
-          "textSha256": "4df3f80819484a846a2b78aec6bc50eb5a421cd3338c8a11453c57705871143a"
+          "textCharacters": 1267,
+          "textSha256": "70a88ab56ccf90b1ee5566eef958b2ddb6afd648f7b12eb3cbe8d608289be370"
         },
         {
           "tag": "section",
@@ -4940,16 +4940,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "37591e73d7ab4b430e05864f963c8679cdf5c067a8116815bdc3189fdda6c2c0",
-      "expectedHtmlBytes": 54075,
+      "expectedHtmlSha256": "b3d4bb66a172a75d71a2beb33018bc2311705a7655f10b80192d90422eb6e189",
+      "expectedHtmlBytes": 54018,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "7da5122a27994cfd7fd76e388d802e6970c686b791ab09df8bcbc787d363679e",
       "expectedTocCount": 20,
-      "expectedTextHash": "d8022047931e93cba234a151a977d861bb8e5832176dce831e4bd487fd055291",
-      "sourceTextTokensSha256": "7bf093ec8bcd60d5e7fede67c8e049b1e5927786291f54ed8823b33a76e48165",
-      "renderedTextTokensSha256": "7bf093ec8bcd60d5e7fede67c8e049b1e5927786291f54ed8823b33a76e48165",
+      "expectedTextHash": "a09a6f31bb4836d5c49b0fcbb58c168d098598385bcbdd2157b8b6846ca81c70",
+      "sourceTextTokensSha256": "e56d55f23f4c42087058594716972ead60046d86c911f7461054a379ee67534f",
+      "renderedTextTokensSha256": "e56d55f23f4c42087058594716972ead60046d86c911f7461054a379ee67534f",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -4999,8 +4999,8 @@
       "subtitle": "情感依賴、累積互動風險與安全宣稱的證據範圍",
       "sourceFile": "source/18.html",
       "sourceArchiveEntry": "18_單次回覆通過測試長時間陪聊為何仍可能失守.html",
-      "sourceSha256": "f643ce8b1bce9d6156b5e5af701264f4e7441ee882dc0ae049b6ba134e9c1f88",
-      "sourceBytes": 85782,
+      "sourceSha256": "18df4e373c7debc506bd5d519e9a54127470d61ee60b8a7c79dba76f3bd487d0",
+      "sourceBytes": 85728,
       "cover": {
         "src": "/article-images/0711194f3854be83.jpeg",
         "width": 1344,
@@ -5151,20 +5151,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 298,
-          "textSha256": "4aeb20b7e141a3b2d47be21a482af3e7d6c515f3572008216f26f8a8a96d9982"
+          "textCharacters": 305,
+          "textSha256": "0c0b1a644eabdbe75e78de29a4ced40551125bd0fa7825796103b0560a0e36ae"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 12061,
-          "textSha256": "f7eca7c7cec4e39f802307a8bbe47682a4f27023cfff651d267bc5acfc5af67a"
+          "textCharacters": 12065,
+          "textSha256": "484542ddd852e01c60ef7f7480d76cfb301d06b1f05c7f41d087c2622127b2ce"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1786,
-          "textSha256": "b3640fd4b2469b5e453d482a1f5dc78f4a8dfc67c191104cd2e6e62651e930a1"
+          "textCharacters": 1757,
+          "textSha256": "dec50e34c3fde956c2347a71f2578a8b878bd28c0fd532da1cf864557957fbd6"
         },
         {
           "tag": "section",
@@ -5179,16 +5179,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "00414ca1e728a0fdb669bccee3402ad8cd8baa45f69755a8364220d926935311",
-      "expectedHtmlBytes": 56410,
+      "expectedHtmlSha256": "0e2ab683a6093f102fc62dc874356838f1c2cdf3c4b89937a54df00890c9564f",
+      "expectedHtmlBytes": 56356,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "068e43486287ded11385ded4858a4f6f562cdb619155cbf00949702a8b9304a8",
       "expectedTocCount": 21,
-      "expectedTextHash": "8e790dd6aac63ef36b0dad6f5b1b1c8e197bcabae4cae0d99c50f99ca4488172",
-      "sourceTextTokensSha256": "56a7f6e1ca1f935f1fac78a0496894c9180c6ab0d11368bd706a43b5630b7c29",
-      "renderedTextTokensSha256": "56a7f6e1ca1f935f1fac78a0496894c9180c6ab0d11368bd706a43b5630b7c29",
+      "expectedTextHash": "d633c4a769fdbce72870ed558f52923501e096193b7769a265582dd8ce21188f",
+      "sourceTextTokensSha256": "d5aabb998b803d4dbdcac1f6de5febaa9447f24886a5d91d8f0af4da3868018a",
+      "renderedTextTokensSha256": "d5aabb998b803d4dbdcac1f6de5febaa9447f24886a5d91d8f0af4da3868018a",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -5238,8 +5238,8 @@
       "subtitle": "受騙授權付款、支付補償與外洩資訊的後續利用",
       "sourceFile": "source/19.html",
       "sourceArchiveEntry": "19_錢是本人匯的深偽詐騙就只能自己承擔嗎.html",
-      "sourceSha256": "ebf7f40061d95aa3b3b10fa5a88f002b565e4d1177a8816a11609a11cadf3794",
-      "sourceBytes": 81003,
+      "sourceSha256": "360c60cf5f410c1cda33bddd388b29a35b66ba0c13beb91c266550e2a5bf0528",
+      "sourceBytes": 80787,
       "cover": {
         "src": "/article-images/ab96dba492175ba7.jpeg",
         "width": 1344,
@@ -5390,20 +5390,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 305,
-          "textSha256": "3134a0499b7391e93e0789b85a43cc31553dd365946166b624a68ddb96236bdc"
+          "textCharacters": 306,
+          "textSha256": "eabfe33388afdcd1cb48d181d14a9474e59c9d8b5ed7422cfbcb170c813c5cc3"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 10818,
-          "textSha256": "0f8b171a5ceaed37a43c7e0ce8181e459cd9919e9fe2f79f72a9465fb8bad251"
+          "textCharacters": 10784,
+          "textSha256": "19611886e30cfd8e498461921f79d31c113eaa686cc26a0317d1c6a3a944901c"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1778,
-          "textSha256": "feaf4b1360d2603d05669632d20e6aa88e92db258da43277e15348e55f73c5fb"
+          "textCharacters": 1713,
+          "textSha256": "cfc63bb9bc6c1be322d40fe9bfc4d268720c3b512146e6bec985d20f01b5b7d5"
         },
         {
           "tag": "section",
@@ -5418,16 +5418,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "7441ef6f2cad70c0e9c09b5db5157126737d7574ac116fce68fff6475b3c3309",
-      "expectedHtmlBytes": 51601,
+      "expectedHtmlSha256": "0920dc7a0480f3e09a1d9e1fb56e3d7c543b84b1b4dc7228f132a485351ec581",
+      "expectedHtmlBytes": 51385,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "9d7befd8189a9139349a11aa1c1717ef782f3fd1cc838ddeafa485651f78c942",
       "expectedTocCount": 20,
-      "expectedTextHash": "95a45cb0f3f3cfd0a0902b0eac53edd7bb0a839ec35a11559253ac74986fba1c",
-      "sourceTextTokensSha256": "43fecc52d15f314617801a5e26e2476ec7961cb4c6e8a12dd35eab954c9b59c8",
-      "renderedTextTokensSha256": "43fecc52d15f314617801a5e26e2476ec7961cb4c6e8a12dd35eab954c9b59c8",
+      "expectedTextHash": "5df58945d953c5c31b4b90c9b18ea70c6dbbfc30b00aa8d2ab0379f3d8af7ed0",
+      "sourceTextTokensSha256": "2cecbf1d2f77eda00ff9e5ea192691dae9338986c48a53e2222d0a856e011b22",
+      "renderedTextTokensSha256": "2cecbf1d2f77eda00ff9e5ea192691dae9338986c48a53e2222d0a856e011b22",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -5477,8 +5477,8 @@
       "subtitle": "預測療程、個別給付理由與不能等待的一段照護時間",
       "sourceFile": "source/20.html",
       "sourceArchiveEntry": "20_病還沒好給付期限卻被模型算完了.html",
-      "sourceSha256": "4b6dc8adf34641d93f4fb7f172f55bf59bec85ec4f4007b4c3bede55fd0b617f",
-      "sourceBytes": 87569,
+      "sourceSha256": "bbd35882351aec5220340316b534ef75462e6eeeb9972485e846f78a0227b391",
+      "sourceBytes": 87473,
       "cover": {
         "src": "/article-images/94ba0f5be6c91b65.jpeg",
         "width": 1344,
@@ -5629,20 +5629,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 301,
-          "textSha256": "c5146ff7b3520c756efe1adfb50735521f3e4bd413e058ee990eb880f8101b21"
+          "textCharacters": 306,
+          "textSha256": "5348eb50114aab53f50c84db33e16fe2c5f0756ec4e3a9f7604d7f36df21be10"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 12648,
-          "textSha256": "5051e76753442c63b30b83d0274dbad061cab48ff88e642f7775ae018ca9a178"
+          "textCharacters": 12635,
+          "textSha256": "a16eb2794fe3faae3094d2f32acf59ddbc96146abd454e5dc4bf92afe30ca253"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2077,
-          "textSha256": "47396b36b0b57e8bfcb3d1b76a3581ffa22af851c99b5cfb2b0025193d6be364"
+          "textCharacters": 2041,
+          "textSha256": "02800321407ea6e01292ac18bbe99fd01dcfd7624c850a815f99149e660ecdcb"
         },
         {
           "tag": "section",
@@ -5657,16 +5657,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "675641660821e19959c74b236d79ecc5bd087fc05e4731073b586fed7c857de4",
-      "expectedHtmlBytes": 58284,
+      "expectedHtmlSha256": "7258a4429544cf3ed4fefd65b6bfbdc791e76e13fdbe6f9c38cf61bbf3a7e508",
+      "expectedHtmlBytes": 58188,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "988aa157d69894dacbb0aef92604fb860b1ea744b876b732bbec49bdd6f10690",
       "expectedTocCount": 23,
-      "expectedTextHash": "33d872bf3c11486c23f2e058766889713b8706edd1d0af8db1c222b0a3116804",
-      "sourceTextTokensSha256": "55ccc3298ef0a7fdc95bf027f6d5bbba76ea59826c4f6e67f99508da0ce55dc1",
-      "renderedTextTokensSha256": "55ccc3298ef0a7fdc95bf027f6d5bbba76ea59826c4f6e67f99508da0ce55dc1",
+      "expectedTextHash": "dcdd466405b73ef13b50ae8a5aee84d61cbcd6b4253baf8a6e89dbbdf43670c8",
+      "sourceTextTokensSha256": "96e88a49633a0567d8e01a145384ec7b63eac9bee88b31238efb3bf6bfbfa474",
+      "renderedTextTokensSha256": "96e88a49633a0567d8e01a145384ec7b63eac9bee88b31238efb3bf6bfbfa474",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -5716,8 +5716,8 @@
       "subtitle": "運作條件、可預見誤用與事故前的停止能力",
       "sourceFile": "source/21.html",
       "sourceArchiveEntry": "21_系統已經超出能力為何仍准許車繼續自動開.html",
-      "sourceSha256": "3c8a7d41a53066153414bb8034b46610ebd8060f64a8ae3bff0d3029c75b228d",
-      "sourceBytes": 91031,
+      "sourceSha256": "f2e06a38b86cec1a84ca8592576100e2586b08cda2557517790c7abd0cd96449",
+      "sourceBytes": 90898,
       "cover": {
         "src": "/article-images/cfb73065c3dd81e3.jpeg",
         "width": 1344,
@@ -5868,20 +5868,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 297,
-          "textSha256": "b2ebc94fdb44d6ff60c731fe4f2a2e15d085a80f07be30d4cd90397d93be9184"
+          "textCharacters": 304,
+          "textSha256": "9d1e967609e06651a4fc2d61ea67a216e1c30d343c80a5fbac08a0ef4ab121dc"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 13624,
-          "textSha256": "5f4e84267ddb366170d9f066c9c3100982807b18ecd4e4fcaf58e6dc2a790563"
+          "textCharacters": 13616,
+          "textSha256": "94c2784604b37782c536fc5cf6d47174b72d5cfed1d65199500b797a382cbcab"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2322,
-          "textSha256": "287ba9f5cc9c9f7ca25f42cf4234c291722d4d6ba4a191b110c900dbc501d60e"
+          "textCharacters": 2268,
+          "textSha256": "9681c2d7022f7c2cd13afeab14ef6330ed95581d07e61057ca8e2b4e7b4a6c2e"
         },
         {
           "tag": "section",
@@ -5896,16 +5896,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "7132685249f37886e3b6e5b046492ee85a444792705c4f8a79c2a20fad071ec3",
-      "expectedHtmlBytes": 61779,
+      "expectedHtmlSha256": "b5a939b9be25df6b0a5ccd244c965dff2a0e1eacdc0fa1c49e7b7998d070a3e7",
+      "expectedHtmlBytes": 61646,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "80e11077a267a9c2461390eefa701c5397ac9a6d23329ca1375acdea063cb7a3",
       "expectedTocCount": 24,
-      "expectedTextHash": "a7dea23d1fa6a3de0900cd78c1028d75cd4db6b7495f32a3b765942ce3c46ad1",
-      "sourceTextTokensSha256": "0cc49aacebb720754fba2a28d7f1685e45d2338e3d0e98e5a625f1f9669f7b85",
-      "renderedTextTokensSha256": "0cc49aacebb720754fba2a28d7f1685e45d2338e3d0e98e5a625f1f9669f7b85",
+      "expectedTextHash": "f4fa78526d0a63105597ccc8d6af32a75e709452ee9277cce0c8061abe7f3405",
+      "sourceTextTokensSha256": "c1a4f0371b10857460b96959e80c1e584ac5cbc467233a7c6b74a1722a3c15d6",
+      "renderedTextTokensSha256": "c1a4f0371b10857460b96959e80c1e584ac5cbc467233a7c6b74a1722a3c15d6",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -5955,8 +5955,8 @@
       "subtitle": "招募、信貸與警務錯誤的歷史重查及機會修復",
       "sourceFile": "source/22.html",
       "sourceArchiveEntry": "22_模型改正了被拒絕的人為何沒有重新被看見.html",
-      "sourceSha256": "24eb81d10967ceebe08f13697546c4dfa5eb8c3df1e51cf57c35a96461e57926",
-      "sourceBytes": 95487,
+      "sourceSha256": "ca2e30a403bcafeba66735522e689ac9b5e1787821cb7941206787121ecde9c2",
+      "sourceBytes": 95300,
       "cover": {
         "src": "/article-images/00b81994bdfc251b.jpeg",
         "width": 1344,
@@ -6107,20 +6107,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 270,
-          "textSha256": "5e9ce4645023e83eba28892d8283d89c269175cda9c6e153e90f6d3692b151fc"
+          "textCharacters": 276,
+          "textSha256": "00368c3349604134bc1671ee0dd4d377f9606a0ab009f5a2078ef40d19862a85"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 14883,
-          "textSha256": "161a959b867bb421cb47d9b17e9ff23cefa5c87d406e57e0265580960e2883db"
+          "textCharacters": 14816,
+          "textSha256": "9e568ea86d669ccd446a9f0645edd8e158b77f0d03c59785d16f52946b2a51d4"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2526,
-          "textSha256": "f46481ef4335b32e7e2c029e1f9a3e4befc6f19f942a2dd684f8e5407c712884"
+          "textCharacters": 2466,
+          "textSha256": "93cb3f5bec50a414b8c81816366c0e5b4bfe76bb7947ee9cda4fb11111197744"
         },
         {
           "tag": "section",
@@ -6135,23 +6135,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "61f62b8e467e7994750cf1060ab2b32988dcc68ce148ad99233e54d22f47ca58",
-      "expectedHtmlBytes": 66344,
+      "expectedHtmlSha256": "fbbfabc97aa7c309b5a4bcaf4e8aba3519ce0eb6c939e0c8abd2b67aa851483c",
+      "expectedHtmlBytes": 66157,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "9b75c7f7e71866debbd12d1bc7bb7f69f4a7761829180d54e6b1b59e412e5217",
       "expectedTocCount": 27,
-      "expectedTextHash": "4f8ff5b220d06d4b616ab1993eb632e7bc3d3dcc411939f52838fb21f9291927",
-      "sourceTextTokensSha256": "935353fcafbdd5b0fe1f2ae2256e1f11e1457592970b7ba3d8a6f929e6b47fa2",
-      "renderedTextTokensSha256": "935353fcafbdd5b0fe1f2ae2256e1f11e1457592970b7ba3d8a6f929e6b47fa2",
+      "expectedTextHash": "0889ecc088697a65dd52871241c58d8ccd22d50d92d496f0c6ba0947b657065b",
+      "sourceTextTokensSha256": "72b1d21a5ca6a13111bd6316c37fb178969ef8a12ba46e8ad77ce65dcbe8528a",
+      "renderedTextTokensSha256": "72b1d21a5ca6a13111bd6316c37fb178969ef8a12ba46e8ad77ce65dcbe8528a",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 212,
+        "p": 210,
         "main": 1,
         "h2": 27,
         "aside": 2,
@@ -6169,7 +6169,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 212,
+        "p": 210,
         "h2": 27,
         "aside": 2,
         "a": 13,
@@ -6194,8 +6194,8 @@
       "subtitle": "訓練爭議的救濟客體、模型遺忘與後續商業授權",
       "sourceFile": "source/23.html",
       "sourceArchiveEntry": "23_爭議資料刪掉了學過它的模型還能繼續賣嗎.html",
-      "sourceSha256": "7eeaac52948a3be387868228967ff0eb48bb7b8359cda434f37a27d5198f0870",
-      "sourceBytes": 93192,
+      "sourceSha256": "68ef10a5e32da92d9ba90b694f9b6f07b6e3cca5ba8f0ccbe263e62576316708",
+      "sourceBytes": 92756,
       "cover": {
         "src": "/article-images/9331fe07d37c5b50.jpeg",
         "width": 1344,
@@ -6346,20 +6346,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 343,
-          "textSha256": "853d0d863c55c906a998be82ade6d735e290d594807d79cd215a22722c0507d3"
+          "textCharacters": 347,
+          "textSha256": "c09731bbd62a908ad3b37ca9ce01a25c073aaa7ca84bf8509f87b93b34a3dee4"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 14284,
-          "textSha256": "6cf02cabda8f64241dcfcea2d0780f3b3241fb31bae1ba6f882ec64eefe79402"
+          "textCharacters": 14167,
+          "textSha256": "a57529cd555083c313f596e92ca9a38a372a6f3d1ce217c4b424bcb302746450"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2469,
-          "textSha256": "4de0a248037a3dcc118a2a1b275b5e3671ce17d7aaed127934c799b8d583de58"
+          "textCharacters": 2382,
+          "textSha256": "93642902092bc00eb0dcd9655782ec2212b6d2b0b4f5f87af8c8ac1212bdb594"
         },
         {
           "tag": "section",
@@ -6374,23 +6374,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "bff0cb9b83e22208d0d658825734f4d8658d045d0c99d7ae71abb359e0001c3a",
-      "expectedHtmlBytes": 64044,
+      "expectedHtmlSha256": "92990d67acea7513d9ac10ac1fc9132619625e5bfd6e4cb846c11a11bb957d27",
+      "expectedHtmlBytes": 63608,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "970949f6f8e5f86dede2f8a136907c008fbff59394426c4f411dc14fadf81aa9",
       "expectedTocCount": 27,
-      "expectedTextHash": "0f7cb0634d069ba59f3d45fc7bb260ba9d3a844e2a1b0cde8b82a72002daa6bd",
-      "sourceTextTokensSha256": "a98f23a2a1f7c8f523a2f687445f141bf6346f98fadd6ab904a721ff5bbb3f98",
-      "renderedTextTokensSha256": "a98f23a2a1f7c8f523a2f687445f141bf6346f98fadd6ab904a721ff5bbb3f98",
+      "expectedTextHash": "139c5a1b5ddbd72e4867b8a29cbbb2ebcebeb09c8bb5506efb8ad8a72b4a9998",
+      "sourceTextTokensSha256": "a9b2905473c2e074991a5321c6b2a217b9fc7e20ddfe804d34a9e6194ab48590",
+      "renderedTextTokensSha256": "a9b2905473c2e074991a5321c6b2a217b9fc7e20ddfe804d34a9e6194ab48590",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 194,
+        "p": 192,
         "main": 1,
         "h2": 27,
         "aside": 2,
@@ -6408,7 +6408,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 194,
+        "p": 192,
         "h2": 27,
         "aside": 2,
         "a": 13,
@@ -6433,8 +6433,8 @@
       "subtitle": "非自願合成私密影像的副本處理、再散布與生活維持",
       "sourceFile": "source/24.html",
       "sourceArchiveEntry": "24_影像下架了為何受害者仍在等下一次轉傳.html",
-      "sourceSha256": "edb104a27d1a28d21439451f1b1ebc6402974368c56d1b002bb7a32ec66ab324",
-      "sourceBytes": 91461,
+      "sourceSha256": "cd8099093cafd27119f3c76b875ced4ab98f13f46ea4f16cc80ea9be6b6360a0",
+      "sourceBytes": 91122,
       "cover": {
         "src": "/article-images/b2e95d51d22990eb.jpeg",
         "width": 1344,
@@ -6585,20 +6585,20 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 350,
-          "textSha256": "49305e430e142f92107dce438bfeb912e2ae3cf8e67a3c8e8769bab866c45556"
+          "textCharacters": 354,
+          "textSha256": "b7cbc7051907d2f700ffbd8da3806f06d0b3dca81b6720b33cefe013c23ef031"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 13565,
-          "textSha256": "5f982f8d746f56ba8123aac13fa5006a1162fb422be4129b75bf58ee93c47111"
+          "textCharacters": 13503,
+          "textSha256": "e1666cb0c56275845c2f709e2a3e2c9d5af11cdabafc2cf83ba8fe5467ef5a4d"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2296,
-          "textSha256": "5d534bce6fc9e5d9fe27fec0804a448451aff39f84ebf575f0e083d160013804"
+          "textCharacters": 2184,
+          "textSha256": "935149b359b4b69cd91ccf414f2be9deb2da3cb168afc54dc8f9449ba3028d94"
         },
         {
           "tag": "section",
@@ -6613,23 +6613,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "b7a986101cc6a2f5fca65ee63761caf7d2af71f42ab1d665adcef946cca6abd3",
-      "expectedHtmlBytes": 62274,
+      "expectedHtmlSha256": "033484a3fb32357ad3cbff5bde9c02209750251e827820786b78d973ec048898",
+      "expectedHtmlBytes": 61935,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "fbd10b47166cee774b50dc3919bee4c697609c0dde1f7be95d7911d631ee17d9",
       "expectedTocCount": 26,
-      "expectedTextHash": "9a9d1dce841bdfab19c5f242c50bc1e5eb3dbd4f0eadacc187e8c20e2064cc71",
-      "sourceTextTokensSha256": "281ccf16379c31e838cbe0b38b8439788e63f3f01951a6226d2faba6124d3ee0",
-      "renderedTextTokensSha256": "281ccf16379c31e838cbe0b38b8439788e63f3f01951a6226d2faba6124d3ee0",
+      "expectedTextHash": "871fe0f5b532d0778392bd2537a7731941b9676bf878cf0c2ac540c3fca40003",
+      "sourceTextTokensSha256": "b8379effbc93c90b8622d83e6e60dbd3898ed53c1b82b162ecc23dcca2fd6278",
+      "renderedTextTokensSha256": "b8379effbc93c90b8622d83e6e60dbd3898ed53c1b82b162ecc23dcca2fd6278",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 196,
+        "p": 193,
         "main": 1,
         "h2": 26,
         "aside": 2,
@@ -6647,7 +6647,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 196,
+        "p": 193,
         "h2": 26,
         "aside": 2,
         "a": 13,
@@ -6672,8 +6672,8 @@
       "subtitle": "行政指引的法律效力、政策執行能力與人工智慧勞動保障的實質檢驗",
       "sourceFile": "source/25.html",
       "sourceArchiveEntry": "25_政府發布了AI勞動保障指引制度如何真正走進工作現.html",
-      "sourceSha256": "4d2a354d63d964b4fe86be23a09a637f165dad90dca2b819aa86f7d5582c029d",
-      "sourceBytes": 107125,
+      "sourceSha256": "77036b5b258143778441d1382a465922fc11ec958121c2361acef60965462672",
+      "sourceBytes": 106582,
       "cover": {
         "src": "/article-images/ae080319d08906c7.png",
         "width": 2688,
@@ -6824,26 +6824,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 339,
-          "textSha256": "f295758402932b6e8caa37fc53178c7976c2fcf3359aa220f17171777dbaeef4"
+          "textCharacters": 343,
+          "textSha256": "45b80f9674ec3dbff643478996227a22bec37f2b55c139a078d9dc9f8da972d4"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 17674,
-          "textSha256": "db2119c33e4a3fb3a1aebdc8cda7ec3325385e95cd8111bb28b7a036b784511f"
+          "textCharacters": 17663,
+          "textSha256": "615c0eaeb71dcf8aef3e44ac0d241f057ebbd4d008cd7177053d655e3faf7c7d"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2058,
-          "textSha256": "b0bccc8e09a34536d1f93860ca6314ab38ade5482015507e457099a4ea9b8743"
+          "textCharacters": 1996,
+          "textSha256": "8fb07f99fdf9a6aa4bb8507ddab16cebec0e0ef5604449dfb3a45b90efd2cac3"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 902,
-          "textSha256": "5b85873eb6e6addbdbe51045b3f2088e81afa5d99f6a5c37d8aaddd34d0a85ce"
+          "textCharacters": 797,
+          "textSha256": "9922dc9273dc6bb0d13fc945eb50012cc564d3df36a33dc0eeb36672d3058efb"
         },
         {
           "tag": "section",
@@ -6852,23 +6852,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "dc357ff77217f688505779c2deb7a1a78fc5d5a080b66286157da87cbb432870",
-      "expectedHtmlBytes": 78400,
+      "expectedHtmlSha256": "15a2ed5773118ac681eb9fce5bd880c03089667f376412552f039a3ef54603f9",
+      "expectedHtmlBytes": 77857,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "57197a425914d7cf00f25e791f116f5eed9d89510cbd80fc730cdd8adf71ee77",
       "expectedTocCount": 34,
-      "expectedTextHash": "a365a00fac6a4979630db9073a35c08d04f8f79ed2402e8d63334d81e98c6d91",
-      "sourceTextTokensSha256": "5bb8deafdf8d0e0712a02dfd12e98f89bb5da1fdae8e876f5c44ee897ece7946",
-      "renderedTextTokensSha256": "5bb8deafdf8d0e0712a02dfd12e98f89bb5da1fdae8e876f5c44ee897ece7946",
+      "expectedTextHash": "afb6144a1554746eb50620b6554af2d4bb9460e0fd3e9c788b037fdc0f387666",
+      "sourceTextTokensSha256": "464b1ee795f004cba453978c49c2d13ba83510842298ee3b474fe973123bce81",
+      "renderedTextTokensSha256": "464b1ee795f004cba453978c49c2d13ba83510842298ee3b474fe973123bce81",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 386,
+        "p": 383,
         "main": 1,
         "h2": 30,
         "aside": 2,
@@ -6887,7 +6887,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 386,
+        "p": 383,
         "h2": 30,
         "aside": 2,
         "a": 28,
@@ -6913,8 +6913,8 @@
       "subtitle": "人工智慧轉型、人力調整、隱性失業與勞動契約終止的法律界線",
       "sourceFile": "source/26.html",
       "sourceArchiveEntry": "26_AI可以取代工作但企業應如何安置原本工作的人.html",
-      "sourceSha256": "d0222b6693282574a4a1fb16e1f41bc102f26817e6838d2d945c4ceb92c7ad64",
-      "sourceBytes": 101474,
+      "sourceSha256": "ae982160f1a11c65ba5b6587550838a687ebce691c1fa6b1c787b5a5abd5def7",
+      "sourceBytes": 101189,
       "cover": {
         "src": "/article-images/e9059dd0d0085d4e.png",
         "width": 2688,
@@ -7065,26 +7065,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 304,
-          "textSha256": "966d2bf7f18c2b3ee67e0c9ccd714e46ab8d67c72dfa6253d52fea8204ed97fb"
+          "textCharacters": 305,
+          "textSha256": "78d56936677ec43305f66ed3fe9f4dafaa927106c88b19a72c4a4c4c5df8205c"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15046,
-          "textSha256": "64a1e8ddd32a6bd49a29019a68aec9a0a89fb23a9991794410973c4d0401626b"
+          "textCharacters": 14990,
+          "textSha256": "d134d32ac175776b9a6c1adde0cabf9fa99f929120174e4702f391ec4c6bee12"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2214,
-          "textSha256": "89e1c5fb378290de93e7375a3c739a785630d1e9ec44b802dff521a91aa5d619"
+          "textCharacters": 2200,
+          "textSha256": "02d1307333a55af89cb1c3fadc7cf6ad3189cbf23f4600f98bad65df28c4cb96"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 978,
-          "textSha256": "60b5873bde1baf9a8e8f77676dfa41b42d7ced91356a63c8029cc0bdbca94115"
+          "textCharacters": 959,
+          "textSha256": "574ddadf3b02fe75dac01b938a410b9791e93c59eb34b8b376007152a45f1a6f"
         },
         {
           "tag": "section",
@@ -7093,23 +7093,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "d0a034ea36a49672b0b7d55cd89b05cf321e4d5adaa1cf3fd6f521f27f9091e4",
-      "expectedHtmlBytes": 72765,
+      "expectedHtmlSha256": "f1e996352ca7b5181dc8449173505a1e83b8e274c1d933ef998d120c4b6710fb",
+      "expectedHtmlBytes": 72480,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "2f9d563c8f6d443c0c84a3aa9fa8e58581f29b2a03cc8ef392dc2030a7908191",
       "expectedTocCount": 34,
-      "expectedTextHash": "124c270e060c6d48c3d6f98e523ebd06b05ca6fa6c8d176cc6090363785d0539",
-      "sourceTextTokensSha256": "58d83baf7f262a5eec070fe73ae4c36d053bc315b76b163093f3723e33aed1ad",
-      "renderedTextTokensSha256": "58d83baf7f262a5eec070fe73ae4c36d053bc315b76b163093f3723e33aed1ad",
+      "expectedTextHash": "9f639b36d82b32e351c7d1d16420f15d9c430964639a8cf3f3cfb36854f9b86a",
+      "sourceTextTokensSha256": "21da0cb26e0bd404cf8ee27f35daaed40210e1b1c7bf7f46187b4607d5046e37",
+      "renderedTextTokensSha256": "21da0cb26e0bd404cf8ee27f35daaed40210e1b1c7bf7f46187b4607d5046e37",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 350,
+        "p": 347,
         "main": 1,
         "h2": 30,
         "aside": 2,
@@ -7129,7 +7129,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 350,
+        "p": 347,
         "h2": 30,
         "aside": 2,
         "a": 29,
@@ -7156,8 +7156,8 @@
       "subtitle": "生產力紅利、勞動密度、薪酬分配與數位工作環境的身心安全",
       "sourceFile": "source/27.html",
       "sourceArchiveEntry": "27_AI讓工作更有效率為什麼人的生活未必變得更輕鬆.html",
-      "sourceSha256": "57bfad4a16b313da1d5b11e5335b2bbe62fd54d19f18aa038a1988f81c53b935",
-      "sourceBytes": 102813,
+      "sourceSha256": "ac5a64a520298dd53eed623e46ae69eebf2ebaad6253c2f1b7871e1b5d4d46b5",
+      "sourceBytes": 102500,
       "cover": {
         "src": "/article-images/15a8a0da2b510088.png",
         "width": 2688,
@@ -7308,26 +7308,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 338,
-          "textSha256": "787849cdbf7be0e0291a41fb09e3f5306779d9d2686742e557b1786405a65999"
+          "textCharacters": 341,
+          "textSha256": "e602370856db32e1e1e9a1654829ccc4677acfea42cbe90cec6d9f446624d2b9"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15695,
-          "textSha256": "57deb9a27174116324b1a51b25f9cd178ffbd6c51970f7c8dd12803cb17b15df"
+          "textCharacters": 15701,
+          "textSha256": "392e0e89f17289bf1fa6f41cb7cdfe4472dce74c3a50c72624bc86a8bf71b180"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2553,
-          "textSha256": "229461d23ebd10c55c9857a319d8a55624315a557cb73d845cc674388acadfd4"
+          "textCharacters": 2518,
+          "textSha256": "6b5a1f5e244ed0677ec403e3534aefb83d1c2fc012bf4dd325aac9d5dbf194d1"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 985,
-          "textSha256": "739f534c57fc24d99dbad2e0bf38e92c45658d5924af3c8e247fc754de533c37"
+          "textCharacters": 909,
+          "textSha256": "c9271bf56110c7fa7c78f5b5aba380a71b3d52f2e6628b6864ab62717a4ebc87"
         },
         {
           "tag": "section",
@@ -7336,23 +7336,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "0e14c2add4866435085c9018df1cf427e9ab1f1cd018b630f5ff8c4922cfb2d6",
-      "expectedHtmlBytes": 74145,
+      "expectedHtmlSha256": "4e33dc0b4ed3af8c0e8687f74bcc682714b3e366ca70b0def3b77d4eedea06b0",
+      "expectedHtmlBytes": 73832,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "4559578367b52b65c0e8cb17d76f139e6c4aef64770263f389d149395dfdf913",
       "expectedTocCount": 35,
-      "expectedTextHash": "7dea093eb5768c1cc5855cad0d4dcd9946aada04f6f1e634c03a7865346b88d0",
-      "sourceTextTokensSha256": "ff635086f269689000f0d1245935b880662090a8a1a32922760160c6ba7537af",
-      "renderedTextTokensSha256": "ff635086f269689000f0d1245935b880662090a8a1a32922760160c6ba7537af",
+      "expectedTextHash": "b7b19b25c571e9e5cfe29f4d44513580fc07da2668b629f7995ce71c55b0e4ff",
+      "sourceTextTokensSha256": "7ea96e5917c9793212cd911abd1543305104c20a3ea3233c4f4bebd364ba8fee",
+      "renderedTextTokensSha256": "7ea96e5917c9793212cd911abd1543305104c20a3ea3233c4f4bebd364ba8fee",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 382,
+        "p": 381,
         "main": 1,
         "h2": 31,
         "aside": 2,
@@ -7371,7 +7371,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 382,
+        "p": 381,
         "h2": 31,
         "aside": 2,
         "a": 29,
@@ -7397,8 +7397,8 @@
       "subtitle": "形式覆核、中階主管的權責失衡與人機共治下的組織責任",
       "sourceFile": "source/28.html",
       "sourceArchiveEntry": "28_AI提出建議人類簽下名字責任就真的回到人類手中了.html",
-      "sourceSha256": "1bbbb0def505622119a1ef097c4efebed54024e337b757aa9c0e7f084766a2be",
-      "sourceBytes": 101929,
+      "sourceSha256": "ebfaef6359e4b85cf2648ee1b86e11d9fcf156ef17d9b4988d82b40bcc678a90",
+      "sourceBytes": 101335,
       "cover": {
         "src": "/article-images/45776b2b1f4f1d63.png",
         "width": 2688,
@@ -7549,26 +7549,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 346,
-          "textSha256": "ae6ea713a9a5590bead425636fbc10226ec0290ea6b54587a1fdbbbfe1eb7bfa"
+          "textCharacters": 349,
+          "textSha256": "3709cbb424338e91f3e094907046fa2333fcda68dd4bcbe9d613cc99cffa5891"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15008,
-          "textSha256": "f297f4915f80b6c03ed4cdafc3a046b04bc3783f20762b4d9ad1c12a2f0a9b96"
+          "textCharacters": 14953,
+          "textSha256": "4aca405402ade1360b07d6b36160bada0d7161a470d81600598a2a178a92ef45"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2461,
-          "textSha256": "52767089772f11aecfbd8b514b58a6bdb4ac5c8fa878998378ec7259b2790c49"
+          "textCharacters": 2412,
+          "textSha256": "109f809c3bdd0c2480f275c39330bcb69275e04776149041623f755a4db3d0e7"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 980,
-          "textSha256": "c77ea8ab930fce36c265378ac519444c0782ab38f51af753185910f7be7f8a1f"
+          "textCharacters": 897,
+          "textSha256": "5f711950698e2dc033d8ca79b7f509077446db2d669abede4ab1e3bfd93b5ef9"
         },
         {
           "tag": "section",
@@ -7577,23 +7577,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "f8a19e458bcc5864d2108bfc207b7134a407eb333334e4acbfbcbecaed63da2f",
-      "expectedHtmlBytes": 73258,
+      "expectedHtmlSha256": "7b09be4cee53fe6d209c3490692619ff858662480cddfa7ce4a1017e08a844c4",
+      "expectedHtmlBytes": 72664,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "5da557b53cdaa7a1c078974ddc3708bd4d6de6fcc41366d619d7dba54bb789fb",
       "expectedTocCount": 35,
-      "expectedTextHash": "9aae4a7e83ea84b1b2e8f071e64adaf12b2c255784c607c6cf59dc44afc2f006",
-      "sourceTextTokensSha256": "cebbcb036a432e14c529aae4c1d75533d1d28f81fd5ac3c1ae1ef4250dfe7d65",
-      "renderedTextTokensSha256": "cebbcb036a432e14c529aae4c1d75533d1d28f81fd5ac3c1ae1ef4250dfe7d65",
+      "expectedTextHash": "8229d3f88aed9c9bf6b3c89fd056b8562e437c85d6223979e20b4080cc695108",
+      "sourceTextTokensSha256": "bccbdd6e79ccee79847744685b85741c7963ace9f411bd10ce64bcb7a2182d58",
+      "renderedTextTokensSha256": "bccbdd6e79ccee79847744685b85741c7963ace9f411bd10ce64bcb7a2182d58",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 376,
+        "p": 370,
         "main": 1,
         "h2": 31,
         "aside": 2,
@@ -7613,7 +7613,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 376,
+        "p": 370,
         "h2": 31,
         "aside": 2,
         "a": 28,
@@ -7640,8 +7640,8 @@
       "subtitle": "職能轉型、教育訓練、數位落差與跨世代人才培育的法律治理",
       "sourceFile": "source/29.html",
       "sourceArchiveEntry": "29_當AI成為新的工作資格誰來保障下一個世代的工作機.html",
-      "sourceSha256": "f01e3fd7a68f3a8cbadd3a3abd7a60e00b3ac1c71e23fb36da3740691acb8c69",
-      "sourceBytes": 102833,
+      "sourceSha256": "100c1478875a1eba36f01b8ba68cb10e637aded605d17be41b7166afd39f8734",
+      "sourceBytes": 102242,
       "cover": {
         "src": "/article-images/7a7eff291b3983c5.png",
         "width": 2688,
@@ -7792,26 +7792,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 383,
-          "textSha256": "d6d833527cc5fce6e6888bc3db936fd6e4eb4e110ca7c6a9e48821f45826152b"
+          "textCharacters": 386,
+          "textSha256": "b1fe68665a6ef0b2e3117e89ae55167ba5333697e2261f1e465555adab92ac4e"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15319,
-          "textSha256": "d133da9944e057607581811ea25c2e4da232caa696d4cf8c8caa29caacf865f7"
+          "textCharacters": 15300,
+          "textSha256": "1722b767a89b3d503f8f36188d36aad2c47a398dd2a82328cc098c75f9178826"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2647,
-          "textSha256": "42345b552bc2c2c78aada9253ac95267b47c70144fdd43b59e7fb5c03cf0c790"
+          "textCharacters": 2555,
+          "textSha256": "695522090c886db76162dce9564d0cf99170fb208ccd7009599b5b2b7f275fd0"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 999,
-          "textSha256": "cb23b0e096c583058f896ce5657f3196b66ab7ab994a48c229e96047a96fbbdb"
+          "textCharacters": 917,
+          "textSha256": "0b48fd4191da625150919fd72997229ec288cecb889be640dce85cc9b36958ea"
         },
         {
           "tag": "section",
@@ -7820,23 +7820,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "a2fd9a7ca2c4475948b26616a8e801478752f2805e9e078c66d223f112ca8d3d",
-      "expectedHtmlBytes": 74160,
+      "expectedHtmlSha256": "6eafa93bd241e91979a2f1030409ccefbf0c4f281d276e9d0774a9dcfd011caf",
+      "expectedHtmlBytes": 73569,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "7e82bfaa2002623fa63ce1f1d74f0365c56481e02374d66aa1505544488155d1",
       "expectedTocCount": 35,
-      "expectedTextHash": "48d6a8da6b9015c5c17b73dd9ba20c435889a3957e5c345308dc9230e1c12347",
-      "sourceTextTokensSha256": "c55952d844bf56b1556e7b4c065725cdf7fd669305d28eb371eaf11846cfa72a",
-      "renderedTextTokensSha256": "c55952d844bf56b1556e7b4c065725cdf7fd669305d28eb371eaf11846cfa72a",
+      "expectedTextHash": "19cc8b38174c0b19c26c76febca27558c2cd7699c6258299a6c1f1610f0e7752",
+      "sourceTextTokensSha256": "022299d57feb82d2645453bae389548b421afd737ca9f459751ae51b0d5e1e80",
+      "renderedTextTokensSha256": "022299d57feb82d2645453bae389548b421afd737ca9f459751ae51b0d5e1e80",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 381,
+        "p": 378,
         "main": 1,
         "h2": 31,
         "aside": 2,
@@ -7855,7 +7855,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 381,
+        "p": 378,
         "h2": 31,
         "aside": 2,
         "a": 33,
@@ -7881,8 +7881,8 @@
       "subtitle": "演算法管理、預測性人格標籤、職場監控與勞動人格主權",
       "sourceFile": "source/30.html",
       "sourceArchiveEntry": "30_企業可以用AI評價員工但可以用AI定義一個人嗎.html",
-      "sourceSha256": "35caf7f2485c7cd94f7469a30e9fca56bc2ead22c837cbd6994371a8b407e199",
-      "sourceBytes": 105047,
+      "sourceSha256": "b519a04c3dbc70d960fafc2f97b3c7bd87984868d9cb6afd7cb5b12211289246",
+      "sourceBytes": 104388,
       "cover": {
         "src": "/article-images/5b3b3a6183484cb1.png",
         "width": 2688,
@@ -8033,26 +8033,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 362,
-          "textSha256": "0ebebf8a17aa4db0d3ea1509142beba78779abc952424ef8b389a31d608bed5c"
+          "textCharacters": 365,
+          "textSha256": "aff77fc794322471a53817ac27150f82b2cf264ee4d78c1441ed086dc9485114"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 14904,
-          "textSha256": "36b68e6aa5ad1d5a0d5b48f73bbc6a2e6ff445ddd95a5b28d8264d2826bce49e"
+          "textCharacters": 14835,
+          "textSha256": "852c9fc995a31636637518edf91b0669c4a252bc9af98350892fb5bf8b17bf7f"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2963,
-          "textSha256": "d302d5d6ee1db13f79b228cb2bbb1b6e891ee2c13220d3329b8f7882d0a281a9"
+          "textCharacters": 2904,
+          "textSha256": "73c1669d4b21b93dfd17f2e1a56dcd090c8b4c5badc97a77b889e0ccf7377c57"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 1054,
-          "textSha256": "7c1d906eb93d1e8d5484908c72356e72cea82b6926228c1112baf7b3b36a7546"
+          "textCharacters": 971,
+          "textSha256": "a074d9f041a7fa79088f4909534c5c49e945c8714a200e46157700fe847b5c6b"
         },
         {
           "tag": "section",
@@ -8061,23 +8061,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "1058b25c9df47a0e67029f96bd201d23d98aa555842e876553f8f95cf621030a",
-      "expectedHtmlBytes": 76390,
+      "expectedHtmlSha256": "5027375dd629988cc07436a3427859824ae9f18e349ecd0c754a643b6604a431",
+      "expectedHtmlBytes": 75731,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "ce3f3e23c7e72da84ed4bfd6ff0d647056cba019336711f56a314f5b7d4b5a47",
       "expectedTocCount": 35,
-      "expectedTextHash": "835675304f176cb606e6bf332297e3fa201a824143f0ce834bf934af03aa47a1",
-      "sourceTextTokensSha256": "ad75ef766142a5e778ea63b87f8f80347cdba846ba0f065f67ab7e897bc19dc9",
-      "renderedTextTokensSha256": "ad75ef766142a5e778ea63b87f8f80347cdba846ba0f065f67ab7e897bc19dc9",
+      "expectedTextHash": "1f32bffb33f19e6ea2bc3d27895e02a8d944ee69642239f8a920bee5173011df",
+      "sourceTextTokensSha256": "ed5fb01379432047540fc190b0dcbdf24f3a7499868a8c010efd2f6ff785810f",
+      "renderedTextTokensSha256": "ed5fb01379432047540fc190b0dcbdf24f3a7499868a8c010efd2f6ff785810f",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 375,
+        "p": 370,
         "main": 1,
         "h2": 31,
         "aside": 2,
@@ -8097,7 +8097,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 375,
+        "p": 370,
         "h2": 31,
         "aside": 2,
         "a": 30,
@@ -8124,8 +8124,8 @@
       "subtitle": "勞資協商、技術資訊權、供應商責任與人工智慧採購治理",
       "sourceFile": "source/31.html",
       "sourceArchiveEntry": "31_企業決定導入AI之前誰應該坐在決策桌前.html",
-      "sourceSha256": "3faf3956ff41b448b5ce3bee4f93bb2780b650c2537c5eef312705a5c9179fdf",
-      "sourceBytes": 107486,
+      "sourceSha256": "014adfc44bdb2898934af1f172ad0dbc51e7acd1d7201334bd76b0129b97a8fc",
+      "sourceBytes": 107027,
       "cover": {
         "src": "/article-images/03bd37e70e361d73.png",
         "width": 2688,
@@ -8276,26 +8276,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 377,
-          "textSha256": "5b7594a136adad661e05f0e94389057e218063c2ea67650b8f6864bc57b61596"
+          "textCharacters": 380,
+          "textSha256": "e999092b83c8d53633674aaf61d038e4bd1e1a7140a7dfd69a6235ae2a59af14"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15746,
-          "textSha256": "4ffc5babd1d6ed77abbd38df6dd43b068d8c120c4a2fe4c2a7059440a6e3c8a0"
+          "textCharacters": 15736,
+          "textSha256": "bac5fddf2d5878a1f87cc353ee7c0a2268bebbac58ef4a52960259fcbef51582"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 3266,
-          "textSha256": "1336776c44b1737393b0ad0c78cf6c63f1b0aac61ec8b1b490f4ca54c2fb4c3e"
+          "textCharacters": 3208,
+          "textSha256": "5bd5a2286531f429acc8d7666e0e69c72a8120c0326ec2a422b3c80b7a40440a"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 1015,
-          "textSha256": "0ac04f9f1066be8c7f5133aedbcb53d96b8de5a6bc68eb95ed47b2a4f23dd2e2"
+          "textCharacters": 934,
+          "textSha256": "d250576562816a5960980f209d828ec6de06676385208d9cdae70555ba565762"
         },
         {
           "tag": "section",
@@ -8304,23 +8304,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "72429e6f5ee0125f923a0b9770dc05d618f6478fc32978b9fc7ebbc3b395a861",
-      "expectedHtmlBytes": 78837,
+      "expectedHtmlSha256": "35ca6e4b5c7aae375814310f7a108a7f1685eba85e224ced3ee3aaba4d3d3a40",
+      "expectedHtmlBytes": 78378,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "445b6c3adcb77f4dfe652bd98b8c1f79cc705b23324cf4a11845951f1c76e447",
       "expectedTocCount": 35,
-      "expectedTextHash": "436f03e33457d66d663bc4c4dbd27ece30db2173de0128c6422d1aa325a35939",
-      "sourceTextTokensSha256": "b1d95afa03cf9adc960c6d61d0175bb684cbff07c8a008bfc3d274f403689d32",
-      "renderedTextTokensSha256": "b1d95afa03cf9adc960c6d61d0175bb684cbff07c8a008bfc3d274f403689d32",
+      "expectedTextHash": "78212d0bbacbd023c1fe4e47a7c9249b06a6d8c17101d898fba3f34a28048506",
+      "sourceTextTokensSha256": "13197c37d0dab3595604aad45e51efbca2d37b6e79adfc7f2edd9aa38c05a233",
+      "renderedTextTokensSha256": "13197c37d0dab3595604aad45e51efbca2d37b6e79adfc7f2edd9aa38c05a233",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 405,
+        "p": 402,
         "main": 1,
         "h2": 30,
         "aside": 2,
@@ -8340,7 +8340,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 405,
+        "p": 402,
         "h2": 30,
         "aside": 2,
         "a": 34,
@@ -8367,8 +8367,8 @@
       "subtitle": "人工智慧時代的承攬化、跨境外包、非典型勞動與社會保障邊界",
       "sourceFile": "source/32.html",
       "sourceArchiveEntry": "32_當企業不再僱用員工勞動法還能保護哪些工作的人.html",
-      "sourceSha256": "ddcf947fcc2b55a39fed1d38f76b377cbddbc723e0f51592410ea8acde0addad",
-      "sourceBytes": 107755,
+      "sourceSha256": "f7f326a0170624279d36ade11be5c296e029eb5a72e7fb21b8b321e389557c61",
+      "sourceBytes": 107171,
       "cover": {
         "src": "/article-images/f8065e526a3adcd4.png",
         "width": 2688,
@@ -8519,26 +8519,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 393,
-          "textSha256": "d947a079534a497354941f8b4fb2592afc18d7baf027452b7c90bc11dc89d90a"
+          "textCharacters": 395,
+          "textSha256": "1b855be14b8774d976b549420b9180e6ba3249741398424b911ef3261b208499"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15633,
-          "textSha256": "8a3b424e2ed9a31b21acf8393fed550a18627705e3ca651777eefdedfc6bc855"
+          "textCharacters": 15586,
+          "textSha256": "3ba1b5936c6ef812ab3dcd78b03e07b897518b8c5750e52742aa347dbcae8b97"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 3422,
-          "textSha256": "7e6d363b6fa26496a007945ef624db510a2282e5602e848b29966039cebdaac0"
+          "textCharacters": 3364,
+          "textSha256": "1219392a87b6101d0d5300fe21a76a87bb183011b06b1fa539bae82c71f363df"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 1049,
-          "textSha256": "2ced0177a959aabe7ba4af5a66ab399d0ebe0c16abc476605dc13a77ecf9f9c8"
+          "textCharacters": 961,
+          "textSha256": "ffae222145c4e6a0902b6413e14827b6a8b8e1c1b353e0280807e1b2746f6c52"
         },
         {
           "tag": "section",
@@ -8547,23 +8547,23 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "3fe3266ff86b61c90653c019507a4c879870a0e630e42b2ed3bd8158aa998c58",
-      "expectedHtmlBytes": 79084,
+      "expectedHtmlSha256": "4324edebc147c6ed15a42d04bf9d58fcfebc2d6cb1f93f101cfc3340125387d6",
+      "expectedHtmlBytes": 78500,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "69e5e75f697a1505431aa3d097fe99a7cb12e2bd44161275fbe9ff635ade2b4a",
       "expectedTocCount": 35,
-      "expectedTextHash": "11248cd62bf3728061a1d3f73c8f2860877cc7b4d132cbad2fcea523ede5efdc",
-      "sourceTextTokensSha256": "42b12160c2366f41d10f2f5446debaaeb57b844a52a76b86766ca22a6d3a7469",
-      "renderedTextTokensSha256": "42b12160c2366f41d10f2f5446debaaeb57b844a52a76b86766ca22a6d3a7469",
+      "expectedTextHash": "ca1110614810cb507cc8fd27c3cb8d3fa12fc7f8704ac437986242bbab50a252",
+      "sourceTextTokensSha256": "40c06d52593c1c6da1949eb176efb56b9db9306752797c4541053aca0e7580f7",
+      "renderedTextTokensSha256": "40c06d52593c1c6da1949eb176efb56b9db9306752797c4541053aca0e7580f7",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 420,
+        "p": 415,
         "main": 1,
         "h2": 31,
         "aside": 2,
@@ -8583,7 +8583,7 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 420,
+        "p": 415,
         "h2": 31,
         "aside": 2,
         "a": 37,
@@ -8610,8 +8610,8 @@
       "subtitle": "從利率連十凍到雙軌政策轉折，理解國家金融決策的時點、工具與制度責任",
       "sourceFile": "source/33.html",
       "sourceArchiveEntry": "33_央行為什麼在升息的同時放寬不動產信用管制.html",
-      "sourceSha256": "e99f7b03e79a27dc2659592dcf3d006c521a7c135149e6f53b344a304e737786",
-      "sourceBytes": 112838,
+      "sourceSha256": "c52fb41648a81588b07d2fa0c350ea5c412496f3a44076056f6cae63ce35f15b",
+      "sourceBytes": 114499,
       "cover": {
         "src": "/article-images/4de558f8276432f2.png",
         "width": 2688,
@@ -8762,26 +8762,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 402,
-          "textSha256": "8dd4316b22841102dbcd28a3818977106892b118fdce0231aaac67881c20712e"
+          "textCharacters": 403,
+          "textSha256": "cf13be4d1cc714b15e59597dad2ea541f24aae51e9e53c29d068405de8e09d5d"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 16372,
-          "textSha256": "b15782c6aad2c11affeeaba1fd425110c44186400f9119ac0f28302897403d13"
+          "textCharacters": 16210,
+          "textSha256": "08812ec88d73d2acb2b51febc377a1e2881842142ee92158f169fa9f98dade12"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2389,
-          "textSha256": "3648e5e1c69318b919c008020f0d4e98e13592e9e34697eb0cf7f2caa4491506"
+          "textCharacters": 2303,
+          "textSha256": "c17a32e520458e73b2c850614631b1b25f1d8e73fe8623ea11af31198dcbfc3a"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 1039,
-          "textSha256": "cfc944412570bc17431d7ff0ff8ad79feaae34f3cf5f8555fdd3d79fbaac1ee0"
+          "textCharacters": 956,
+          "textSha256": "f85eff2247b7ad61c0fe9055dedf4c14570423202a2ecef2f55cf7a1747ab0aa"
         },
         {
           "tag": "section",
@@ -8790,31 +8790,31 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "d168e33c44960256c42514e7a5a971db41d7aea2dbfb3a172d479cc81be93d80",
-      "expectedHtmlBytes": 84373,
+      "expectedHtmlSha256": "ec3b8d8dd573aa033c897d03421f0a2293e0ea2959f72aed174a611eccfffcda",
+      "expectedHtmlBytes": 85862,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
-      "expectedTocSha256": "08b09858cd259ce32d995293b3b1f781d8e1fd478a4e4d5c9da11f13a2bb1a31",
-      "expectedTocCount": 40,
-      "expectedTextHash": "324b7f899d872d3db2ee47dfd3c393121b844b2f42effcea7c17d392c0cc6db7",
-      "sourceTextTokensSha256": "1d6006a413c0bd8d88c866b2e04d5bc5b999317371d45af20e44626f4c892df3",
-      "renderedTextTokensSha256": "1d6006a413c0bd8d88c866b2e04d5bc5b999317371d45af20e44626f4c892df3",
+      "expectedTocSha256": "e0013192d5eb3baa4e3823eb8d60c5c7dabf647ddc2a0d86967eb8374e0f1183",
+      "expectedTocCount": 36,
+      "expectedTextHash": "a297555e7d20baf411be0954df86c0f63cae1633f706e6076b67c030c4105f6e",
+      "sourceTextTokensSha256": "bf73cac3d101e63798f6d1cc320e706e071b3186b30b72f608cb3b7202388ad9",
+      "renderedTextTokensSha256": "bf73cac3d101e63798f6d1cc320e706e071b3186b30b72f608cb3b7202388ad9",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 419,
+        "p": 389,
         "main": 1,
         "h2": 31,
-        "h3": 9,
-        "table": 6,
-        "tbody": 6,
-        "tr": 36,
-        "th": 14,
-        "td": 84,
+        "table": 9,
+        "tbody": 9,
+        "tr": 48,
+        "th": 22,
+        "td": 108,
+        "h3": 5,
         "aside": 2,
         "a": 26,
         "strong": 5,
@@ -8826,14 +8826,14 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 419,
+        "p": 389,
         "h2": 31,
-        "h3": 9,
-        "table": 6,
-        "tbody": 6,
-        "tr": 36,
-        "th": 14,
-        "td": 84,
+        "table": 9,
+        "tbody": 9,
+        "tr": 48,
+        "th": 22,
+        "td": 108,
+        "h3": 5,
         "aside": 2,
         "a": 26,
         "img": 11,
@@ -8853,8 +8853,8 @@
       "subtitle": "不動產信用鬆綁、建商資金循環、工業土地與臺灣企業資本配置的法律治理",
       "sourceFile": "source/34.html",
       "sourceArchiveEntry": "34_當銀行重新打開資金之門資本將流向哪裡.html",
-      "sourceSha256": "9a9ced57a151df0ed76a9cd274975d7517a6905231b08a9140b13592b0ed3055",
-      "sourceBytes": 109466,
+      "sourceSha256": "aa7462c882e2fc31254885fbdbcd4ad45b72beca8234fc3325b16e64dd059382",
+      "sourceBytes": 111943,
       "cover": {
         "src": "/article-images/74076ab28d18c03e.png",
         "width": 2688,
@@ -9005,26 +9005,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 372,
-          "textSha256": "3b3a145dff362f5b32d18f13893e11798d97ee9e6c9960b59155345d314afe5e"
+          "textCharacters": 373,
+          "textSha256": "87fb3facb92c7c54c6231a495ded504910055f5c036ac7c12e9607bf7f4cde80"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15828,
-          "textSha256": "b0f9a8b041255a9aae1140110a67d01a61cca7615d97d0d985197e32e7d26ada"
+          "textCharacters": 15799,
+          "textSha256": "e10a89c6d2502fd8b81b55a1fd20bd4bd0963c6d1e7114fbb4e0040dcc278361"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 3121,
-          "textSha256": "ce70171d0a179b927231f1cd2336aecd620f6932f027856d2d3b22441f840866"
+          "textCharacters": 2986,
+          "textSha256": "2e0fccb54ed2a88d1d08f1000c36eb21595e75e565e102a40a2bba3b03429dac"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 1030,
-          "textSha256": "84a7452c03dac0f06a7bb6b9d813112591a2ec09f689bf1aae0603d805b5b8a0"
+          "textCharacters": 942,
+          "textSha256": "fdcec6be994a2fe515ab56a012941a56906429b06656e149d64a9094bd10ebc9"
         },
         {
           "tag": "section",
@@ -9033,31 +9033,31 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "5e7ed687c6f071311786b197e89db3263f76b7eb2cacfab6d291491e8879fc9e",
-      "expectedHtmlBytes": 81480,
+      "expectedHtmlSha256": "54d4799bcb91ead7341a4226c01e1ae13d831e802e28846220502074c8a14674",
+      "expectedHtmlBytes": 83484,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
-      "expectedTocSha256": "904a7a0a6fc3cb1193bdad58b79f16468609ae708f7d846169f96ec0de8535e1",
-      "expectedTocCount": 51,
-      "expectedTextHash": "7ea46db82d175801a1cfe8e89a687fa54e80647aa703395f8010143a7ece2bd9",
-      "sourceTextTokensSha256": "b9794945322b1a187a1825c87f2af7c69d78e1565d43856abaca74cbbad74408",
-      "renderedTextTokensSha256": "b9794945322b1a187a1825c87f2af7c69d78e1565d43856abaca74cbbad74408",
+      "expectedTocSha256": "84ab72babbbd567b45fba19f70847ddba40198a6512f88e699e83e2aa677e91e",
+      "expectedTocCount": 40,
+      "expectedTextHash": "242c1fe76bbbcbada0efa6acfe53e3d16735ce34d1530bbdba9e7ea7953b095c",
+      "sourceTextTokensSha256": "d9dea5f293645ddf9d2ddf2941f9dd5a66b9507afa6d9585dc22a3b2b668988d",
+      "renderedTextTokensSha256": "d9dea5f293645ddf9d2ddf2941f9dd5a66b9507afa6d9585dc22a3b2b668988d",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 433,
+        "p": 403,
         "main": 1,
         "h2": 31,
-        "h3": 20,
-        "table": 4,
-        "tbody": 4,
-        "tr": 20,
-        "th": 7,
-        "td": 38,
+        "h3": 9,
+        "table": 7,
+        "tbody": 7,
+        "tr": 40,
+        "th": 13,
+        "td": 72,
         "aside": 2,
         "a": 31,
         "strong": 6,
@@ -9069,14 +9069,14 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 433,
+        "p": 403,
         "h2": 31,
-        "h3": 20,
-        "table": 4,
-        "tbody": 4,
-        "tr": 20,
-        "th": 7,
-        "td": 38,
+        "h3": 9,
+        "table": 7,
+        "tbody": 7,
+        "tr": 40,
+        "th": 13,
+        "td": 72,
         "aside": 2,
         "a": 31,
         "img": 11,
@@ -9096,8 +9096,8 @@
       "subtitle": "購屋信用、家庭資產負債表、利率風險與實質居住安全",
       "sourceFile": "source/35.html",
       "sourceArchiveEntry": "35_房貸鬆綁之後人民得到的是居住機會還是更多負債.html",
-      "sourceSha256": "617dedb8dc0de8c8a47fcc3e55c41670767eacc31f601bc2bc54f58c3a4dd150",
-      "sourceBytes": 118678,
+      "sourceSha256": "0268dd5cd7a30bdaff6b0e2562815f6a73d205eeb62bbface0af2e38a74ac38b",
+      "sourceBytes": 123288,
       "cover": {
         "src": "/article-images/c97adff1338218ce.png",
         "width": 2688,
@@ -9248,26 +9248,26 @@
         {
           "tag": "section",
           "class": "abstract",
-          "textCharacters": 376,
-          "textSha256": "3017d1682e8d1c64e0fcab3be433e099c1d96454d5492567be7dc0fd6b86dadf"
+          "textCharacters": 380,
+          "textSha256": "7cddec72ee595f399a633224fbe1261d406981bfade47fdfcd2ce7aaa118b977"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 16917,
-          "textSha256": "e2c16d0fd677a5f7e5e1868dab53540fa3c8bcf223f69804a86c35631f283d80"
+          "textCharacters": 16826,
+          "textSha256": "18634100eca0ccbd2af725a9e431df881f1e25f2aa8f8e0f8b3158d6bf5ffd61"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 3202,
-          "textSha256": "f45099513921807560ea6706c883164c1dd274083c4ef07ecbe785ac80b2e558"
+          "textCharacters": 3021,
+          "textSha256": "79f50b26802d6ccfb3f6759eb30ff8eb5fbe331ef65fae8dbbc4419256ffcb24"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 1067,
-          "textSha256": "530f792917d3e30742fb29c4296256539023328e2975e14b37358821001450a7"
+          "textCharacters": 980,
+          "textSha256": "9df671a587964973d47248b0174b61845490f7e7c8397392d116c6600fbdb9b9"
         },
         {
           "tag": "section",
@@ -9276,31 +9276,31 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "3ac5679b71e80894564f12dfb9e6737b39cdf12760e572404ba1ed4de89e3e57",
-      "expectedHtmlBytes": 90790,
+      "expectedHtmlSha256": "1904eede10080e8373c47a60985c13241158503dca3f624fd9c2e6505ba3743c",
+      "expectedHtmlBytes": 94841,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
-      "expectedTocSha256": "9ebee7276c7bb1e4fad8721e02336b60ee9062cbe30beb6e427977bbb9402cf3",
-      "expectedTocCount": 53,
-      "expectedTextHash": "5bacf47c904e7ad267c056af584167ce9bc46595a10b04ddea43bba57945db02",
-      "sourceTextTokensSha256": "7f1375e37dd186ceb98e2b89aaeb2a64cff504b32c42abae323309db15e8fe83",
-      "renderedTextTokensSha256": "7f1375e37dd186ceb98e2b89aaeb2a64cff504b32c42abae323309db15e8fe83",
+      "expectedTocSha256": "6c89ab7530cab26978c3ccf0d88b17bfd11e206a3bf6b4458f46b825a741d65e",
+      "expectedTocCount": 40,
+      "expectedTextHash": "07479ce58cb7187f82c21f79c9022527ccf0c8f7336f6d5fd1069df82f6508e3",
+      "sourceTextTokensSha256": "851f8ad5f8d04e4637e1d38411ec5d3ed82c02d6ad264ef4ddb726909481800c",
+      "renderedTextTokensSha256": "851f8ad5f8d04e4637e1d38411ec5d3ed82c02d6ad264ef4ddb726909481800c",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 478,
+        "p": 421,
         "main": 1,
         "h2": 31,
-        "table": 7,
-        "tbody": 7,
-        "tr": 40,
-        "th": 18,
-        "td": 97,
-        "h3": 22,
+        "table": 12,
+        "tbody": 12,
+        "tr": 70,
+        "th": 31,
+        "td": 154,
+        "h3": 9,
         "aside": 2,
         "a": 30,
         "strong": 10,
@@ -9312,14 +9312,14 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 478,
+        "p": 421,
         "h2": 31,
-        "table": 7,
-        "tbody": 7,
-        "tr": 40,
-        "th": 18,
-        "td": 97,
-        "h3": 22,
+        "table": 12,
+        "tbody": 12,
+        "tr": 70,
+        "th": 31,
+        "td": 154,
+        "h3": 9,
         "aside": 2,
         "a": 30,
         "img": 11,
@@ -9339,8 +9339,8 @@
       "subtitle": "從人工智慧產業、勞動所得與金融資產，重新理解臺灣的經濟安全、世代公平及永續治理",
       "sourceFile": "source/36.html",
       "sourceArchiveEntry": "36_當國家經濟持續成長人民的生活是否也同步變得更安定.html",
-      "sourceSha256": "3e5d985c4cb7b27c88d734e6cf4c431ad5f59bf3aa0f7d80c69ab598dfa6a932",
-      "sourceBytes": 122061,
+      "sourceSha256": "f62e66a40615bde0ad1b0822db3c34d9356f27563264f12a38aa2a4b97b887ff",
+      "sourceBytes": 123002,
       "cover": {
         "src": "/article-images/e0cbe41832aecb14.png",
         "width": 2688,
@@ -9492,25 +9492,25 @@
           "tag": "section",
           "class": "abstract",
           "textCharacters": 367,
-          "textSha256": "0147246ad1a3ce364aee83b51c1334ef08a6f63bf3a9d35a9c27ae8b39210605"
+          "textSha256": "378258bd1442092cb67b19db9f34cb2c7ebc284e6e8db3a4264f2fb015428ec6"
         },
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 17849,
-          "textSha256": "1bb2818bbe007755a4454a053e53cfbc41281c0d96701a9032d2a9ab0f89947a"
+          "textCharacters": 17814,
+          "textSha256": "05bad9886da87b817cf1c3bb14f99635b839386ce9bdfd28a969e60ee752847f"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 3599,
-          "textSha256": "978e73a4e4549ffd970d68343019a680eff48dd419d9b934a0479b2d8b64be45"
+          "textCharacters": 3474,
+          "textSha256": "1900e75f0f84b5383d76e7bdf693811d6e6ee9cc1072a93ba0f2ee821e384e26"
         },
         {
           "tag": "section",
           "class": "ai-full",
-          "textCharacters": 1175,
-          "textSha256": "c75d05698d1426fa17fbcee086e403683ca6a1b6e0402595bc4f2547313a5c94"
+          "textCharacters": 1003,
+          "textSha256": "cdb9a23b7864b1f0a278effde4ce9fb9072ff171366c005f6551abc580f47f7f"
         },
         {
           "tag": "section",
@@ -9519,31 +9519,31 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "ca924500b61b707d1effdc862e58a943bf1c4b504a1c0777e25779e36f940d76",
-      "expectedHtmlBytes": 93782,
+      "expectedHtmlSha256": "8e3d5d6daaf0a4da2fb507c2c54bc9bd6021dceaabc74622d1130e970ecd4428",
+      "expectedHtmlBytes": 94551,
       "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
       "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
-      "expectedTocSha256": "2043cdc0b05531603ab8daff743697cd4dca759ff293b949c8c0b7ff674ab0eb",
-      "expectedTocCount": 45,
-      "expectedTextHash": "f84a49d0577af933e923630c2af6260b0e8521c610c839be268895949a1d8886",
-      "sourceTextTokensSha256": "8b1aab700cfced20723f5201bcdf88ce26c36d4c1dc656ace916480ea528ed98",
-      "renderedTextTokensSha256": "8b1aab700cfced20723f5201bcdf88ce26c36d4c1dc656ace916480ea528ed98",
+      "expectedTocSha256": "a24fe9c63be9294422b0dac9ed61eda061002b88a72d59f8c18ba29142ea3f40",
+      "expectedTocCount": 41,
+      "expectedTextHash": "93856badafdb6ec55eaf87ac15317c0085bff7bd4612a97c72a63789539096bb",
+      "sourceTextTokensSha256": "a59b8c4c2c834560d964c2c83833b4dd5d1949107fbe3c9e7ebb3003e2d98672",
+      "renderedTextTokensSha256": "a59b8c4c2c834560d964c2c83833b4dd5d1949107fbe3c9e7ebb3003e2d98672",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
         "section": 7,
         "h1": 1,
         "span": 4,
-        "p": 472,
+        "p": 452,
         "main": 1,
         "h2": 31,
-        "h3": 14,
-        "table": 5,
-        "tbody": 5,
-        "tr": 35,
-        "th": 12,
-        "td": 86,
+        "h3": 10,
+        "table": 7,
+        "tbody": 7,
+        "tr": 42,
+        "th": 19,
+        "td": 103,
         "aside": 2,
         "a": 37,
         "strong": 3,
@@ -9555,14 +9555,14 @@
         "div": 42,
         "section": 7,
         "span": 4,
-        "p": 472,
+        "p": 452,
         "h2": 31,
-        "h3": 14,
-        "table": 5,
-        "tbody": 5,
-        "tr": 35,
-        "th": 12,
-        "td": 86,
+        "h3": 10,
+        "table": 7,
+        "tbody": 7,
+        "tr": 42,
+        "th": 19,
+        "td": 103,
         "aside": 2,
         "a": 37,
         "img": 11,
@@ -9574,7 +9574,7 @@
     }
   ],
   "notes": [
-    "Source HTML files are exact original bytes from the latest user-selected STT_36_new_layout (3).zip. This revision supersedes the previously published source package; prior bytes remain available in Git history.",
+    "Source HTML files are exact original bytes from the latest user-selected STT_36_new_layout(1).zip. This revision supersedes the previously published source package; prior bytes remain available in Git history.",
     "The 36 news covers, supplied poster, and shared edition image bytes remain unchanged. The 43 historical related-reading images are existing assets with metadata copied exactly from the immutable preservation baseline.",
     "The previous hero image is retained only as source evidence; the explicitly supplied WEBP remains the edition columnArtwork.",
     "Only this publication edition is upserted; unrelated articles, assets, and reading rules are retained.",

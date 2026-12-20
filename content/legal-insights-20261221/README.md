@@ -1,9 +1,9 @@
 # STT Legal Insights — 2026-12-21 publication source
 
-The publication source is the latest user-selected **STT_36_new_layout (3).zip**. It supersedes the source package published in commit `33dabaca361fac397c1f1202b6065f868aa23d10`; the previous source bytes and manifest remain in Git history.
+The publication source is the latest user-selected **STT_36_new_layout(1).zip** (no space before the filename suffix). It supersedes the previously selected `STT_36_new_layout (3).zip`; the previous source bytes and manifest remain in Git history. The latest explicit selection determines the source version, not the number in the filename.
 
-- ZIP SHA-256: `ce3479be0f294053b2c0884b7d8eca11eb9de5c201cf3203baa69612f4ac6c92`
-- ZIP size: 984,094 bytes
+- ZIP SHA-256: `b4e95c6e5cf209c4d59cc40e977493a571fa01915ad16aff95a3dd82a0c0d3a5`
+- ZIP size: 980,579 bytes
 - `source/01.html` through `source/36.html` retain the exact bytes of the 36 supplied HTML files.
 - `supporting/` retains the three supplied CSV reference tables, with original filenames and hashes recorded in the manifest.
 - `manifest.json` records each article's original filename, title, subtitle, original-byte hash, canonical URL, image provenance, original dimensions, source-section text hashes, and deterministic output hashes.
