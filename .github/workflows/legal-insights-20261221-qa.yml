@@ -1,0 +1,77 @@
+name: Verify 36 supplied legal columns and original artwork
+
+on:
+  push:
+    branches:
+      - publish/legal-insights-36-20261221
+      - main
+    paths:
+      - content/legal-insights-20261221/**
+      - public/article-images/**
+      - public/data/article-*.json
+      - public/data/articles/legal-*.json
+      - src/data/articleArchive.ts
+      - src/data/articleReadingRules.json
+      - src/data/articleReadingView.ts
+      - src/pages/ArticleArchive.tsx
+      - src/styles/article-archive.css
+      - scripts/import-legal-insights-20261221.mjs
+      - scripts/validate-legal-insights-20261221.mjs
+      - scripts/validate-article-archive.mjs
+      - scripts/fetch-article-images.mjs
+      - scripts/qa-legal-insights-20261221.mjs
+      - .github/workflows/legal-insights-20261221-qa.yml
+      - package.json
+      - package-lock.json
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: legal-insights-20261221-qa-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify-candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out the exact candidate
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Use Node.js 24
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install, type-check and run the existing complete build
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p temp/legal-insights-20261221-qa
+          npm ci --no-audit --no-fund 2>&1 | tee temp/legal-insights-20261221-qa/npm-ci.log
+          npm run lint 2>&1 | tee temp/legal-insights-20261221-qa/lint.log
+          npm run build 2>&1 | tee temp/legal-insights-20261221-qa/build.log
+      - name: Install the existing pinned browser test runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/stt-legal-browser" --no-audit --no-fund --package-lock=false playwright@1.62.1
+          "$RUNNER_TEMP/stt-legal-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify all 36 articles at desktop, tablet and mobile sizes
+        shell: bash
+        env:
+          LEGAL_QA_PLAYWRIGHT_PATH: ${{ runner.temp }}/stt-legal-browser/node_modules/playwright
+        run: |
+          set -euo pipefail
+          node scripts/qa-legal-insights-20261221.mjs 2>&1 | tee temp/legal-insights-20261221-qa/browser.log
+      - name: Preserve this candidate's verification evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: legal-insights-20261221-qa-${{ github.sha }}
+          path: temp/legal-insights-20261221-qa/
+          if-no-files-found: error
+          retention-days: 14

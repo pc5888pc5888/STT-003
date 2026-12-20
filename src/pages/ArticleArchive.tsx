@@ -11,7 +11,8 @@ import { normalizeArticleParagraphIndentation } from '../data/articleTypography'
 export function ArticleContent({ article: source }: { article: ArticleDocument }) {
   const article = articleReadingView(source);
   const intro = article.intro!;
-  const artwork = COLUMN_ARTWORK[article.series as keyof typeof COLUMN_ARTWORK];
+  const artwork = article.columnArtwork || COLUMN_ARTWORK[article.series as keyof typeof COLUMN_ARTWORK];
+  const isCurrentLegalEdition = article.publicationEdition === 'legal-insights-20261221';
   const series = SERIES.find(item => item.key === article.series);
   const isSttPublication = article.sourceRelation === 'stt';
   const related = ARTICLE_INDEX.filter(item => item.series === article.series && item.id !== article.id).slice(0, 3);
@@ -30,9 +31,9 @@ export function ArticleContent({ article: source }: { article: ArticleDocument }
       <figure className="stt-archive-cover"><img src={article.cover.src} alt={article.cover.alt} width={article.cover.width} height={article.cover.height} decoding="async" fetchPriority="high" /></figure>
       {article.toc.length > 1 && <details className="stt-archive-toc"><summary>本文目錄</summary><nav aria-label="本文目錄"><ul>{article.toc.map(item => <li key={item.id}><a href={'#' + item.id}>{item.title}</a></li>)}</ul></nav></details>}
       {article.css && <style>{article.css}</style>}
-      <div className="stt-article-body" data-article-id={article.id} dangerouslySetInnerHTML={{ __html: normalizeArticleParagraphIndentation(article.html) }} />
+      <div className="stt-article-body" data-article-id={article.id} data-publication-edition={article.publicationEdition} dangerouslySetInnerHTML={{ __html: normalizeArticleParagraphIndentation(article.html) }} />
       {intro.editorialNotes.length > 0 && <aside className="stt-archive-editorial-note" aria-label="編輯說明">{intro.editorialNotes.map((text, index) => <p key={index}>{text}</p>)}</aside>}
-      <footer className="stt-archive-copyright"><p>{ARTICLE_COPYRIGHT}</p></footer>
+      {!isCurrentLegalEdition && <footer className="stt-archive-copyright"><p>{ARTICLE_COPYRIGHT}</p></footer>}
       {artwork && <figure className="stt-archive-column-artwork"><img {...artwork} loading="lazy" decoding="async" /></figure>}
       <ArticleShare key={article.id} path={article.path} />
     </article>

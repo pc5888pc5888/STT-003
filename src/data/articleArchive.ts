@@ -3,6 +3,9 @@ import index from '../../public/data/article-index.json';
 export type ArticleRecord = typeof index[number] & {
   sourcePublisher?: string;
   sourceRelation?: 'external' | 'stt';
+  publicationEdition?: string;
+  modifiedAt?: string;
+  columnArtwork?: { src: string; width: number; height: number; alt: string };
 };
 export const ARTICLE_INDEX = index as ArticleRecord[];
 export type ArticleDocument = ArticleRecord & {
@@ -20,6 +23,7 @@ export function articleSchema(article: ArticleRecord) {
     '@context': 'https://schema.org', '@type': 'Article',
     headline: article.title, author: { '@type': 'Person', name: article.author, url: origin + '/eric-chuang' },
     datePublished,
+    ...(article.modifiedAt ? { dateModified: article.modifiedAt } : {}),
     inLanguage: 'zh-Hant-TW', url: origin + article.path,
     mainEntityOfPage: origin + article.path,
     image: origin + article.cover.src,
