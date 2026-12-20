@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 // placement and local asset resolution only; it does not rewrite article text.
 export const EDITION = 'legal-insights-20261221';
 export const PACKAGE_PATH = 'content/' + EDITION;
-export const SOURCE_ARCHIVE_SHA256 = 'c4bda11e5ef9831219307a54998389a11d550eeb96b9aeec6a6fc53416810864';
+export const SOURCE_ARCHIVE_SHA256 = 'ce3479be0f294053b2c0884b7d8eca11eb9de5c201cf3203baa69612f4ac6c92';
 export const sha256 = value => crypto.createHash('sha256').update(value).digest('hex');
 const jsonHash = value => sha256(JSON.stringify(value));
 const readJson = filename => JSON.parse(fs.readFileSync(filename, 'utf8'));
@@ -137,9 +137,9 @@ export function readPublicationPackage(repositoryRoot = process.cwd(), { verifyA
   assert.equal(manifest.schemaVersion, 1);
   assert.equal(manifest.edition, EDITION);
   assert.equal(manifest.modifiedAt, '2026-12-21');
-  assert.equal(manifest.sourceArchive.filename, 'STT_36_new_layout.zip');
+  assert.equal(manifest.sourceArchive.filename, 'STT_36_new_layout (3).zip');
   assert.equal(manifest.sourceArchive.sha256, SOURCE_ARCHIVE_SHA256, 'The latest user-selected source archive is required');
-  assert.equal(manifest.sourceArchive.bytes, 957162);
+  assert.equal(manifest.sourceArchive.bytes, 984094);
   assert.equal(manifest.supplementarySources.length, 3);
   for (const item of manifest.supplementarySources) {
     assert.ok(/^supporting\/source-0[1-3]\.csv$/.test(item.sourceFile));
@@ -150,7 +150,29 @@ export function readPublicationPackage(repositoryRoot = process.cwd(), { verifyA
   assert.equal(manifest.articles.length, 36);
   assert.deepEqual(manifest.articles.map(item => item.n), Array.from({ length: 36 }, (_, i) => i + 1));
   assert.equal(new Set(manifest.assets.map(item => item.path)).size, manifest.assets.length);
-  const assets = new Map(manifest.assets.map(item => [item.path, item]));
+  // The selected revision links to 43 existing historical images. Retain their
+  // original registry records and source URLs; only their local paths are used
+  // by the supplied HTML. The immutable baseline is their authority.
+  const baselineBytes = fs.readFileSync(path.join(repositoryRoot, PACKAGE_PATH, 'preserved-baseline.json'));
+  assert.equal(sha256(baselineBytes), '4e8ce052d8a906d7b925c13aa4015e5a35c05f166090a705fa84f99d1800cdae', 'Publication preservation baseline changed');
+  const baseline = JSON.parse(baselineBytes.toString('utf8'));
+  const historicalAssets = new Map(baseline.originalAssets.map(item => [item.path, item]));
+  assert.equal(manifest.referencedAssets.length, 43);
+  assert.equal(new Set(manifest.referencedAssets.map(item => item.path)).size, 43);
+  for (const asset of manifest.referencedAssets) {
+    assert.deepEqual(asset, historicalAssets.get(asset.path), 'Referenced image differs from the approved historical record: ' + asset.path);
+    assert.ok(!manifest.assets.some(item => item.path === asset.path), 'Historical image must not be re-registered as a new upload');
+    // Clean builds fetch historical files after this importer. Existing local
+    // files must already match; the post-fetch archive gate checks every file.
+    const filename = path.join(repositoryRoot, 'public', asset.path);
+    if (verifyAssets && fs.existsSync(filename)) {
+      const bytes = fs.readFileSync(filename);
+      assert.equal(bytes.length, asset.bytes, asset.path + ' historical byte count');
+      assert.equal(sha256(bytes), asset.sha256, asset.path + ' historical hash');
+      assert.deepEqual(imageDimensions(bytes), [asset.width, asset.height], asset.path + ' historical dimensions');
+    }
+  }
+  const assets = new Map([...manifest.assets, ...manifest.referencedAssets].map(item => [item.path, item]));
   for (const asset of manifest.assets) {
     assert.ok(/^\/article-images\/[a-f0-9]{16}\.(?:png|jpg|jpeg|webp)$/.test(asset.path));
     assert.ok(path.basename(asset.path).startsWith(asset.sha256.slice(0, 16) + '.'));
@@ -178,7 +200,8 @@ export function readPublicationPackage(repositoryRoot = process.cwd(), { verifyA
     for (const sourceImage of item.sourceImages) {
       const asset = assets.get(sourceImage.path); assert.ok(asset, 'Missing source image asset');
       assert.equal(asset.sha256, sourceImage.sha256);
-      assert.equal(asset.source.originalUrl, sourceImage.sourceUrl);
+      const originalUrl = historicalAssets.has(asset.path) ? 'https://stt-003.vercel.app' + asset.path : asset.source.originalUrl;
+      assert.equal(originalUrl, sourceImage.sourceUrl);
       assert.deepEqual([sourceImage.bytes, sourceImage.width, sourceImage.height], [asset.bytes, asset.width, asset.height]);
     }
   }
@@ -248,7 +271,7 @@ export function deriveArticle(sourceBuffer, approved, manifest) {
   const sourceTokens = visibleTextTokens(originalHtml);
   const renderedTokens = [approved.title, approved.subtitle, ...visibleTextTokens(html)];
   assert.deepEqual(renderedTokens, sourceTokens, 'Title/subtitle placement must preserve every source text node in order');
-  const approvedImagePaths = new Set(manifest.assets.map(asset => asset.path));
+  const approvedImagePaths = new Set([...manifest.assets, ...manifest.referencedAssets].map(asset => asset.path));
   assertSafeMarkup(html, approvedImagePaths);
   const abstract = byClass(html, 'abstract');
   const paragraphs = [...abstract.inner.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)];

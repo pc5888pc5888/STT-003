@@ -16,7 +16,7 @@ const IMPORT = path.join(ROOT, 'content/legal-insights-20261221');
 const OUT = path.join(ROOT, 'temp/legal-insights-20261221-qa');
 const ORIGIN = 'https://stt-003.vercel.app';
 const PUBLISHER = 'STT Governance｜策略智庫智慧治理';
-const SELECTED_SOURCE_ARCHIVE = { filename: 'STT_36_new_layout.zip', sha256: 'c4bda11e5ef9831219307a54998389a11d550eeb96b9aeec6a6fc53416810864' };
+const SELECTED_SOURCE_ARCHIVE = { filename: 'STT_36_new_layout (3).zip', sha256: 'ce3479be0f294053b2c0884b7d8eca11eb9de5c201cf3203baa69612f4ac6c92' };
 const VIEWPORTS = [{ width: 1440, height: 1000 }, { width: 768, height: 1024 }, { width: 390, height: 844 }];
 const REPRESENTATIVES = new Set([1, 13, 25, 36]);
 const sha256 = value => createHash('sha256').update(value).digest('hex');
@@ -344,6 +344,10 @@ try {
   assert.deepEqual(articles.map(item => item.path), Array.from({ length: 36 }, (_, index) => '/columns/articles/' + String(index + 10).padStart(6, '0')));
   assert.equal(new Set(articles.map(item => item.cover.src)).size, 36);
   assert.equal(new Set(articles.map(item => item.columnArtwork.src)).size, 1);
+  assert.equal(manifest.assets.length, 52);
+  assert.equal(manifest.referencedAssets.length, 43);
+  const checkedAssets = [...manifest.assets, ...manifest.referencedAssets];
+  assert.equal(new Set(checkedAssets.map(asset => asset.path)).size, 95);
   await new Promise((resolve, reject) => { server.once('error', reject); server.listen(0, '127.0.0.1', resolve); });
   const baseUrl = `http://127.0.0.1:${server.address().port}`;
   report.localOrigin = baseUrl;
@@ -354,7 +358,7 @@ try {
     evidence.passed = evidence.bytes === item.sourceBytes && evidence.sha256 === item.sourceSha256;
     report.sources.push(evidence);
   }
-  for (const asset of manifest.assets) {
+  for (const asset of checkedAssets) {
     const response = await fetch(baseUrl + asset.path);
     const bytes = Buffer.from(await response.arrayBuffer());
     const evidence = { path: asset.path, status: response.status, bytes: bytes.length, sha256: sha256(bytes), contentType: response.headers.get('content-type') };

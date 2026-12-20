@@ -3,17 +3,17 @@
   "edition": "legal-insights-20261221",
   "modifiedAt": "2026-12-21",
   "sourceArchive": {
-    "filename": "STT_36_new_layout.zip",
-    "sha256": "c4bda11e5ef9831219307a54998389a11d550eeb96b9aeec6a6fc53416810864",
-    "bytes": 957162,
+    "filename": "STT_36_new_layout (3).zip",
+    "sha256": "ce3479be0f294053b2c0884b7d8eca11eb9de5c201cf3203baa69612f4ac6c92",
+    "bytes": 984094,
     "format": "36 standalone HTML files and 3 supplied CSV reference tables"
   },
   "supplementarySources": [
     {
       "sourceFile": "supporting/source-01.csv",
       "sourceArchiveEntry": "00_對照表.csv",
-      "sha256": "a7d0261a00db383272800bf5ce1e555c7d5f33391569db8a5248167f15ba0c76",
-      "bytes": 9227
+      "sha256": "809e71ac4ad80c734d7fe371e3e1d42cf121f4d24f2a1017b05870e0c3fa8321",
+      "bytes": 13402
     },
     {
       "sourceFile": "supporting/source-02.csv",
@@ -936,8 +936,8 @@
       "subtitle": "生成式 AI 的返工成本、專業交付與契約品質",
       "sourceFile": "source/01.html",
       "sourceArchiveEntry": "01_AI做完的工作最後還是得有人重做.html",
-      "sourceSha256": "a0f926624286cf8eab940faf434dead8a58493f0f7977f211e620f999bd40d35",
-      "sourceBytes": 78336,
+      "sourceSha256": "5d0944892206a0dbd911ef13004843decc2a4a2962572c2793e8140a7e092381",
+      "sourceBytes": 78335,
       "cover": {
         "src": "/article-images/da428c274a8f7054.png",
         "width": 2667,
@@ -962,23 +962,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
+          "sourceUrl": "https://stt-003.vercel.app/article-images/e3ce38c5c6e3ccdf.jpg",
+          "path": "/article-images/e3ce38c5c6e3ccdf.jpg",
+          "sha256": "99ceb585f86463abaae0f4dea594b8150465a87b0838cc3a3c022fbec84c8bd3",
+          "bytes": 669376,
+          "width": 1942,
+          "height": 1199,
           "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/a1a21834c9156be6.jpg",
+          "path": "/article-images/a1a21834c9156be6.jpg",
+          "sha256": "19b55e0377e91ce12d52230ee8d2c33b64378a485559d8ef76ee62b9ec64c714",
+          "bytes": 361074,
+          "width": 1519,
+          "height": 862,
+          "alt": "【AI 決策介入模式：企業便在無聲之中讓渡了決策責任與判斷權】",
           "renderedInBody": true
         },
         {
@@ -1094,14 +1094,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 10403,
-          "textSha256": "bf9b6a92ff723396c67e52b8be45d9e04f682d6b07da93d5f29f0722711d1866"
+          "textCharacters": 10409,
+          "textSha256": "50256d22b89c0046ecd989bcc738ad01ac830da272ec8efb3d5331304b7e2aef"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1478,
-          "textSha256": "781d6c65402ff9e6c195b672cb776e100fefb51898e74feb836a0cfea80f3f23"
+          "textCharacters": 1463,
+          "textSha256": "44bc8e9fa628b4abd2f06ed5f8f19f06cf028123f2fa4d6133161276e71c585d"
         },
         {
           "tag": "section",
@@ -1116,16 +1116,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "fa823bef927a0d8b55f9950da07a3896c85737c85e28c86e989956acad171581",
-      "expectedHtmlBytes": 48556,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "2d055515b21a855825cc231ba2b98549ea4c678e6b4f95dccca50580f8d870b9",
+      "expectedHtmlBytes": 48579,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "471acc476b342eeb6ea8ee397c8dcbcb827780f7ade9c3627d2f1bce90e3fd92",
       "expectedTocCount": 10,
-      "expectedTextHash": "4dfe233ae43012d4902c9a66b553ef965d81befea42dfad262e7aa01832820e6",
-      "sourceTextTokensSha256": "f04a6f7e3277c128d6911de4c0df003049948312b13efb331aab24c3a163f109",
-      "renderedTextTokensSha256": "f04a6f7e3277c128d6911de4c0df003049948312b13efb331aab24c3a163f109",
+      "expectedTextHash": "103d8e1fb374c386bd6a54b9b1191f9f4261f8644d05e220efd9b5c8424ed76d",
+      "sourceTextTokensSha256": "3ff033be698e76c9c3a08a198f77522c21862fc7ba5f0c29f44b699a50347111",
+      "renderedTextTokensSha256": "3ff033be698e76c9c3a08a198f77522c21862fc7ba5f0c29f44b699a50347111",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -1175,8 +1175,8 @@
       "subtitle": "過度迎合、片面資訊與人際法律判斷的偏差",
       "sourceFile": "source/02.html",
       "sourceArchiveEntry": "02_當AI開始替你的錯誤找理由.html",
-      "sourceSha256": "0517ff6e26fd43d148ed44c016586286d1c46bdff5f0233da5f5797bd8e2a1a4",
-      "sourceBytes": 75444,
+      "sourceSha256": "7a96c6eef9d7ed984f36720ef8361fe6b7f3759f66f258cbcece09b9a623deb4",
+      "sourceBytes": 75497,
       "cover": {
         "src": "/article-images/39ea02b68b69ad13.jpg",
         "width": 1344,
@@ -1201,23 +1201,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/ebbf145bdef18581.png",
+          "path": "/article-images/ebbf145bdef18581.png",
+          "sha256": "43f5ee956896f9333e7a92559daec9ca1123af4e8f94467faa8a9828ce05efef",
+          "bytes": 1986854,
+          "width": 1672,
+          "height": 941,
+          "alt": "【人機協同的法權終局】論自動化決策系統下的「主體責任與選擇權」",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/96f522cd06a52bc3.jpg",
+          "path": "/article-images/96f522cd06a52bc3.jpg",
+          "sha256": "2e53399cba159806aba050b65edd1d4d6e85ce480f0a54b7b53b5e5461f68d07",
+          "bytes": 221338,
+          "width": 1419,
+          "height": 809,
+          "alt": "【演算法霸權下的法治重構：論人工智慧法律實踐之戰略轉向與問責危機】",
           "renderedInBody": true
         },
         {
@@ -1333,14 +1333,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9528,
-          "textSha256": "c8359786cf1ea7e4be743fa1201badc9cfd0ff8c146263f5550961068c9cb5de"
+          "textCharacters": 9539,
+          "textSha256": "0e92b1b544aaf260365ca64cf0d72e2e063c02d765359a1ad45169c39b28c043"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1437,
-          "textSha256": "1c62647d119562a757ae5d61d17144613d026d3abfa28760d73f947c8fe62e2d"
+          "textCharacters": 1422,
+          "textSha256": "401c8fbfce4e05edac74de0b23a42ca4e0a6a536bd33006f16b4c262ea7db5a8"
         },
         {
           "tag": "section",
@@ -1355,16 +1355,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "281c2ab663871d6843c06ac94e8d137c7e6209b626b5d18a8b97a507b87f88b9",
-      "expectedHtmlBytes": 45567,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "16617c108e0e0c3ea84e33f361c6f4f008c6405aaca2e99d70ad6bba57a1b6c7",
+      "expectedHtmlBytes": 45643,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "812022fea853762cc3894b9b5220bcfb9adf8317ec940e59aa4be33fe31ed8f1",
       "expectedTocCount": 7,
-      "expectedTextHash": "29b79442ed4e5cb1ca04b8df64ebb9f5d2338b0ba6e23097e0502e8cd4d4b80c",
-      "sourceTextTokensSha256": "c7ae2b4131c0a8c902c4d761b6a5e16eca3bb5e1a4f4232f9c102e0255a8f1fa",
-      "renderedTextTokensSha256": "c7ae2b4131c0a8c902c4d761b6a5e16eca3bb5e1a4f4232f9c102e0255a8f1fa",
+      "expectedTextHash": "a46ead171bb8e6d2c0b684a7c9d1015b4e664f1df09c3b4c906bebe4585b923b",
+      "sourceTextTokensSha256": "760e6a772e433d5a70ba75e38d471e6c903c90fc9b2563c3fe2015b80138b618",
+      "renderedTextTokensSha256": "760e6a772e433d5a70ba75e38d471e6c903c90fc9b2563c3fe2015b80138b618",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -1414,8 +1414,8 @@
       "subtitle": "免費額度、平台收益與 AI 服務市場入口",
       "sourceFile": "source/03.html",
       "sourceArchiveEntry": "03_免費使用AI的盡頭是一門什麼生意.html",
-      "sourceSha256": "fc2a5baab2a43fb8dbdf1990ebaf747dd1c357dd40be243f95a94f95b4d57274",
-      "sourceBytes": 75112,
+      "sourceSha256": "9e19bfe28c8a7f8847af40eea9d3752ff9d726c92d3dd99810b12ffa894d2343",
+      "sourceBytes": 75185,
       "cover": {
         "src": "/article-images/b52194406104017c.jpeg",
         "width": 1344,
@@ -1440,23 +1440,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/c7d3186985062376.png",
+          "path": "/article-images/c7d3186985062376.png",
+          "sha256": "853d2507b157a9a3268509bdabfff561d3505bf0b69591bcb389c23e7be3e535",
+          "bytes": 2240928,
+          "width": 1672,
+          "height": 941,
+          "alt": "【資料抓取與版權邊界】從網頁索引到模型訓練，生成式 AI 如何改寫「公開可見」",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/3169f1a538d30b02.png",
+          "path": "/article-images/3169f1a538d30b02.png",
+          "sha256": "374d0d0353327b189651b4fb675d27f45d9a3e9caa8b99e0bb4dd09c684d72b4",
+          "bytes": 1858960,
+          "width": 1672,
+          "height": 941,
+          "alt": "【數據安全與防詐治理】企業資料治理（Data Governance）的實質合規思辨",
           "renderedInBody": true
         },
         {
@@ -1572,14 +1572,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9289,
-          "textSha256": "9640c8a3772d40ee7ccfbbc594b783fbbc847acce6153014051a66bf525ee3b9"
+          "textCharacters": 9316,
+          "textSha256": "e828f7e53ca7cb8748dc6496ed7554c1cf6d6f382509b8bd4bb5dda24d4d6b94"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1338,
-          "textSha256": "804516832cf1eb174a5cd4ab7cb900d81e87732cc355cb52e0380334f0adf1a0"
+          "textCharacters": 1323,
+          "textSha256": "b85d8d2c14c6fb43ffdcfe153af0148f2eab2e0662abe797028202e984b0c458"
         },
         {
           "tag": "section",
@@ -1594,16 +1594,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "47fe80436e6a1096eae3bb5e157b90690359a3948f9f5be371c7c670689945b5",
-      "expectedHtmlBytes": 45189,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "5bdcaee88f5dd96f12884c9e0a60b8772b2f9f3433c07145924cf73be23b0836",
+      "expectedHtmlBytes": 45285,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "b81cb54375f30c7a0f03e46ffc3d4d1eef527584612208fb9b2d188ff07caf41",
       "expectedTocCount": 6,
-      "expectedTextHash": "8c0078158cc87a215a40bb5aef283d1d28fcf8610c1a38c17fa4e52f944241a5",
-      "sourceTextTokensSha256": "edf537a2dcd1713808fcb9096de576ab29d1cbd1f426d0a6260f0e749439c5df",
-      "renderedTextTokensSha256": "edf537a2dcd1713808fcb9096de576ab29d1cbd1f426d0a6260f0e749439c5df",
+      "expectedTextHash": "b89559e123ddb1454a2794ef8df8ff8418cf35c296a1c98aa1c4837f8c6f37ba",
+      "sourceTextTokensSha256": "2a7ba8f5a842f8b72c0fedce90e7f0b28b2ab00a7dd033a304dae2524ca74ba1",
+      "renderedTextTokensSha256": "2a7ba8f5a842f8b72c0fedce90e7f0b28b2ab00a7dd033a304dae2524ca74ba1",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -1653,8 +1653,8 @@
       "subtitle": "AI 代理操作、電子交易與意思表示",
       "sourceFile": "source/04.html",
       "sourceArchiveEntry": "04_AI已經會替你辦事你批准的究竟是哪一步.html",
-      "sourceSha256": "a9abafed9f88e7ab8512f0af6742f69e7ea7b065336162745bf73979282e3af1",
-      "sourceBytes": 75254,
+      "sourceSha256": "e9aa66a1b3152187e8843a2e4de928214cb8e01081bc4e37c64e5ad86824af59",
+      "sourceBytes": 75313,
       "cover": {
         "src": "/article-images/7547ec50fd63b07a.jpg",
         "width": 1344,
@@ -1679,23 +1679,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/a1a21834c9156be6.jpg",
+          "path": "/article-images/a1a21834c9156be6.jpg",
+          "sha256": "19b55e0377e91ce12d52230ee8d2c33b64378a485559d8ef76ee62b9ec64c714",
+          "bytes": 361074,
+          "width": 1519,
+          "height": 862,
+          "alt": "【AI 決策介入模式：企業便在無聲之中讓渡了決策責任與判斷權】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/5dc20ac6e35893c4.png",
+          "path": "/article-images/5dc20ac6e35893c4.png",
+          "sha256": "4c32427c3cfe2eb6f3255f003babc020cc0c564f889073f5f51622d73d526e0b",
+          "bytes": 2223389,
+          "width": 1672,
+          "height": 941,
+          "alt": "【人機協同的法權終局】從資料、模型、算力到能源，人類如何保住最後的選擇權",
           "renderedInBody": true
         },
         {
@@ -1811,14 +1811,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9378,
-          "textSha256": "f6677c23d604b6d7481c302c7575cc6c499ffa7adb7f63bdffbd6c174651922c"
+          "textCharacters": 9392,
+          "textSha256": "12129b91d349da4607ddd279f1aea10aae547d608794e94be531ce3da3d59a09"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1394,
-          "textSha256": "2598bbd3a757401c94fbef03ea6aa1baa842a9577bd4c7298166c2ed3d32edf1"
+          "textCharacters": 1379,
+          "textSha256": "21afd1f9e3bfdf4d283627989ebb2e41911b773489d6d9f0c8d865cb89a7ea5a"
         },
         {
           "tag": "section",
@@ -1833,16 +1833,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "fd5f686d7819be1b56adcb7d5b16313ecd42063570e36574a8a2520bca7fdcf9",
-      "expectedHtmlBytes": 45330,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "ac696197796de7eaa97ccd86f88cf643d6e044e4059d415f7912034c9df2960a",
+      "expectedHtmlBytes": 45412,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "1278c7320d8ef815a217195e01e582f433723056f27a8ec054e01490de3805cd",
       "expectedTocCount": 6,
-      "expectedTextHash": "6a10969af802db2fcedd859458ba5e13231f49201b92a0b97743cbe8b89d68db",
-      "sourceTextTokensSha256": "b518d7ab701f883f42beec8271b4b3fb54407c39a68b1ae19f63478c975be298",
-      "renderedTextTokensSha256": "b518d7ab701f883f42beec8271b4b3fb54407c39a68b1ae19f63478c975be298",
+      "expectedTextHash": "146bd7f1ddfc965a5a311e535baa60a6dc140d2285afbcb80356c9ca9ed2842a",
+      "sourceTextTokensSha256": "bb96352a36e9efb03c5e8a544c3f9559d8aa103272fe1617adf62faa48b30a15",
+      "renderedTextTokensSha256": "bb96352a36e9efb03c5e8a544c3f9559d8aa103272fe1617adf62faa48b30a15",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -1892,8 +1892,8 @@
       "subtitle": "AI 購物推薦、競爭利益與消費者看得見的市場",
       "sourceFile": "source/05.html",
       "sourceArchiveEntry": "05_購物清單只剩三個選項.html",
-      "sourceSha256": "18b01a9796b90758f66052d4ccb7773e46d665c660016cffe14cc324e7ab2b87",
-      "sourceBytes": 75157,
+      "sourceSha256": "02b663b3c58851545b1d976456e76b15b1d5ff272f772222a1343ebb93a116a5",
+      "sourceBytes": 75182,
       "cover": {
         "src": "/article-images/4279fbcb8c1450b5.jpeg",
         "width": 1344,
@@ -1918,23 +1918,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/ebbf145bdef18581.png",
+          "path": "/article-images/ebbf145bdef18581.png",
+          "sha256": "43f5ee956896f9333e7a92559daec9ca1123af4e8f94467faa8a9828ce05efef",
+          "bytes": 1986854,
+          "width": 1672,
+          "height": 941,
+          "alt": "【人機協同的法權終局】論自動化決策系統下的「主體責任與選擇權」",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/52f29854438020c2.jpg",
+          "path": "/article-images/52f29854438020c2.jpg",
+          "sha256": "768352017e13254a3553b6dc06a08644bbe9bf7e7e401243dfe8717139e143fd",
+          "bytes": 635056,
+          "width": 1920,
+          "height": 1280,
+          "alt": "【當 AI 走進 LINE 智慧客服】自動聊天機器人與新型數位詐騙時代",
           "renderedInBody": true
         },
         {
@@ -2050,14 +2050,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9428,
-          "textSha256": "fb6804f8e3c68fd173f1e07c51824e6c1691200f67760b7730269fef41730a27"
+          "textCharacters": 9441,
+          "textSha256": "4aa0b3c2bca6eafb86b8ece3e2cd8180144f7d0e0f7b2da80519c74fedd413b7"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1371,
-          "textSha256": "53c616bd6bcff26944e877eba4616f8e8c7dd0cf94172eab352c3132bbed800d"
+          "textCharacters": 1356,
+          "textSha256": "bebdf330dbc94818831e8e42751367ce1bfdbf7aeef9cfb21c1e7c62c3316fb3"
         },
         {
           "tag": "section",
@@ -2072,16 +2072,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "e78dc40746bf5f21a5d379e8d15c0214d3f53c4b237c53eb68f2ee7abca6d4ab",
-      "expectedHtmlBytes": 45248,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "b6858d24c83b1d9907c1a2b75e4830eb072b9f84595a69831d559b39792bfc15",
+      "expectedHtmlBytes": 45297,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "dee425d6d100c528bf81e14a124565b1b2e506f62705dfa609d0fdf01bc84edd",
       "expectedTocCount": 6,
-      "expectedTextHash": "be2e2b58e8a4a6ecd0d744921a904065f63361a0738416637f08b6f875d0d806",
-      "sourceTextTokensSha256": "47f4ea70678d12c6f45ea0f7d5f1624a75149b35c4cdb7453bd68034c1d0aebc",
-      "renderedTextTokensSha256": "47f4ea70678d12c6f45ea0f7d5f1624a75149b35c4cdb7453bd68034c1d0aebc",
+      "expectedTextHash": "4c377855d5230a2c5f8143355b7e7e76da0066f97972cd62f8aef85d62ee300c",
+      "sourceTextTokensSha256": "1fd5b16438a8d2210d8271f0f26e7110699e257111ca38e344baec9e2c178836",
+      "renderedTextTokensSha256": "1fd5b16438a8d2210d8271f0f26e7110699e257111ca38e344baec9e2c178836",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -2131,8 +2131,8 @@
       "subtitle": "外部 AI 使用、企業營業秘密與第三方保密關係",
       "sourceFile": "source/06.html",
       "sourceArchiveEntry": "06_一份報價單離開公司的那一刻.html",
-      "sourceSha256": "bf8fd535f260c4b76a2cd4f982c52842ed0126f87eae30b4d6c86429b291df2e",
-      "sourceBytes": 75524,
+      "sourceSha256": "9cd328d12c4120e978e43be96883081a13207433ceef94b4fb60743f4325de20",
+      "sourceBytes": 75547,
       "cover": {
         "src": "/article-images/ca8de442b9d9c2b4.jpeg",
         "width": 1344,
@@ -2157,23 +2157,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/8a5731d6f7c57462.png",
+          "path": "/article-images/8a5731d6f7c57462.png",
+          "sha256": "3cd2cb97195800dac752e2a5ec984a6dae7372c2b1a18bd8166a70344b84c9cf",
+          "bytes": 2298866,
+          "width": 1672,
+          "height": 941,
+          "alt": "【高階硬體製造的智慧財產防護】從 IT／OT 邊界到跨國合作契約",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/3169f1a538d30b02.png",
+          "path": "/article-images/3169f1a538d30b02.png",
+          "sha256": "374d0d0353327b189651b4fb675d27f45d9a3e9caa8b99e0bb4dd09c684d72b4",
+          "bytes": 1858960,
+          "width": 1672,
+          "height": 941,
+          "alt": "【數據安全與防詐治理】企業資料治理（Data Governance）的實質合規思辨",
           "renderedInBody": true
         },
         {
@@ -2289,14 +2289,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9266,
-          "textSha256": "7184496a3adadf168137d4a14244175f94d6d976bff5a025d7c4c980ab96f6ab"
+          "textCharacters": 9286,
+          "textSha256": "6582ecbb7cce77504203f3b05df6a9b601778c10aa9a8f76d084abec6083e573"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1592,
-          "textSha256": "90a2a31b2188516bfd1c0135a641becd3bbfd81ca2b1ea039d27afc6c7a4e503"
+          "textCharacters": 1577,
+          "textSha256": "ff7df26a4c8890c8631e72d86d13e0c19122ef4e320bf73a5fba42221abad1f2"
         },
         {
           "tag": "section",
@@ -2311,16 +2311,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "3cc3f24bb5ce8d152fec9b984c5599f638f8c14ce3103765deeeb1f2707f76ff",
-      "expectedHtmlBytes": 45530,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "f43bd77a9f6222f9b218de56d40942615cea0052dd2190a10e9204ca6d650258",
+      "expectedHtmlBytes": 45576,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "41664d5ff6703902e43b58ca90e3746a7f0ecc11bc1fa883bc5c2ea322a22d1a",
       "expectedTocCount": 4,
-      "expectedTextHash": "22f8d9a828e6201ce51b2e5221b8300a678aa54953f8997c5c8fc62b615fdb38",
-      "sourceTextTokensSha256": "7e99d0b0891993598ce6e8dc948356130ee32d48334b27664d5fed09d84e4fb7",
-      "renderedTextTokensSha256": "7e99d0b0891993598ce6e8dc948356130ee32d48334b27664d5fed09d84e4fb7",
+      "expectedTextHash": "a32e59d9da4e883a0c4ea67c60deeccca5415ec614035a6ab47cdb1c3a2e81b7",
+      "sourceTextTokensSha256": "cf1f4c1837fe8015a3ca4e633cd4235c797727a9ecf41a0375bb96228ed60d88",
+      "renderedTextTokensSha256": "cf1f4c1837fe8015a3ca4e633cd4235c797727a9ecf41a0375bb96228ed60d88",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -2370,8 +2370,8 @@
       "subtitle": "取消訂閱、記憶刪除、契約終止與難以倒轉的結果",
       "sourceFile": "source/07.html",
       "sourceArchiveEntry": "07_停止訂閱以後還有哪些事停不下來.html",
-      "sourceSha256": "db75151dc408b64c01f1642b852aeb86a89540cc62f8d8284016b720ab80ccc8",
-      "sourceBytes": 76064,
+      "sourceSha256": "d7e8206aed4bc51ef9667aaf71c6401e98f1713293c2e1336772a34f8d4c8259",
+      "sourceBytes": 76053,
       "cover": {
         "src": "/article-images/28b45f6827f463a0.jpeg",
         "width": 1344,
@@ -2396,23 +2396,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/a5606bd5997ef9aa.jpg",
+          "path": "/article-images/a5606bd5997ef9aa.jpg",
+          "sha256": "e9b2e26e8f10ddcba878220aa4292026f706caf33fbcff9d8beaf88e81d853ee",
+          "bytes": 579120,
+          "width": 2262,
+          "height": 1698,
+          "alt": "【帳號密碼不是小事，而是數位遺產控制權】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/d021139dfb44b4dd.jpg",
+          "path": "/article-images/d021139dfb44b4dd.jpg",
+          "sha256": "2f364d6121b5c294994373a2cece142e1d4fb49829ae7a5737da6f231ba3b402",
+          "bytes": 539471,
+          "width": 2126,
+          "height": 1208,
+          "alt": "【產品生命週期的法律邊界】從 Apple 案例探討永續治理下的消費者權益保護",
           "renderedInBody": true
         },
         {
@@ -2528,14 +2528,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9391,
-          "textSha256": "12d6f73d9ea1dd29482a1726d1060ae68659d0b2eb097eb38530a0b48e6b72dd"
+          "textCharacters": 9396,
+          "textSha256": "ee93633294788a377f188fe2e69ec49fa5d22b6d11c5022cf9eb09079dc212ee"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1620,
-          "textSha256": "15f589adb097ecc02fa2708a82f955e4194aa54a3d603356f599ba073906dbaf"
+          "textCharacters": 1605,
+          "textSha256": "581fdcae14bbf337e6c5cbca8095575521eb730dad1fa880a8564b81dec97126"
         },
         {
           "tag": "section",
@@ -2550,16 +2550,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "8e971476e10b148b0d4721be2487977df1d81cd8fdb502a8295eb553450e2a54",
-      "expectedHtmlBytes": 46164,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "cbffcb3b8feb4cf3e805496eb8d8c889af8b283747ea4b3e40f3067079ed99c2",
+      "expectedHtmlBytes": 46178,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "56df1e3c0870e061a5afd70ac49d504aca2f912566a7be5353357442031345bd",
       "expectedTocCount": 7,
-      "expectedTextHash": "c8966aabf1a5b1b93f5011c156ea699c789a37ffb0fd41fc12b08dd16a48935b",
-      "sourceTextTokensSha256": "7fac33d18c8c209deec0dc2d9617e211e75a79cdd527a2b403f4f4da1e4dbb47",
-      "renderedTextTokensSha256": "7fac33d18c8c209deec0dc2d9617e211e75a79cdd527a2b403f4f4da1e4dbb47",
+      "expectedTextHash": "0f50ebaede2fe005c1f60b1d771f16c9cac516ec8e8eb7e44517d976b82ac570",
+      "sourceTextTokensSha256": "960d4a2d2c69f3d274a84f27db5011e061da774f7083a1f7b2b85b4190126830",
+      "renderedTextTokensSha256": "960d4a2d2c69f3d274a84f27db5011e061da774f7083a1f7b2b85b4190126830",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -2609,8 +2609,8 @@
       "subtitle": "個人財務試算、家庭現金流與受監理金融建議",
       "sourceFile": "source/08.html",
       "sourceArchiveEntry": "08_退休計畫算得很漂亮帳單卻要自己付.html",
-      "sourceSha256": "b2c74891164e0dff7aa9bf0c29f594e7f7d3e39b6f6d755012d17a39daad6129",
-      "sourceBytes": 75190,
+      "sourceSha256": "e0e30b7bebec4ed8faa20831206d8107709a60f54e0848c321cbdd901e6e934f",
+      "sourceBytes": 75027,
       "cover": {
         "src": "/article-images/d5799abc8e516dc9.jpg",
         "width": 1344,
@@ -2635,23 +2635,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_78d9f5.jpg",
-          "path": "/article-images/512a8ad05ace256b.jpg",
-          "sha256": "512a8ad05ace256b3d37611fcd6ca54fb1452bff3b8bbd273078e18d224797d7",
-          "bytes": 169100,
-          "width": 892,
-          "height": 508,
-          "alt": "員工臨退休突告「高薪低報」，前負責人的舊帳到底算誰的？",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/1c1c5efc9e69e6f5.png",
+          "path": "/article-images/1c1c5efc9e69e6f5.png",
+          "sha256": "97ff95ea1da29b9261621571c83e7adbf6a98bb877fc149c521e8998eade9559",
+          "bytes": 457633,
+          "width": 1810,
+          "height": 1358,
+          "alt": "【退休金、年金與老後現金流不能全部當成遺產】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_570cca.jpg",
-          "path": "/article-images/5434b99a95d9df1b.jpg",
-          "sha256": "5434b99a95d9df1b8c350c676e81f6b28a9b3bbb504c610a3a59e53a288bf3a4",
-          "bytes": 191379,
-          "width": 892,
-          "height": 508,
-          "alt": "【新青安2.0與收支比重估】從補貼政策走向現金流風控的門檻重設",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/87559c02aa5c7f77.png",
+          "path": "/article-images/87559c02aa5c7f77.png",
+          "sha256": "550b91ef9508591c46b5365e525ef0f896d5b47906bf07732bded60a65464930",
+          "bytes": 432196,
+          "width": 1810,
+          "height": 1358,
+          "alt": "【老後有房不代表老後有錢】",
           "renderedInBody": true
         },
         {
@@ -2767,14 +2767,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9416,
-          "textSha256": "1517cfc38c938f271c8545a7796bc69776f2d74db27b5da107fd15fe01b013f0"
+          "textCharacters": 9393,
+          "textSha256": "0c42dcf0271da2f29760e1048a5af4329843c559ba88ffbe873dc21ccd1dfd5f"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1367,
-          "textSha256": "528b0d50dff9fca3b067f6a28a41907802775595d9b09b070845173a4aed465f"
+          "textCharacters": 1352,
+          "textSha256": "cd37b9226e761fb7f44723b1b290def0f13588a412bcc8d347135694a18bd5c0"
         },
         {
           "tag": "section",
@@ -2789,16 +2789,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "52d0bc39a6b91f8eb4841970c5ae703616b7d58321313a386b08e97c3795ab52",
-      "expectedHtmlBytes": 45331,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "14d7d46a4afb391d70c6d2377539dc36bf48e8f67b332cc1bd07371b43af0e04",
+      "expectedHtmlBytes": 45194,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "d7cef0c1f5305f7e58c6eb315b8f1f453a043b793453d7fa20a144e9a79924ac",
       "expectedTocCount": 8,
-      "expectedTextHash": "74a0bca4431a98a01cee15e8d2ccafb226b9754d9968562b16068345fbd124ed",
-      "sourceTextTokensSha256": "4a66002b05aa356261c2f5a9f853b5a2f985141c0cf93a4ebf45b2ac403545c8",
-      "renderedTextTokensSha256": "4a66002b05aa356261c2f5a9f853b5a2f985141c0cf93a4ebf45b2ac403545c8",
+      "expectedTextHash": "95bd6dc631eecbfbaa2f1bb897836c8e29c267f9ce4f327a5c42b508f97d16b1",
+      "sourceTextTokensSha256": "1508853363d7b857307c1b5634001e78943e69d43151b96128735357edeaa6f2",
+      "renderedTextTokensSha256": "1508853363d7b857307c1b5634001e78943e69d43151b96128735357edeaa6f2",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -2848,8 +2848,8 @@
       "subtitle": "AI 履歷、招聘篩選與工作能力的可信度",
       "sourceFile": "source/09.html",
       "sourceArchiveEntry": "09_履歷送到了機會卻沒有抵達.html",
-      "sourceSha256": "de567a78e270c4615d24d1833fa2ecef73d3974c498c5f467964fdd9bf8c0626",
-      "sourceBytes": 74676,
+      "sourceSha256": "8698df2f50c4675d157330d0da8e4d78d0e1da17a71ffc23e29f07fa3289ac6a",
+      "sourceBytes": 74699,
       "cover": {
         "src": "/article-images/708b5a278900634e.jpg",
         "width": 1344,
@@ -2874,23 +2874,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/ec5f556b2411e47c.jpg",
+          "path": "/article-images/ec5f556b2411e47c.jpg",
+          "sha256": "c5a61ad383cdc1633b0a01ef59b7a9694b4f23ea6ef6b398a4befe584e3c94e6",
+          "bytes": 515812,
+          "width": 1944,
+          "height": 1116,
+          "alt": "【鏡頭下的司法轉型：數據犯罪聯防與演算法歧視的追訴標準】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/2488aa9745a444d0.jpg",
+          "path": "/article-images/2488aa9745a444d0.jpg",
+          "sha256": "86983e7df2ca7cd5e6071dbe79ee084d8a9ac940ac41fe2f030c6f56514c3314",
+          "bytes": 697632,
+          "width": 2120,
+          "height": 1212,
+          "alt": "AI 法制的價值選擇與信任重建：在全球治理分歧中尋找企業的法制優勢",
           "renderedInBody": true
         },
         {
@@ -3006,14 +3006,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9238,
-          "textSha256": "183b7dac3f4e59c4c9604ef7c1841dd3a0cc4051967a20363aa3041fece7318a"
+          "textCharacters": 9246,
+          "textSha256": "21fa11e44c0c53fa87a0604ca9abadccd4c522354556a463d362e62c5dee7247"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1341,
-          "textSha256": "96703da683a9d2c152aa58c69c8615295787d2e567e889159b497c3f8aebac47"
+          "textCharacters": 1326,
+          "textSha256": "36957a289ff9dd4648fd5fac9c2f3837f0563badb07599033d740fc05f0fd4ba"
         },
         {
           "tag": "section",
@@ -3028,16 +3028,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "6fc72547042507ba1552702b7e8bbf6d3ab3fe8efcfb362a8d9c15835ae2adb8",
-      "expectedHtmlBytes": 44767,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "e11fc8bea0dbbf0efaeb87e687bf5eca7a805bea69413855bc2b62b5e4504f48",
+      "expectedHtmlBytes": 44815,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "720d11e0ecdd5ec86f78dc46b02f1210f4bc802fe396b52cc8f3c9c03411f728",
       "expectedTocCount": 6,
-      "expectedTextHash": "c721ef2e5051af31347a9ba36c6badafd569f02243c9e2b705917fb0c2cb5b60",
-      "sourceTextTokensSha256": "7b40204952dca71bc2695f79c64ed59ee08c4f666d21d7467f109daf7df0ebae",
-      "renderedTextTokensSha256": "7b40204952dca71bc2695f79c64ed59ee08c4f666d21d7467f109daf7df0ebae",
+      "expectedTextHash": "335837359af2718e65401f3d0fd18f71789bc0d96bcb2f01715d8b18480e4c33",
+      "sourceTextTokensSha256": "077aa246121f5f5802794ca69d03b44bb323adecd5961b01247b91487b9d804c",
+      "renderedTextTokensSha256": "077aa246121f5f5802794ca69d03b44bb323adecd5961b01247b91487b9d804c",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -3087,8 +3087,8 @@
       "subtitle": "AI 法律求助、法源時點、程序期限與權利保存",
       "sourceFile": "source/10.html",
       "sourceArchiveEntry": "10_法律問題問了AI期限仍在倒數.html",
-      "sourceSha256": "59f51a847da03d54b7dd3fe350d3bb5cb4c0e8c2d96428c8600615ea14d663d9",
-      "sourceBytes": 75753,
+      "sourceSha256": "713e3f311bf22cbbf36a4bb0a2dd6194e84cb3e762287fc6d60090baaec83ad8",
+      "sourceBytes": 75728,
       "cover": {
         "src": "/article-images/c0e190adf1fc5c07.jpeg",
         "width": 1344,
@@ -3113,23 +3113,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/48de073b9a0bea39.jpg",
+          "path": "/article-images/48de073b9a0bea39.jpg",
+          "sha256": "8606b30fd9a664b6649883f99c87bacab5890e7fea7b30cacb63ebedf0a7cce3",
+          "bytes": 637081,
+          "width": 2124,
+          "height": 1211,
+          "alt": "數位法遵軍師：AI智能法務系統如何重塑企業管理顧問的法律韌性策略",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/7ff32970f5372b79.png",
+          "path": "/article-images/7ff32970f5372b79.png",
+          "sha256": "7c2e5b4f50320cbe84c05252ae02469db40bf9687ca5c03fce650ba127f0a1e9",
+          "bytes": 1650357,
+          "width": 1672,
+          "height": 941,
+          "alt": "【可被稽核的定錨 Legal AI 與量刑的數位治理】",
           "renderedInBody": true
         },
         {
@@ -3245,14 +3245,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9505,
-          "textSha256": "e54f5687a20683204f4ae1cb87e918ae2dded14f3487c5e445a28b0113531c4f"
+          "textCharacters": 9511,
+          "textSha256": "7909715932cebdff50ec1f74606a2a1ff117510f50cc8aab5b8871a0a21b4e25"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1507,
-          "textSha256": "82e3d06dfffbb6b608f28a6dc989e76bf2560de277e9eae2d4f6a629058320fd"
+          "textCharacters": 1492,
+          "textSha256": "1d9deabee0d72a7655cc3896c9883ae2da934b9350582a310ff5d411ffa72df3"
         },
         {
           "tag": "section",
@@ -3267,16 +3267,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "ac1320226dd77aca83f301daa4b057ab831f863dfe3a01d1ff9d4f57a5a1a9c9",
-      "expectedHtmlBytes": 45868,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "8ec5ea41f51c6da0e4e1184a1f8d0f0c0e08c3da34740a7d75bbc15971f6495c",
+      "expectedHtmlBytes": 45867,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "a8b8179a5b013fc186bb6c0f0dab858e0c4cc95e74cad260a2df4d9f3d3c2d92",
       "expectedTocCount": 7,
-      "expectedTextHash": "061e6d58423ad71da74b269db24e6a09fd4e11be49b2f6811db8ea70e169f0a1",
-      "sourceTextTokensSha256": "d7d034cd2a5122a72599d2de4c1496253fadd9cf3f7b381504966a2f90d051f6",
-      "renderedTextTokensSha256": "d7d034cd2a5122a72599d2de4c1496253fadd9cf3f7b381504966a2f90d051f6",
+      "expectedTextHash": "f5159eb8117268f680b5e4b9352badf667cf94347116f8e7c6e97212452b355e",
+      "sourceTextTokensSha256": "d37ad37d2330a367a8902925c6f4efe4a9e9ac8e92c7d5d1e2af2a702922d8db",
+      "renderedTextTokensSha256": "d37ad37d2330a367a8902925c6f4efe4a9e9ac8e92c7d5d1e2af2a702922d8db",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -3326,8 +3326,8 @@
       "subtitle": "AI 健康建議、醫療判斷與無法回復的處置時間",
       "sourceFile": "source/11.html",
       "sourceArchiveEntry": "11_AI說可以先觀察病情卻不會跟著停下來.html",
-      "sourceSha256": "193e554f67ce3a62130f2009d6c2957eccd6339278bbf2f67866c0cba9552196",
-      "sourceBytes": 75395,
+      "sourceSha256": "686ad7e74ec385cf249cfb591d2d15d06efc7b98acc61832219951e8802379a8",
+      "sourceBytes": 75436,
       "cover": {
         "src": "/article-images/ae47803e2806f1e8.jpg",
         "width": 1344,
@@ -3352,23 +3352,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
+          "sourceUrl": "https://stt-003.vercel.app/article-images/e3ce38c5c6e3ccdf.jpg",
+          "path": "/article-images/e3ce38c5c6e3ccdf.jpg",
+          "sha256": "99ceb585f86463abaae0f4dea594b8150465a87b0838cc3a3c022fbec84c8bd3",
+          "bytes": 669376,
+          "width": 1942,
+          "height": 1199,
           "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/5dc20ac6e35893c4.png",
+          "path": "/article-images/5dc20ac6e35893c4.png",
+          "sha256": "4c32427c3cfe2eb6f3255f003babc020cc0c564f889073f5f51622d73d526e0b",
+          "bytes": 2223389,
+          "width": 1672,
+          "height": 941,
+          "alt": "【人機協同的法權終局】從資料、模型、算力到能源，人類如何保住最後的選擇權",
           "renderedInBody": true
         },
         {
@@ -3484,14 +3484,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9356,
-          "textSha256": "30afb7b11c1b80b4b264a0277f7c8914ca1faeec35a757341c8c3e631e1bb50e"
+          "textCharacters": 9367,
+          "textSha256": "a2cfe31b06e9154e6447c6eb2dfd4d3460f974e71dbbfc226c3efc80a2094ec7"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1499,
-          "textSha256": "f5e0c03217ca33db7ae7b117b6103732c023e4b76c35c298a7361f85d545a153"
+          "textCharacters": 1484,
+          "textSha256": "8e6e0cbf6a8a6ba724fdd37f33ee0bcdd8d60e10423c1958a90ad2390615637d"
         },
         {
           "tag": "section",
@@ -3506,16 +3506,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "8c886d4789a50395a786fd4b675087d259a982075af7496f832b58b16b9cceac",
-      "expectedHtmlBytes": 45498,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "c796ef40c220a402858b3edc7a79f200e9a0303dbb50e14df903705fb7f979f9",
+      "expectedHtmlBytes": 45563,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "50cf9e95ddd0537526d6bce1ef5957651e4a621d2764ad577a282b74b818942f",
       "expectedTocCount": 7,
-      "expectedTextHash": "59cffbb8bc4b5ad53addc3561b211938a49304d3e7ada0becfc1075524a39db4",
-      "sourceTextTokensSha256": "1b5583a3c6a597983d614fbf7b9cd11ee300b218aadfda9d4dce6b819e27af1b",
-      "renderedTextTokensSha256": "1b5583a3c6a597983d614fbf7b9cd11ee300b218aadfda9d4dce6b819e27af1b",
+      "expectedTextHash": "d8cdf1a43472f4842b108490f6c05a434f8f130f99e4ebd1b4f88a5cf51e4326",
+      "sourceTextTokensSha256": "caedbaf9f165957e52c70e87dc69c1934fae37d87fae43277b0b73501631871f",
+      "renderedTextTokensSha256": "caedbaf9f165957e52c70e87dc69c1934fae37d87fae43277b0b73501631871f",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -3565,8 +3565,8 @@
       "subtitle": "AI 情感陪伴、資料信任與家庭照護的新界線",
       "sourceFile": "source/12.html",
       "sourceArchiveEntry": "12_比家人更早知道心事的是誰.html",
-      "sourceSha256": "711c9f875002c8079615f08cbe7f35cf3ba9dc14d407c60e2add132c78d71753",
-      "sourceBytes": 75711,
+      "sourceSha256": "0b3260ad061fdf4bc462601bb8c1b9175fcd258ad3c9541cd9a065a21890ab7a",
+      "sourceBytes": 75736,
       "cover": {
         "src": "/article-images/0ad2924c8da5cb91.jpg",
         "width": 1344,
@@ -3591,23 +3591,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/8b1c89714acf898f.jpg",
+          "path": "/article-images/8b1c89714acf898f.jpg",
+          "sha256": "02d4d32ad4566c0fb0a1138430a490bb217245bcea0ac69b7fd61a8affd74b76",
+          "bytes": 426090,
+          "width": 2003,
+          "height": 1134,
+          "alt": "【心智主權的保衛戰：AR 時代的認知韌性教育與社會信任的法律重建】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/52f29854438020c2.jpg",
+          "path": "/article-images/52f29854438020c2.jpg",
+          "sha256": "768352017e13254a3553b6dc06a08644bbe9bf7e7e401243dfe8717139e143fd",
+          "bytes": 635056,
+          "width": 1920,
+          "height": 1280,
+          "alt": "【當 AI 走進 LINE 智慧客服】自動聊天機器人與新型數位詐騙時代",
           "renderedInBody": true
         },
         {
@@ -3723,14 +3723,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9505,
-          "textSha256": "9a41d252c9bfe340676194eb9dcac845982b7f5d2ae9b73cd7cdc8898058cbda"
+          "textCharacters": 9520,
+          "textSha256": "b022da794073e7c38243c8cc233f9e0bd6e12c8d8ef7a9f9c95b316a02f65c9d"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1449,
-          "textSha256": "d7c71a9e08f2c9835b88d41dad221231c58135d590e18dee551c33d880fb2953"
+          "textCharacters": 1434,
+          "textSha256": "dc414eaede52c262f1c51db2890613d2bb2492f7ad11ed84ec531452ffabf5b8"
         },
         {
           "tag": "section",
@@ -3745,16 +3745,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "aa2ccde21b878428907c130b33b24cee8db741df5922f0d7b99755a6f422e389",
-      "expectedHtmlBytes": 45865,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "cc493bfbba5238406bf8cddc0f635cda2faa648b451d08433f3fb1afc0a08752",
+      "expectedHtmlBytes": 45915,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "de22d879d38a39bc6d05c7e46711489ca10e8d1e43020aee3974d30558569276",
       "expectedTocCount": 8,
-      "expectedTextHash": "4b7964a18c5a6b97f366e4b872492dde44855059f185abe1aac55ddb0633d2ee",
-      "sourceTextTokensSha256": "0c0c2c2f237c956077765c90c815eb59b17b32be7e1c1ef2cd694bf3583b7cdc",
-      "renderedTextTokensSha256": "0c0c2c2f237c956077765c90c815eb59b17b32be7e1c1ef2cd694bf3583b7cdc",
+      "expectedTextHash": "225f5abbded6e474f705a550dded4e2d6a749c7c3691d2c25115c1b20936ce25",
+      "sourceTextTokensSha256": "2b56084592c2059bd0aac87c5d4aaddae86ec4d4c48330aff052f4d0c2f017dc",
+      "renderedTextTokensSha256": "2b56084592c2059bd0aac87c5d4aaddae86ec4d4c48330aff052f4d0c2f017dc",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -3804,8 +3804,8 @@
       "subtitle": "資料與行動的對象錯配、代理交易保障及外部數位足跡",
       "sourceFile": "source/13.html",
       "sourceArchiveEntry": "13_AI認錯了資料為什麼付款與住址揭露仍然繼續.html",
-      "sourceSha256": "ece781c8e9786c97eaa6e4047b4deecc659cfa2b31cff53a379dbea8c63c1050",
-      "sourceBytes": 76684,
+      "sourceSha256": "5b0b845172a621f6aa54077fb0a330b75ed4b637d7a82aaed1598ff4db273ee0",
+      "sourceBytes": 76674,
       "cover": {
         "src": "/article-images/8fd5002e01c26214.jpeg",
         "width": 1344,
@@ -3830,23 +3830,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/3169f1a538d30b02.png",
+          "path": "/article-images/3169f1a538d30b02.png",
+          "sha256": "374d0d0353327b189651b4fb675d27f45d9a3e9caa8b99e0bb4dd09c684d72b4",
+          "bytes": 1858960,
+          "width": 1672,
+          "height": 941,
+          "alt": "【數據安全與防詐治理】企業資料治理（Data Governance）的實質合規思辨",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/beaeeba86c9a30cc.jpg",
+          "path": "/article-images/beaeeba86c9a30cc.jpg",
+          "sha256": "4269c53abe5ba992e3c83d2a0759350b5019f6d3d13e466b24323fa924949f5c",
+          "bytes": 592397,
+          "width": 2129,
+          "height": 1210,
+          "alt": "【數位身分盜用危機下：三方法律防護戰略】",
           "renderedInBody": true
         },
         {
@@ -3962,8 +3962,8 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 9899,
-          "textSha256": "4ccef5909be6b7382de9787b13602ebbfcb9c749f08b1159e1e0fbbfb4f8f48e"
+          "textCharacters": 9907,
+          "textSha256": "1beb899f085135671613a262e900bb7e842baae76b03c0309f429b8c8af2553e"
         },
         {
           "tag": "section",
@@ -3984,16 +3984,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "299d89d157b18a6a624bd53b6cc94746aac0055fbaf4be0c5e778dbd3b2dd87f",
-      "expectedHtmlBytes": 47095,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "862ccbabecc2de5f70fe7d39f4a19b244d0e3ea951588d25f126cd825a22abda",
+      "expectedHtmlBytes": 47109,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "52ab0524c4ddd0b0c4c2e11d23dbb8df6f24e103709e6728546877a5e3015368",
       "expectedTocCount": 16,
-      "expectedTextHash": "95b0c0b34d0bbbf2b75567c8e077b317d418a547dc754c77ed1970c453f857db",
-      "sourceTextTokensSha256": "c81dff9fe5edaefca106db9f9842974b9001ccfc41baab500dcaa9db5651896a",
-      "renderedTextTokensSha256": "c81dff9fe5edaefca106db9f9842974b9001ccfc41baab500dcaa9db5651896a",
+      "expectedTextHash": "3d92d46c70f87b08f8d634fcd172b410c9cb410a1aa9bbab9a0184b2dfae6c0d",
+      "sourceTextTokensSha256": "6e9648f0d921a64f2d3dd01b3d40872863d5664aeb6919a61d92d1f734529c24",
+      "renderedTextTokensSha256": "6e9648f0d921a64f2d3dd01b3d40872863d5664aeb6919a61d92d1f734529c24",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -4043,8 +4043,8 @@
       "subtitle": "替代存取途徑、分享可發現性與跨產品資料路徑",
       "sourceFile": "source/14.html",
       "sourceArchiveEntry": "14_不讀取不公開的承諾禁得起另一條路的檢驗嗎.html",
-      "sourceSha256": "e779ec735d224ed2bf12724989a58a80d5fca13f4c3990d49178cfcfe891017c",
-      "sourceBytes": 80001,
+      "sourceSha256": "c6a683462c62324ad1e6de7632e11b46a387cb513030fa21a1a77c2ac5e80459",
+      "sourceBytes": 80045,
       "cover": {
         "src": "/article-images/8ab079463ff96a35.jpeg",
         "width": 1344,
@@ -4069,23 +4069,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/03273f807c62353d.jpg",
+          "path": "/article-images/03273f807c62353d.jpg",
+          "sha256": "aa7011ab99e3033bf7cdc7cd645dbebadd192ed233e7b340083ad9d7274840a3",
+          "bytes": 499938,
+          "width": 2006,
+          "height": 1125,
+          "alt": "【AR隱私危機與治理新防線：論個資法對硬體設計之強制力】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/8b1c89714acf898f.jpg",
+          "path": "/article-images/8b1c89714acf898f.jpg",
+          "sha256": "02d4d32ad4566c0fb0a1138430a490bb217245bcea0ac69b7fd61a8affd74b76",
+          "bytes": 426090,
+          "width": 2003,
+          "height": 1134,
+          "alt": "【心智主權的保衛戰：AR 時代的認知韌性教育與社會信任的法律重建】",
           "renderedInBody": true
         },
         {
@@ -4201,14 +4201,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 10681,
-          "textSha256": "e0dd8ebce7d93be96bcb6c16aedb1ae4c15958655a57b27d6b932cdb447d44c6"
+          "textCharacters": 10689,
+          "textSha256": "576a10ecc169609118e9664789cc653ff9a354e171ada8dda07bd2f554eba1cc"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1297,
-          "textSha256": "f2db8563e0e48f04ffe93a43ae865ab8e59b18551b5cb773e4439f496faa84be"
+          "textCharacters": 1303,
+          "textSha256": "d0a11da59e32a3835c17790406cf57fb91cb9ff880a7d97545369ac4fb04cedc"
         },
         {
           "tag": "section",
@@ -4223,16 +4223,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "ef9d7b1054e1d6008d1e7ced386b46e987078afba3a6d7c0593b0f4e54adfb27",
-      "expectedHtmlBytes": 50485,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "9a604d57ab5f8f616d27b38ed487317929b479c3c5cbfc6c99cf386cdd721910",
+      "expectedHtmlBytes": 50554,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "c76ea0c8c24855d0f4ffdb59c63e254c1918f252bf5994d78d801a149678c920",
       "expectedTocCount": 18,
-      "expectedTextHash": "1301b2b5cb271255f30d4ea2d0aaa20f6358f6c27a32a36af2f5dbce1b7c6ceb",
-      "sourceTextTokensSha256": "43625e4e15938a57fcfcbd654a6358a0c91560be794aa07d610721f51a7f3de4",
-      "renderedTextTokensSha256": "43625e4e15938a57fcfcbd654a6358a0c91560be794aa07d610721f51a7f3de4",
+      "expectedTextHash": "cf087a3655a3d02778baf29d5256b6fa5ad62484a8a0329c3753d7bc05203e16",
+      "sourceTextTokensSha256": "68078f8d3f77bfdf4f94403779ed1ef48119da107088d40e653716a097862dc6",
+      "renderedTextTokensSha256": "68078f8d3f77bfdf4f94403779ed1ef48119da107088d40e653716a097862dc6",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -4282,8 +4282,8 @@
       "subtitle": "殘留憑證、惡意記憶與備份復原的再觸發風險",
       "sourceFile": "source/15.html",
       "sourceArchiveEntry": "15_漏洞補好了被劫持的AI就能重新上線嗎.html",
-      "sourceSha256": "18b1d6dd0cd12b582e9afc2b61c3ae64b603f3ba42ffc0572bbffad270df617b",
-      "sourceBytes": 79945,
+      "sourceSha256": "81734bc9462852bd903d835b9d40c6d9c731c8b490e4358bbe59be77e8d9e74d",
+      "sourceBytes": 79965,
       "cover": {
         "src": "/article-images/3d035659e99e904a.jpeg",
         "width": 1344,
@@ -4308,23 +4308,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/bf192312cf843a52.jpg",
+          "path": "/article-images/bf192312cf843a52.jpg",
+          "sha256": "e7783e931f14bb6cc2bab3aec8c42de7941ba669651d886edd021fab789e8906",
+          "bytes": 227334,
+          "width": 1418,
+          "height": 807,
+          "alt": "【數位偽裝與治理破口：企業防禦公權力假冒詐騙之法律戰略】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/8a5731d6f7c57462.png",
+          "path": "/article-images/8a5731d6f7c57462.png",
+          "sha256": "3cd2cb97195800dac752e2a5ec984a6dae7372c2b1a18bd8166a70344b84c9cf",
+          "bytes": 2298866,
+          "width": 1672,
+          "height": 941,
+          "alt": "【高階硬體製造的智慧財產防護】從 IT／OT 邊界到跨國合作契約",
           "renderedInBody": true
         },
         {
@@ -4440,8 +4440,8 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 10777,
-          "textSha256": "17ae8255bb3d191b38e67cd145d59b204afc049f02073adee069ebda48e2013c"
+          "textCharacters": 10784,
+          "textSha256": "a0446ad8f6193c1272ae28824f12b54c300fc9495d93569780bc630429b4b603"
         },
         {
           "tag": "section",
@@ -4462,16 +4462,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "e8e65d163c147df1a01f5916e6679bd9d8cf0851b989e831638d6f7f239794e6",
-      "expectedHtmlBytes": 50451,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "40c2b301951841083a052ff0a369424a8a71807c4aac0f9b9fcf571791d1c43f",
+      "expectedHtmlBytes": 50494,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "e07411f116cbad0842f56773448209cce762552c528a40281c9c3f001173f53e",
       "expectedTocCount": 18,
-      "expectedTextHash": "311f184b84daa053342af5e3e3eb625f06499223e42097b1030e5aec3f7b705f",
-      "sourceTextTokensSha256": "9a90dc78b74ecf8b31c3602790a6a1fb7f577fa22bd1a5c82ba7c61ac7022b4c",
-      "renderedTextTokensSha256": "9a90dc78b74ecf8b31c3602790a6a1fb7f577fa22bd1a5c82ba7c61ac7022b4c",
+      "expectedTextHash": "d5504fdb2a0dfd97f52bb9e2c56bc327b293cee1f53a823004751d1e0c19fcdc",
+      "sourceTextTokensSha256": "e47660ee6d060c2b241ee10ca30d871d4dac63e7d7990a1cec7df9c3336c4bd5",
+      "renderedTextTokensSha256": "e47660ee6d060c2b241ee10ca30d871d4dac63e7d7990a1cec7df9c3336c4bd5",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -4521,8 +4521,8 @@
       "subtitle": "非使用者、代理行為歸屬與兒少資料的拆分",
       "sourceFile": "source/16.html",
       "sourceArchiveEntry": "16_別人的幾段對話能被拼成你的人物檔案嗎.html",
-      "sourceSha256": "ff0d00c07024ba31dc946a48f733bcf0a0a49c202252c4077e709ab76e6c1fe0",
-      "sourceBytes": 84087,
+      "sourceSha256": "d1fec470b1ca94efc0a79b32296f7854b1ff45832b40ee35022d706e653f020a",
+      "sourceBytes": 84211,
       "cover": {
         "src": "/article-images/6bf82c9bd8743ac9.jpeg",
         "width": 1344,
@@ -4547,23 +4547,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/c7d3186985062376.png",
+          "path": "/article-images/c7d3186985062376.png",
+          "sha256": "853d2507b157a9a3268509bdabfff561d3505bf0b69591bcb389c23e7be3e535",
+          "bytes": 2240928,
+          "width": 1672,
+          "height": 941,
+          "alt": "【資料抓取與版權邊界】從網頁索引到模型訓練，生成式 AI 如何改寫「公開可見」",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/4f8a0ad00aa83ede.jpg",
+          "path": "/article-images/4f8a0ad00aa83ede.jpg",
+          "sha256": "d0fc644ee3a4d9f11e2c2d502390ac788a6455f352607167d77418cdf6021b10",
+          "bytes": 233534,
+          "width": 1418,
+          "height": 806,
+          "alt": "【數位時代下虛擬人格風險治理】從著作權盜用事件探討企業策略與法律適從之鴻溝",
           "renderedInBody": true
         },
         {
@@ -4679,8 +4679,8 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 12013,
-          "textSha256": "97db9afc71769c5b9f4f685f04034e3406fe4fa72b1ae4209ca180def92aed64"
+          "textCharacters": 12036,
+          "textSha256": "93b0f523408ee21e180c5c9cb557fc3eaaa660c784b94196be6a09257c852659"
         },
         {
           "tag": "section",
@@ -4701,16 +4701,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "5ffdac173bc9c5b98e84e4e779d8803e5e4aac41f04f7132fb7ce31a94c32acf",
-      "expectedHtmlBytes": 54666,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "7f8b7436d12078e19000d5c57ec8efffd108acf9c7f463a204af85683835eeaf",
+      "expectedHtmlBytes": 54813,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "8de65106b5de77f15b18e50ce5de5cde3d2e9e947a379bfc4598557780826afd",
       "expectedTocCount": 20,
-      "expectedTextHash": "8effc9c538b5aaf413205e60b27daf37b2e30c03eef7c8141c52d859f4c73493",
-      "sourceTextTokensSha256": "0fa8fd5143d90d9f11e7fc48530922ada76a5d12b4863b3d458c9520be0f47be",
-      "renderedTextTokensSha256": "0fa8fd5143d90d9f11e7fc48530922ada76a5d12b4863b3d458c9520be0f47be",
+      "expectedTextHash": "ebb0c5a0d530edb82046f78168dff2565e72581b86d2b8efca10e46a72b1a355",
+      "sourceTextTokensSha256": "507ae5d382c811a401febd3fe548555a8580b0a8f8474e2b1af28ed9a752ddd1",
+      "renderedTextTokensSha256": "507ae5d382c811a401febd3fe548555a8580b0a8f8474e2b1af28ed9a752ddd1",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -4760,8 +4760,8 @@
       "subtitle": "服務身分、帳號依賴與可驗證的退出範圍",
       "sourceFile": "source/17.html",
       "sourceArchiveEntry": "17_名字像同一個AI登入與扣款的究竟是誰.html",
-      "sourceSha256": "f7330996656c5efaa6eff2dd82fb9a85b610392b1817d2142cf2bb1491615ec8",
-      "sourceBytes": 83476,
+      "sourceSha256": "a3282be2516631eb4ab459ecad38af9de528c1e2dace19901dcda360f8755bff",
+      "sourceBytes": 83464,
       "cover": {
         "src": "/article-images/f868c4bdd0c67bb2.jpeg",
         "width": 1344,
@@ -4786,23 +4786,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/beaeeba86c9a30cc.jpg",
+          "path": "/article-images/beaeeba86c9a30cc.jpg",
+          "sha256": "4269c53abe5ba992e3c83d2a0759350b5019f6d3d13e466b24323fa924949f5c",
+          "bytes": 592397,
+          "width": 2129,
+          "height": 1210,
+          "alt": "【數位身分盜用危機下：三方法律防護戰略】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/52f29854438020c2.jpg",
+          "path": "/article-images/52f29854438020c2.jpg",
+          "sha256": "768352017e13254a3553b6dc06a08644bbe9bf7e7e401243dfe8717139e143fd",
+          "bytes": 635056,
+          "width": 1920,
+          "height": 1280,
+          "alt": "【當 AI 走進 LINE 智慧客服】自動聊天機器人與新型數位詐騙時代",
           "renderedInBody": true
         },
         {
@@ -4918,14 +4918,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 11858,
-          "textSha256": "cb929477f6cd871d726cb5a785a6d83dfebfc7ec30b9ec832a3ee6ff0727bc89"
+          "textCharacters": 11860,
+          "textSha256": "0e9239ad4bf64ce065b903180e15a616f0885ca61060cf61bd7855ae2d7548b3"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1285,
-          "textSha256": "099ccb2c6036ea6637ed2e5b9df635d1c31c8a140c74324eb834c91224a92e31"
+          "textCharacters": 1291,
+          "textSha256": "4df3f80819484a846a2b78aec6bc50eb5a421cd3338c8a11453c57705871143a"
         },
         {
           "tag": "section",
@@ -4940,16 +4940,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "5b2f30f161de8d06c1eba146840fa6a44ae69ca78943a187c6ed5d080e7c9d2f",
-      "expectedHtmlBytes": 54062,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "37591e73d7ab4b430e05864f963c8679cdf5c067a8116815bdc3189fdda6c2c0",
+      "expectedHtmlBytes": 54075,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "7da5122a27994cfd7fd76e388d802e6970c686b791ab09df8bcbc787d363679e",
       "expectedTocCount": 20,
-      "expectedTextHash": "f7cd50809abc694d13ac85c11a6b3b2876892d5fc81af2d43a7f3952688b04eb",
-      "sourceTextTokensSha256": "21264104bf1adcdf1ad4a13ca1763c576d36a02e42d686ac3bad36d25baaf271",
-      "renderedTextTokensSha256": "21264104bf1adcdf1ad4a13ca1763c576d36a02e42d686ac3bad36d25baaf271",
+      "expectedTextHash": "d8022047931e93cba234a151a977d861bb8e5832176dce831e4bd487fd055291",
+      "sourceTextTokensSha256": "7bf093ec8bcd60d5e7fede67c8e049b1e5927786291f54ed8823b33a76e48165",
+      "renderedTextTokensSha256": "7bf093ec8bcd60d5e7fede67c8e049b1e5927786291f54ed8823b33a76e48165",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -4999,8 +4999,8 @@
       "subtitle": "情感依賴、累積互動風險與安全宣稱的證據範圍",
       "sourceFile": "source/18.html",
       "sourceArchiveEntry": "18_單次回覆通過測試長時間陪聊為何仍可能失守.html",
-      "sourceSha256": "83bc75864e0ae961c2e82ed73a171153f208bfa56e733b09f41f6486a0af1d79",
-      "sourceBytes": 85712,
+      "sourceSha256": "f643ce8b1bce9d6156b5e5af701264f4e7441ee882dc0ae049b6ba134e9c1f88",
+      "sourceBytes": 85782,
       "cover": {
         "src": "/article-images/0711194f3854be83.jpeg",
         "width": 1344,
@@ -5025,23 +5025,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/3754751fc0961a39.jpg",
+          "path": "/article-images/3754751fc0961a39.jpg",
+          "sha256": "db7775f090e50a0ab3a0fc6b2db73dfa9e97e28689c8eb8fd0fc93ff577c53eb",
+          "bytes": 400722,
+          "width": 2119,
+          "height": 1208,
+          "alt": "AI 基本法下企業治理再定義：從技術合規走向戰略主動的典範轉移",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/96f522cd06a52bc3.jpg",
+          "path": "/article-images/96f522cd06a52bc3.jpg",
+          "sha256": "2e53399cba159806aba050b65edd1d4d6e85ce480f0a54b7b53b5e5461f68d07",
+          "bytes": 221338,
+          "width": 1419,
+          "height": 809,
+          "alt": "【演算法霸權下的法治重構：論人工智慧法律實踐之戰略轉向與問責危機】",
           "renderedInBody": true
         },
         {
@@ -5157,14 +5157,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 12050,
-          "textSha256": "5bda99303b2efa4e9db117eca41ce919bc78ebef50e51c0415afb55252bef538"
+          "textCharacters": 12061,
+          "textSha256": "f7eca7c7cec4e39f802307a8bbe47682a4f27023cfff651d267bc5acfc5af67a"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 1780,
-          "textSha256": "5ae7bd25d20df150743708189b794666db3914270225dcad7236883a46aed00e"
+          "textCharacters": 1786,
+          "textSha256": "b3640fd4b2469b5e453d482a1f5dc78f4a8dfc67c191104cd2e6e62651e930a1"
         },
         {
           "tag": "section",
@@ -5179,16 +5179,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "eb414e3544a9215eb0a0530913d4e33a39758888e4e2d47803f5473ffa1aa960",
-      "expectedHtmlBytes": 56316,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "00414ca1e728a0fdb669bccee3402ad8cd8baa45f69755a8364220d926935311",
+      "expectedHtmlBytes": 56410,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "068e43486287ded11385ded4858a4f6f562cdb619155cbf00949702a8b9304a8",
       "expectedTocCount": 21,
-      "expectedTextHash": "a9660ad26a27a64b149b72dfcf2b0c47fd0da9a09f6a4c209d2f188ddf32addd",
-      "sourceTextTokensSha256": "5f203769cd212b30355069db941b658d67c982ee49e7676a5fc2157150704df7",
-      "renderedTextTokensSha256": "5f203769cd212b30355069db941b658d67c982ee49e7676a5fc2157150704df7",
+      "expectedTextHash": "8e790dd6aac63ef36b0dad6f5b1b1c8e197bcabae4cae0d99c50f99ca4488172",
+      "sourceTextTokensSha256": "56a7f6e1ca1f935f1fac78a0496894c9180c6ab0d11368bd706a43b5630b7c29",
+      "renderedTextTokensSha256": "56a7f6e1ca1f935f1fac78a0496894c9180c6ab0d11368bd706a43b5630b7c29",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -5238,8 +5238,8 @@
       "subtitle": "受騙授權付款、支付補償與外洩資訊的後續利用",
       "sourceFile": "source/19.html",
       "sourceArchiveEntry": "19_錢是本人匯的深偽詐騙就只能自己承擔嗎.html",
-      "sourceSha256": "9fd362d9bf0f0a366a8929a85d882c42f902f799cc65c277a60c3f08a0239461",
-      "sourceBytes": 80967,
+      "sourceSha256": "ebf7f40061d95aa3b3b10fa5a88f002b565e4d1177a8816a11609a11cadf3794",
+      "sourceBytes": 81003,
       "cover": {
         "src": "/article-images/ab96dba492175ba7.jpeg",
         "width": 1344,
@@ -5264,23 +5264,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/0bcd5b14ae186f1b.png",
+          "path": "/article-images/0bcd5b14ae186f1b.png",
+          "sha256": "6a26553e02a80b1452a4eb2a64a49d46c19fe0cef98086ab94fb5b09a701ff6c",
+          "bytes": 2662723,
+          "width": 1536,
+          "height": 1024,
+          "alt": "【AI 工業化詐騙演算法軍備競賽下的企業治理主權與制度防禦】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/cf2afbdb63ee4c11.jpg",
+          "path": "/article-images/cf2afbdb63ee4c11.jpg",
+          "sha256": "4dbc181fd679450e96d3dd2d35c687cc7e44afd99ceb2408958cb1f9a80950b4",
+          "bytes": 564251,
+          "width": 2120,
+          "height": 1213,
+          "alt": "數位擬態的法律重塑：Deepfake風險下的企業治理、著作權與人格權攻防",
           "renderedInBody": true
         },
         {
@@ -5396,8 +5396,8 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 10805,
-          "textSha256": "6da877bc86f0d5419e63316f75aefecfa0e62ce6eb0aa99d051eef0837361c1c"
+          "textCharacters": 10818,
+          "textSha256": "0f8b171a5ceaed37a43c7e0ce8181e459cd9919e9fe2f79f72a9465fb8bad251"
         },
         {
           "tag": "section",
@@ -5418,16 +5418,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "bd41ffc44db6b25e7b94db6888c7f6274c2a187cf9576a91aac76742262e6673",
-      "expectedHtmlBytes": 51540,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "7441ef6f2cad70c0e9c09b5db5157126737d7574ac116fce68fff6475b3c3309",
+      "expectedHtmlBytes": 51601,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "9d7befd8189a9139349a11aa1c1717ef782f3fd1cc838ddeafa485651f78c942",
       "expectedTocCount": 20,
-      "expectedTextHash": "48698642debe9f2ae8ef1e53158d171e1049150fd6877db9866fedd92150dadf",
-      "sourceTextTokensSha256": "fc743249e36e4bf76341603a42bd1e07f32d14eb70894ca53803030ee2014ec1",
-      "renderedTextTokensSha256": "fc743249e36e4bf76341603a42bd1e07f32d14eb70894ca53803030ee2014ec1",
+      "expectedTextHash": "95a45cb0f3f3cfd0a0902b0eac53edd7bb0a839ec35a11559253ac74986fba1c",
+      "sourceTextTokensSha256": "43fecc52d15f314617801a5e26e2476ec7961cb4c6e8a12dd35eab954c9b59c8",
+      "renderedTextTokensSha256": "43fecc52d15f314617801a5e26e2476ec7961cb4c6e8a12dd35eab954c9b59c8",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -5477,8 +5477,8 @@
       "subtitle": "預測療程、個別給付理由與不能等待的一段照護時間",
       "sourceFile": "source/20.html",
       "sourceArchiveEntry": "20_病還沒好給付期限卻被模型算完了.html",
-      "sourceSha256": "e6dda4467f57d09fb9c11752253953d89bd2361fa07e443e98146a64144d986d",
-      "sourceBytes": 87577,
+      "sourceSha256": "4b6dc8adf34641d93f4fb7f172f55bf59bec85ec4f4007b4c3bede55fd0b617f",
+      "sourceBytes": 87569,
       "cover": {
         "src": "/article-images/94ba0f5be6c91b65.jpeg",
         "width": 1344,
@@ -5503,23 +5503,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/af841195e5f8c340.jpg",
+          "path": "/article-images/af841195e5f8c340.jpg",
+          "sha256": "dfa123d033a5b4d120a84601b4432b186b3e6aec36339856097ce64d7d8316e7",
+          "bytes": 588030,
+          "width": 2127,
+          "height": 1211,
+          "alt": "【法律與道德雙交鋒：保險保障邊界與避債行為之規制】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/17dd0fe7809b2791.jpg",
+          "path": "/article-images/17dd0fe7809b2791.jpg",
+          "sha256": "1da1a4c581145abe877be75650c978c2e909e178c8fc32866274d61d15860f20",
+          "bytes": 638868,
+          "width": 2129,
+          "height": 1211,
+          "alt": "【超高齡社會的法制工程：勞保與長照雙軌協同戰略】",
           "renderedInBody": true
         },
         {
@@ -5635,14 +5635,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 12652,
-          "textSha256": "854f7fa3c48970017b45985e6aca229412b08ac6e2aa051e664bbc16c577cde3"
+          "textCharacters": 12648,
+          "textSha256": "5051e76753442c63b30b83d0274dbad061cab48ff88e642f7775ae018ca9a178"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2071,
-          "textSha256": "a3c9785971d6afd9b6bbacfc0c176aaa56526d9424a03b38ba15420b174f5f2f"
+          "textCharacters": 2077,
+          "textSha256": "47396b36b0b57e8bfcb3d1b76a3581ffa22af851c99b5cfb2b0025193d6be364"
         },
         {
           "tag": "section",
@@ -5657,16 +5657,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "7f485560dceac1b57a9236c6b93c15fdf42966c87ce8c8924f22ed9a84d5c78e",
-      "expectedHtmlBytes": 58267,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "675641660821e19959c74b236d79ecc5bd087fc05e4731073b586fed7c857de4",
+      "expectedHtmlBytes": 58284,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "988aa157d69894dacbb0aef92604fb860b1ea744b876b732bbec49bdd6f10690",
       "expectedTocCount": 23,
-      "expectedTextHash": "f0c3fb6c0acf1c93c55f570785d3469e5de14acdf5272f3d429753ff4dcd97ef",
-      "sourceTextTokensSha256": "cb38d22a5b07ee15bafbc879805817d377ac6c560fd0c6ad315fe97fbceff29c",
-      "renderedTextTokensSha256": "cb38d22a5b07ee15bafbc879805817d377ac6c560fd0c6ad315fe97fbceff29c",
+      "expectedTextHash": "33d872bf3c11486c23f2e058766889713b8706edd1d0af8db1c222b0a3116804",
+      "sourceTextTokensSha256": "55ccc3298ef0a7fdc95bf027f6d5bbba76ea59826c4f6e67f99508da0ce55dc1",
+      "renderedTextTokensSha256": "55ccc3298ef0a7fdc95bf027f6d5bbba76ea59826c4f6e67f99508da0ce55dc1",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -5716,8 +5716,8 @@
       "subtitle": "運作條件、可預見誤用與事故前的停止能力",
       "sourceFile": "source/21.html",
       "sourceArchiveEntry": "21_系統已經超出能力為何仍准許車繼續自動開.html",
-      "sourceSha256": "37e7c352bf69838b29c0671f2d3a707ef87cf0664414f27936a69e71d2118beb",
-      "sourceBytes": 90985,
+      "sourceSha256": "3c8a7d41a53066153414bb8034b46610ebd8060f64a8ae3bff0d3029c75b228d",
+      "sourceBytes": 91031,
       "cover": {
         "src": "/article-images/cfb73065c3dd81e3.jpeg",
         "width": 1344,
@@ -5742,23 +5742,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/75ddaa74f483edd3.jpg",
+          "path": "/article-images/75ddaa74f483edd3.jpg",
+          "sha256": "6a1ea1b87eaa8fa7f0ff87dc83b66a279efd8f4b21b84ca65bb2c2fb442c0357",
+          "bytes": 590069,
+          "width": 2127,
+          "height": 1208,
+          "alt": "【企業責任與生命價值：從台中公車事故看公司治理新課題】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/ebbf145bdef18581.png",
+          "path": "/article-images/ebbf145bdef18581.png",
+          "sha256": "43f5ee956896f9333e7a92559daec9ca1123af4e8f94467faa8a9828ce05efef",
+          "bytes": 1986854,
+          "width": 1672,
+          "height": 941,
+          "alt": "【人機協同的法權終局】論自動化決策系統下的「主體責任與選擇權」",
           "renderedInBody": true
         },
         {
@@ -5874,14 +5874,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 13619,
-          "textSha256": "a8b680e3b0ed0ced99945b55522f4c4391f571dbd9d5d7e9c9a65d6c2d604b01"
+          "textCharacters": 13624,
+          "textSha256": "5f4e84267ddb366170d9f066c9c3100982807b18ecd4e4fcaf58e6dc2a790563"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2316,
-          "textSha256": "10f6ea6ae84c03129d5034372938d5888f633c327316b3d3a33602331320c884"
+          "textCharacters": 2322,
+          "textSha256": "287ba9f5cc9c9f7ca25f42cf4234c291722d4d6ba4a191b110c900dbc501d60e"
         },
         {
           "tag": "section",
@@ -5896,16 +5896,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "639966914b3fed2aadbee118de8c25091247e0dd5b87029d35856abb471dde53",
-      "expectedHtmlBytes": 61709,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "7132685249f37886e3b6e5b046492ee85a444792705c4f8a79c2a20fad071ec3",
+      "expectedHtmlBytes": 61779,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "80e11077a267a9c2461390eefa701c5397ac9a6d23329ca1375acdea063cb7a3",
       "expectedTocCount": 24,
-      "expectedTextHash": "9aab412c9962034bbabda6c3365ea0affed1221be587c8cad193a9a0164c8df2",
-      "sourceTextTokensSha256": "f7d37cd981d86222b745de23b325b054204cadc44cb350785fc92981ff39b345",
-      "renderedTextTokensSha256": "f7d37cd981d86222b745de23b325b054204cadc44cb350785fc92981ff39b345",
+      "expectedTextHash": "a7dea23d1fa6a3de0900cd78c1028d75cd4db6b7495f32a3b765942ce3c46ad1",
+      "sourceTextTokensSha256": "0cc49aacebb720754fba2a28d7f1685e45d2338e3d0e98e5a625f1f9669f7b85",
+      "renderedTextTokensSha256": "0cc49aacebb720754fba2a28d7f1685e45d2338e3d0e98e5a625f1f9669f7b85",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -5955,8 +5955,8 @@
       "subtitle": "招募、信貸與警務錯誤的歷史重查及機會修復",
       "sourceFile": "source/22.html",
       "sourceArchiveEntry": "22_模型改正了被拒絕的人為何沒有重新被看見.html",
-      "sourceSha256": "c2ca66062784b63457458b052dab21bc49995bbce3016a5a24c39889c9978b0d",
-      "sourceBytes": 95447,
+      "sourceSha256": "24eb81d10967ceebe08f13697546c4dfa5eb8c3df1e51cf57c35a96461e57926",
+      "sourceBytes": 95487,
       "cover": {
         "src": "/article-images/00b81994bdfc251b.jpeg",
         "width": 1344,
@@ -5981,23 +5981,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/be3f7891a662d12e.jpg",
+          "path": "/article-images/be3f7891a662d12e.jpg",
+          "sha256": "6606edae52493b7ac744b5e193f796be8bffa689a7a10231aa0e150a770f1912",
+          "bytes": 775864,
+          "width": 2128,
+          "height": 1211,
+          "alt": "【金融排斥的行政法檢視：扣繳憑單迷思下的普惠金融法律弔詭】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/ec5f556b2411e47c.jpg",
+          "path": "/article-images/ec5f556b2411e47c.jpg",
+          "sha256": "c5a61ad383cdc1633b0a01ef59b7a9694b4f23ea6ef6b398a4befe584e3c94e6",
+          "bytes": 515812,
+          "width": 1944,
+          "height": 1116,
+          "alt": "【鏡頭下的司法轉型：數據犯罪聯防與演算法歧視的追訴標準】",
           "renderedInBody": true
         },
         {
@@ -6113,14 +6113,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 14879,
-          "textSha256": "a7b759c60b99fed4715d1e06f6319ec32e7b103333875a85930b4c3d911bafaa"
+          "textCharacters": 14883,
+          "textSha256": "161a959b867bb421cb47d9b17e9ff23cefa5c87d406e57e0265580960e2883db"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2520,
-          "textSha256": "5a8d8e73e56294dc303a28deb075814cea5485376658711f9aa6e4895ecf7b5b"
+          "textCharacters": 2526,
+          "textSha256": "f46481ef4335b32e7e2c029e1f9a3e4befc6f19f942a2dd684f8e5407c712884"
         },
         {
           "tag": "section",
@@ -6135,16 +6135,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "d374030d32b5b4217f61bcaa0e3994bcc73667cb5601480ac7aa890a01698012",
-      "expectedHtmlBytes": 66279,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "61f62b8e467e7994750cf1060ab2b32988dcc68ce148ad99233e54d22f47ca58",
+      "expectedHtmlBytes": 66344,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "9b75c7f7e71866debbd12d1bc7bb7f69f4a7761829180d54e6b1b59e412e5217",
       "expectedTocCount": 27,
-      "expectedTextHash": "3c79df4f7409a3effd120cb0dd13febb0ef0413e6bf18226b42f862fa272198d",
-      "sourceTextTokensSha256": "27acd897445635a7e21798574983a544b899a45c7702d9cae7d2ff061bad7f85",
-      "renderedTextTokensSha256": "27acd897445635a7e21798574983a544b899a45c7702d9cae7d2ff061bad7f85",
+      "expectedTextHash": "4f8ff5b220d06d4b616ab1993eb632e7bc3d3dcc411939f52838fb21f9291927",
+      "sourceTextTokensSha256": "935353fcafbdd5b0fe1f2ae2256e1f11e1457592970b7ba3d8a6f929e6b47fa2",
+      "renderedTextTokensSha256": "935353fcafbdd5b0fe1f2ae2256e1f11e1457592970b7ba3d8a6f929e6b47fa2",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -6194,8 +6194,8 @@
       "subtitle": "訓練爭議的救濟客體、模型遺忘與後續商業授權",
       "sourceFile": "source/23.html",
       "sourceArchiveEntry": "23_爭議資料刪掉了學過它的模型還能繼續賣嗎.html",
-      "sourceSha256": "e233ac6b5a07a02de710d54f0be13c10d4d5da3aa4d382a7fddf86dbc279a5e8",
-      "sourceBytes": 93052,
+      "sourceSha256": "7eeaac52948a3be387868228967ff0eb48bb7b8359cda434f37a27d5198f0870",
+      "sourceBytes": 93192,
       "cover": {
         "src": "/article-images/9331fe07d37c5b50.jpeg",
         "width": 1344,
@@ -6220,23 +6220,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/c7d3186985062376.png",
+          "path": "/article-images/c7d3186985062376.png",
+          "sha256": "853d2507b157a9a3268509bdabfff561d3505bf0b69591bcb389c23e7be3e535",
+          "bytes": 2240928,
+          "width": 1672,
+          "height": 941,
+          "alt": "【資料抓取與版權邊界】從網頁索引到模型訓練，生成式 AI 如何改寫「公開可見」",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/62924965abd17733.png",
+          "path": "/article-images/62924965abd17733.png",
+          "sha256": "b70214618b854241ca0e4b2cbf9205eb292a2545613342e8ebd21e843ec4fcdd",
+          "bytes": 1974873,
+          "width": 1672,
+          "height": 941,
+          "alt": "【外掛知識庫的重製爭議】企業建構 RAG，不只是技術專案，更是一場資料權利的重建",
           "renderedInBody": true
         },
         {
@@ -6352,14 +6352,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 14258,
-          "textSha256": "9ba8badf105c1c673ef17c34621db270ba8851476a17e63497a05e78187256fd"
+          "textCharacters": 14284,
+          "textSha256": "6cf02cabda8f64241dcfcea2d0780f3b3241fb31bae1ba6f882ec64eefe79402"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2463,
-          "textSha256": "4fe62f5ea386c0dc0483bdfd5192579bc977e69014192c7a0d41c43e8e7ea2d2"
+          "textCharacters": 2469,
+          "textSha256": "4de0a248037a3dcc118a2a1b275b5e3671ce17d7aaed127934c799b8d583de58"
         },
         {
           "tag": "section",
@@ -6374,16 +6374,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "4f5c0a884cc7d80a6ed6232875b3d41751d8b2b15a62151fe0436c7e990c4fe9",
-      "expectedHtmlBytes": 63881,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "bff0cb9b83e22208d0d658825734f4d8658d045d0c99d7ae71abb359e0001c3a",
+      "expectedHtmlBytes": 64044,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "970949f6f8e5f86dede2f8a136907c008fbff59394426c4f411dc14fadf81aa9",
       "expectedTocCount": 27,
-      "expectedTextHash": "d53f6df6ab5bd230476a1c12907897dd7beb9d437aed5ed15dcb20469c1dd76d",
-      "sourceTextTokensSha256": "eb28530ce424e491eeb2b76f7ddcb0c71f7b1b6a4fed02c023429ab3f92bdf89",
-      "renderedTextTokensSha256": "eb28530ce424e491eeb2b76f7ddcb0c71f7b1b6a4fed02c023429ab3f92bdf89",
+      "expectedTextHash": "0f7cb0634d069ba59f3d45fc7bb260ba9d3a844e2a1b0cde8b82a72002daa6bd",
+      "sourceTextTokensSha256": "a98f23a2a1f7c8f523a2f687445f141bf6346f98fadd6ab904a721ff5bbb3f98",
+      "renderedTextTokensSha256": "a98f23a2a1f7c8f523a2f687445f141bf6346f98fadd6ab904a721ff5bbb3f98",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -6433,8 +6433,8 @@
       "subtitle": "非自願合成私密影像的副本處理、再散布與生活維持",
       "sourceFile": "source/24.html",
       "sourceArchiveEntry": "24_影像下架了為何受害者仍在等下一次轉傳.html",
-      "sourceSha256": "579eda8ca49a63ee02a7615008e80b8e27d79b1debac2f701f184ce97e234c9b",
-      "sourceBytes": 91357,
+      "sourceSha256": "edb104a27d1a28d21439451f1b1ebc6402974368c56d1b002bb7a32ec66ab324",
+      "sourceBytes": 91461,
       "cover": {
         "src": "/article-images/b2e95d51d22990eb.jpeg",
         "width": 1344,
@@ -6459,23 +6459,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/4f8a0ad00aa83ede.jpg",
+          "path": "/article-images/4f8a0ad00aa83ede.jpg",
+          "sha256": "d0fc644ee3a4d9f11e2c2d502390ac788a6455f352607167d77418cdf6021b10",
+          "bytes": 233534,
+          "width": 1418,
+          "height": 806,
+          "alt": "【數位時代下虛擬人格風險治理】從著作權盜用事件探討企業策略與法律適從之鴻溝",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/cf2afbdb63ee4c11.jpg",
+          "path": "/article-images/cf2afbdb63ee4c11.jpg",
+          "sha256": "4dbc181fd679450e96d3dd2d35c687cc7e44afd99ceb2408958cb1f9a80950b4",
+          "bytes": 564251,
+          "width": 2120,
+          "height": 1213,
+          "alt": "數位擬態的法律重塑：Deepfake風險下的企業治理、著作權與人格權攻防",
           "renderedInBody": true
         },
         {
@@ -6591,14 +6591,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 13545,
-          "textSha256": "6d14a6bf81ec6d7e4c5b838cd045452b5000b4a07632076ada93022a88aff6b4"
+          "textCharacters": 13565,
+          "textSha256": "5f982f8d746f56ba8123aac13fa5006a1162fb422be4129b75bf58ee93c47111"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2290,
-          "textSha256": "49e6b2c3f8eb16c92216e02f092a74113971ceb4885052c91aedc70b6695550c"
+          "textCharacters": 2296,
+          "textSha256": "5d534bce6fc9e5d9fe27fec0804a448451aff39f84ebf575f0e083d160013804"
         },
         {
           "tag": "section",
@@ -6613,16 +6613,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "659df76715ec219bf48f20998606052d1dac95c1d3aaacf1bd98ce647db28d11",
-      "expectedHtmlBytes": 62146,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "b7a986101cc6a2f5fca65ee63761caf7d2af71f42ab1d665adcef946cca6abd3",
+      "expectedHtmlBytes": 62274,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "fbd10b47166cee774b50dc3919bee4c697609c0dde1f7be95d7911d631ee17d9",
       "expectedTocCount": 26,
-      "expectedTextHash": "b2bfd4bc002acc1cdefc636755679936b69d6fdcc76a0c394f0aa965888f695f",
-      "sourceTextTokensSha256": "398d88e1d495256f15dcd0a3f347bc75d797f3700b2bd83d76a624ad317546ac",
-      "renderedTextTokensSha256": "398d88e1d495256f15dcd0a3f347bc75d797f3700b2bd83d76a624ad317546ac",
+      "expectedTextHash": "9a9d1dce841bdfab19c5f242c50bc1e5eb3dbd4f0eadacc187e8c20e2064cc71",
+      "sourceTextTokensSha256": "281ccf16379c31e838cbe0b38b8439788e63f3f01951a6226d2faba6124d3ee0",
+      "renderedTextTokensSha256": "281ccf16379c31e838cbe0b38b8439788e63f3f01951a6226d2faba6124d3ee0",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -6672,8 +6672,8 @@
       "subtitle": "行政指引的法律效力、政策執行能力與人工智慧勞動保障的實質檢驗",
       "sourceFile": "source/25.html",
       "sourceArchiveEntry": "25_政府發布了AI勞動保障指引制度如何真正走進工作現.html",
-      "sourceSha256": "a737460b3a0bc6c269e6edd334056da944eb5a22cbe0ab7692fe0405c35554f0",
-      "sourceBytes": 107050,
+      "sourceSha256": "4d2a354d63d964b4fe86be23a09a637f165dad90dca2b819aa86f7d5582c029d",
+      "sourceBytes": 107125,
       "cover": {
         "src": "/article-images/ae080319d08906c7.png",
         "width": 2688,
@@ -6698,23 +6698,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_78d9f5.jpg",
-          "path": "/article-images/512a8ad05ace256b.jpg",
-          "sha256": "512a8ad05ace256b3d37611fcd6ca54fb1452bff3b8bbd273078e18d224797d7",
-          "bytes": 169100,
-          "width": 892,
-          "height": 508,
-          "alt": "員工臨退休突告「高薪低報」，前負責人的舊帳到底算誰的？",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/2488aa9745a444d0.jpg",
+          "path": "/article-images/2488aa9745a444d0.jpg",
+          "sha256": "86983e7df2ca7cd5e6071dbe79ee084d8a9ac940ac41fe2f030c6f56514c3314",
+          "bytes": 697632,
+          "width": 2120,
+          "height": 1212,
+          "alt": "AI 法制的價值選擇與信任重建：在全球治理分歧中尋找企業的法制優勢",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/c8e6087ecdce2a96.jpg",
+          "path": "/article-images/c8e6087ecdce2a96.jpg",
+          "sha256": "bafa0dbf22c4557ecd79048521ebe93e7c2fafccf305dbddb06e8929ce46280e",
+          "bytes": 324544,
+          "width": 1420,
+          "height": 807,
+          "alt": "【2026 勞基法新制上路】從剛性工時到彈性排班，中小企業轉型友善職場的關鍵策略",
           "renderedInBody": true
         },
         {
@@ -6830,14 +6830,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 17656,
-          "textSha256": "7c6b883e62d8b96f3ea3a83d6f11fe35a53692226a9750d2f62170036d71267a"
+          "textCharacters": 17674,
+          "textSha256": "db2119c33e4a3fb3a1aebdc8cda7ec3325385e95cd8111bb28b7a036b784511f"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2057,
-          "textSha256": "8a9966b86da4b1d93a581efa0e331ec357e6f35caca8d54573c7636d09983a2a"
+          "textCharacters": 2058,
+          "textSha256": "b0bccc8e09a34536d1f93860ca6314ab38ade5482015507e457099a4ea9b8743"
         },
         {
           "tag": "section",
@@ -6852,16 +6852,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "b5ba4f84309887c90705585857da99d203f84249e13fc6590df014d1fdffeb7f",
-      "expectedHtmlBytes": 78300,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "dc357ff77217f688505779c2deb7a1a78fc5d5a080b66286157da87cbb432870",
+      "expectedHtmlBytes": 78400,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "57197a425914d7cf00f25e791f116f5eed9d89510cbd80fc730cdd8adf71ee77",
       "expectedTocCount": 34,
-      "expectedTextHash": "aa1ca57613ac494fe535cf735cae8bd02f71df3288ef3bf3057bffc4bd63e0d0",
-      "sourceTextTokensSha256": "eb39da358d81778b955e10cdd1b6cca56c1f2f0d5b99f2555bd1970d8f383d1a",
-      "renderedTextTokensSha256": "eb39da358d81778b955e10cdd1b6cca56c1f2f0d5b99f2555bd1970d8f383d1a",
+      "expectedTextHash": "a365a00fac6a4979630db9073a35c08d04f8f79ed2402e8d63334d81e98c6d91",
+      "sourceTextTokensSha256": "5bb8deafdf8d0e0712a02dfd12e98f89bb5da1fdae8e876f5c44ee897ece7946",
+      "renderedTextTokensSha256": "5bb8deafdf8d0e0712a02dfd12e98f89bb5da1fdae8e876f5c44ee897ece7946",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -6913,8 +6913,8 @@
       "subtitle": "人工智慧轉型、人力調整、隱性失業與勞動契約終止的法律界線",
       "sourceFile": "source/26.html",
       "sourceArchiveEntry": "26_AI可以取代工作但企業應如何安置原本工作的人.html",
-      "sourceSha256": "93722bfaa464804d721d05df702b9d9a90a54c81859c3734e1c7b10059a8e345",
-      "sourceBytes": 101440,
+      "sourceSha256": "d0222b6693282574a4a1fb16e1f41bc102f26817e6838d2d945c4ceb92c7ad64",
+      "sourceBytes": 101474,
       "cover": {
         "src": "/article-images/e9059dd0d0085d4e.png",
         "width": 2688,
@@ -6939,23 +6939,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_78d9f5.jpg",
-          "path": "/article-images/512a8ad05ace256b.jpg",
-          "sha256": "512a8ad05ace256b3d37611fcd6ca54fb1452bff3b8bbd273078e18d224797d7",
-          "bytes": 169100,
-          "width": 892,
-          "height": 508,
-          "alt": "員工臨退休突告「高薪低報」，前負責人的舊帳到底算誰的？",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/2488aa9745a444d0.jpg",
+          "path": "/article-images/2488aa9745a444d0.jpg",
+          "sha256": "86983e7df2ca7cd5e6071dbe79ee084d8a9ac940ac41fe2f030c6f56514c3314",
+          "bytes": 697632,
+          "width": 2120,
+          "height": 1212,
+          "alt": "AI 法制的價值選擇與信任重建：在全球治理分歧中尋找企業的法制優勢",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/810e5116b10a5f11.jpg",
+          "path": "/article-images/810e5116b10a5f11.jpg",
+          "sha256": "0aba9f5dae4c4d4cbb9543caac478811ec3434edf156ff7ea6edf9164d21137c",
+          "bytes": 532284,
+          "width": 2123,
+          "height": 1203,
+          "alt": "【2025年企業治理核心挑戰與戰略轉型：勞資會議程序正義】",
           "renderedInBody": true
         },
         {
@@ -7071,14 +7071,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15039,
-          "textSha256": "243294c8241132f8233440502fabaed6021ff712229dae70624b9772da8b32b1"
+          "textCharacters": 15046,
+          "textSha256": "64a1e8ddd32a6bd49a29019a68aec9a0a89fb23a9991794410973c4d0401626b"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2206,
-          "textSha256": "5ebf3a908da6d3559ef82277030ea6dd212e522d9bb232f63df1925c9a63abb2"
+          "textCharacters": 2214,
+          "textSha256": "89e1c5fb378290de93e7375a3c739a785630d1e9ec44b802dff521a91aa5d619"
         },
         {
           "tag": "section",
@@ -7093,16 +7093,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "3e973a65902284216802d64e43b7293926cfb5fff697597b79cca78a02c746df",
-      "expectedHtmlBytes": 72705,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "d0a034ea36a49672b0b7d55cd89b05cf321e4d5adaa1cf3fd6f521f27f9091e4",
+      "expectedHtmlBytes": 72765,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "2f9d563c8f6d443c0c84a3aa9fa8e58581f29b2a03cc8ef392dc2030a7908191",
       "expectedTocCount": 34,
-      "expectedTextHash": "1f7be5bd2ac08e0765da1239265af5962528a3dd8fbc48e6a881f598528fdc51",
-      "sourceTextTokensSha256": "531566fc75abb3ea34e42b4dfe4d7cf0ee7ea1c926f365f99ed7bac23ed79cc7",
-      "renderedTextTokensSha256": "531566fc75abb3ea34e42b4dfe4d7cf0ee7ea1c926f365f99ed7bac23ed79cc7",
+      "expectedTextHash": "124c270e060c6d48c3d6f98e523ebd06b05ca6fa6c8d176cc6090363785d0539",
+      "sourceTextTokensSha256": "58d83baf7f262a5eec070fe73ae4c36d053bc315b76b163093f3723e33aed1ad",
+      "renderedTextTokensSha256": "58d83baf7f262a5eec070fe73ae4c36d053bc315b76b163093f3723e33aed1ad",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -7156,8 +7156,8 @@
       "subtitle": "生產力紅利、勞動密度、薪酬分配與數位工作環境的身心安全",
       "sourceFile": "source/27.html",
       "sourceArchiveEntry": "27_AI讓工作更有效率為什麼人的生活未必變得更輕鬆.html",
-      "sourceSha256": "98a679d2432cf19639b423d8d41f61dfa23b1c39c8308bd3b6361a733a93796c",
-      "sourceBytes": 102732,
+      "sourceSha256": "57bfad4a16b313da1d5b11e5335b2bbe62fd54d19f18aa038a1988f81c53b935",
+      "sourceBytes": 102813,
       "cover": {
         "src": "/article-images/15a8a0da2b510088.png",
         "width": 2688,
@@ -7182,23 +7182,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_78d9f5.jpg",
-          "path": "/article-images/512a8ad05ace256b.jpg",
-          "sha256": "512a8ad05ace256b3d37611fcd6ca54fb1452bff3b8bbd273078e18d224797d7",
-          "bytes": 169100,
-          "width": 892,
-          "height": 508,
-          "alt": "員工臨退休突告「高薪低報」，前負責人的舊帳到底算誰的？",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/c8e6087ecdce2a96.jpg",
+          "path": "/article-images/c8e6087ecdce2a96.jpg",
+          "sha256": "bafa0dbf22c4557ecd79048521ebe93e7c2fafccf305dbddb06e8929ce46280e",
+          "bytes": 324544,
+          "width": 1420,
+          "height": 807,
+          "alt": "【2026 勞基法新制上路】從剛性工時到彈性排班，中小企業轉型友善職場的關鍵策略",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/50a7f0c776d86ef0.jpg",
+          "path": "/article-images/50a7f0c776d86ef0.jpg",
+          "sha256": "7f6afe6883b8481e6a3807e4359c79a90fefc91228ce08f48fec1db1e3743db5",
+          "bytes": 254069,
+          "width": 1421,
+          "height": 808,
+          "alt": "【平台經濟的權力校正：論外送專法下之治理重構與防禦性策略】",
           "renderedInBody": true
         },
         {
@@ -7314,14 +7314,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15681,
-          "textSha256": "f896c66788ea62b10d216eeba1dfdd647f88394af8da88f30b27888573813e4e"
+          "textCharacters": 15695,
+          "textSha256": "57deb9a27174116324b1a51b25f9cd178ffbd6c51970f7c8dd12803cb17b15df"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2546,
-          "textSha256": "698bda677b1800112c8fc080a1a29bf13f2e756589cfa362d23fa035705ab168"
+          "textCharacters": 2553,
+          "textSha256": "229461d23ebd10c55c9857a319d8a55624315a557cb73d845cc674388acadfd4"
         },
         {
           "tag": "section",
@@ -7336,16 +7336,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "1082a366a1ca749fd9e61513291e09b2b528b999a9f80c4ee74b3b3f55c5c13d",
-      "expectedHtmlBytes": 74040,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "0e14c2add4866435085c9018df1cf427e9ab1f1cd018b630f5ff8c4922cfb2d6",
+      "expectedHtmlBytes": 74145,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "4559578367b52b65c0e8cb17d76f139e6c4aef64770263f389d149395dfdf913",
       "expectedTocCount": 35,
-      "expectedTextHash": "cd2c2e43e2be701001bb068a2cbae8440f617cbffe9090d2b1ae95576da0384f",
-      "sourceTextTokensSha256": "5ab2f4d664d29d304916a3d72236ccf89083dd66d60985ece4e3158d81c8db30",
-      "renderedTextTokensSha256": "5ab2f4d664d29d304916a3d72236ccf89083dd66d60985ece4e3158d81c8db30",
+      "expectedTextHash": "7dea093eb5768c1cc5855cad0d4dcd9946aada04f6f1e634c03a7865346b88d0",
+      "sourceTextTokensSha256": "ff635086f269689000f0d1245935b880662090a8a1a32922760160c6ba7537af",
+      "renderedTextTokensSha256": "ff635086f269689000f0d1245935b880662090a8a1a32922760160c6ba7537af",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -7397,8 +7397,8 @@
       "subtitle": "形式覆核、中階主管的權責失衡與人機共治下的組織責任",
       "sourceFile": "source/28.html",
       "sourceArchiveEntry": "28_AI提出建議人類簽下名字責任就真的回到人類手中了.html",
-      "sourceSha256": "05d18e22ac483e4a35c3d9e9632c244ad6fcdbee2de34947cbc1bb66bc82a47c",
-      "sourceBytes": 101899,
+      "sourceSha256": "1bbbb0def505622119a1ef097c4efebed54024e337b757aa9c0e7f084766a2be",
+      "sourceBytes": 101929,
       "cover": {
         "src": "/article-images/45776b2b1f4f1d63.png",
         "width": 2688,
@@ -7423,23 +7423,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_78d9f5.jpg",
-          "path": "/article-images/512a8ad05ace256b.jpg",
-          "sha256": "512a8ad05ace256b3d37611fcd6ca54fb1452bff3b8bbd273078e18d224797d7",
-          "bytes": 169100,
-          "width": 892,
-          "height": 508,
-          "alt": "員工臨退休突告「高薪低報」，前負責人的舊帳到底算誰的？",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/a1a21834c9156be6.jpg",
+          "path": "/article-images/a1a21834c9156be6.jpg",
+          "sha256": "19b55e0377e91ce12d52230ee8d2c33b64378a485559d8ef76ee62b9ec64c714",
+          "bytes": 361074,
+          "width": 1519,
+          "height": 862,
+          "alt": "【AI 決策介入模式：企業便在無聲之中讓渡了決策責任與判斷權】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/0d3eca5867920cd6.jpg",
+          "path": "/article-images/0d3eca5867920cd6.jpg",
+          "sha256": "ce451cd46619a1b4b702a68605bf02ee5023789c50fa4dcead6544ae1e1385ee",
+          "bytes": 271187,
+          "width": 1216,
+          "height": 689,
+          "alt": "【策略軍師的法律之錨：輔佐CEO決策的忠實義務與風險管理典範】",
           "renderedInBody": true
         },
         {
@@ -7555,14 +7555,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15001,
-          "textSha256": "724fd5a1a2edfde8d452ce8dd6fcd46d4d5560e0c54c212500b09fb78cd3dca4"
+          "textCharacters": 15008,
+          "textSha256": "f297f4915f80b6c03ed4cdafc3a046b04bc3783f20762b4d9ad1c12a2f0a9b96"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2455,
-          "textSha256": "62a42a871f04e4eb9805b434a7d98130336d126fa300eca3351bd7e97aaf8256"
+          "textCharacters": 2461,
+          "textSha256": "52767089772f11aecfbd8b514b58a6bdb4ac5c8fa878998378ec7259b2790c49"
         },
         {
           "tag": "section",
@@ -7577,16 +7577,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "ff3958b707c84b08b94b2acebc1667ff61db0cda2169ca2a73497aa01413f234",
-      "expectedHtmlBytes": 73204,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "f8a19e458bcc5864d2108bfc207b7134a407eb333334e4acbfbcbecaed63da2f",
+      "expectedHtmlBytes": 73258,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "5da557b53cdaa7a1c078974ddc3708bd4d6de6fcc41366d619d7dba54bb789fb",
       "expectedTocCount": 35,
-      "expectedTextHash": "9cd5964a81f26a8ed013a8ce1f4720ad86ecb3978c8abbf2a982891b9bf56445",
-      "sourceTextTokensSha256": "1056ba37d7099aa88cf09b31eed1069b47eb8379e49c2a2f91b8fb0a5d1138d5",
-      "renderedTextTokensSha256": "1056ba37d7099aa88cf09b31eed1069b47eb8379e49c2a2f91b8fb0a5d1138d5",
+      "expectedTextHash": "9aae4a7e83ea84b1b2e8f071e64adaf12b2c255784c607c6cf59dc44afc2f006",
+      "sourceTextTokensSha256": "cebbcb036a432e14c529aae4c1d75533d1d28f81fd5ac3c1ae1ef4250dfe7d65",
+      "renderedTextTokensSha256": "cebbcb036a432e14c529aae4c1d75533d1d28f81fd5ac3c1ae1ef4250dfe7d65",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -7640,8 +7640,8 @@
       "subtitle": "職能轉型、教育訓練、數位落差與跨世代人才培育的法律治理",
       "sourceFile": "source/29.html",
       "sourceArchiveEntry": "29_當AI成為新的工作資格誰來保障下一個世代的工作機.html",
-      "sourceSha256": "aff3dad5c51f120c0feb8ada31e9d632c25e6b4166ad6d6bf08834bb059dab51",
-      "sourceBytes": 102593,
+      "sourceSha256": "f01e3fd7a68f3a8cbadd3a3abd7a60e00b3ac1c71e23fb36da3740691acb8c69",
+      "sourceBytes": 102833,
       "cover": {
         "src": "/article-images/7a7eff291b3983c5.png",
         "width": 2688,
@@ -7666,23 +7666,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_78d9f5.jpg",
-          "path": "/article-images/512a8ad05ace256b.jpg",
-          "sha256": "512a8ad05ace256b3d37611fcd6ca54fb1452bff3b8bbd273078e18d224797d7",
-          "bytes": 169100,
-          "width": 892,
-          "height": 508,
-          "alt": "員工臨退休突告「高薪低報」，前負責人的舊帳到底算誰的？",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/40864f72b31503b3.jpg",
+          "path": "/article-images/40864f72b31503b3.jpg",
+          "sha256": "7f1d0a3c3499018a347963eed20c9cfea96a667f00512994cc9dd0bd3afd031e",
+          "bytes": 198229,
+          "width": 1215,
+          "height": 694,
+          "alt": "【AI時代教育治理：從禁止到駕馭策略革新與法律重構】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/cd49b8bea2dd00f2.jpg",
+          "path": "/article-images/cd49b8bea2dd00f2.jpg",
+          "sha256": "f85d36750af086aab42585c7eedd91bf7c95d48da78a77dec65ff7a3917a5055",
+          "bytes": 418314,
+          "width": 1810,
+          "height": 1358,
+          "alt": "【AI進入教室後，教師真正不能外包的是評量責任】",
           "renderedInBody": true
         },
         {
@@ -7798,14 +7798,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15324,
-          "textSha256": "63635f5d9af71fead7b192393fb7fb159c5efa95b2b51bdb1c0e4b19ab0c32dd"
+          "textCharacters": 15319,
+          "textSha256": "d133da9944e057607581811ea25c2e4da232caa696d4cf8c8caa29caacf865f7"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2560,
-          "textSha256": "6f0bacb68d915c7b198adc514d96d00f614f5aa7eb1105b92d1e4684c071fcb8"
+          "textCharacters": 2647,
+          "textSha256": "42345b552bc2c2c78aada9253ac95267b47c70144fdd43b59e7fb5c03cf0c790"
         },
         {
           "tag": "section",
@@ -7820,16 +7820,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "47414babe7fd796d1e038fb520317676b9a14dc41557ead6adcbbb9093921c8c",
-      "expectedHtmlBytes": 73895,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "a2fd9a7ca2c4475948b26616a8e801478752f2805e9e078c66d223f112ca8d3d",
+      "expectedHtmlBytes": 74160,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "7e82bfaa2002623fa63ce1f1d74f0365c56481e02374d66aa1505544488155d1",
       "expectedTocCount": 35,
-      "expectedTextHash": "1e1fbdce4aec12806a7c107e33afe80ceb553f1b2d18015c7c78325bbc2143a9",
-      "sourceTextTokensSha256": "f3ff87e6a057dbf83e4e7bf553d0274ab9dfbd3f0da8391be68761f635a48859",
-      "renderedTextTokensSha256": "f3ff87e6a057dbf83e4e7bf553d0274ab9dfbd3f0da8391be68761f635a48859",
+      "expectedTextHash": "48d6a8da6b9015c5c17b73dd9ba20c435889a3957e5c345308dc9230e1c12347",
+      "sourceTextTokensSha256": "c55952d844bf56b1556e7b4c065725cdf7fd669305d28eb371eaf11846cfa72a",
+      "renderedTextTokensSha256": "c55952d844bf56b1556e7b4c065725cdf7fd669305d28eb371eaf11846cfa72a",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -7881,8 +7881,8 @@
       "subtitle": "演算法管理、預測性人格標籤、職場監控與勞動人格主權",
       "sourceFile": "source/30.html",
       "sourceArchiveEntry": "30_企業可以用AI評價員工但可以用AI定義一個人嗎.html",
-      "sourceSha256": "bb778b527d80be264583a64c23267b081b503885b25600b3d112986ba8074a2e",
-      "sourceBytes": 105018,
+      "sourceSha256": "35caf7f2485c7cd94f7469a30e9fca56bc2ead22c837cbd6994371a8b407e199",
+      "sourceBytes": 105047,
       "cover": {
         "src": "/article-images/5b3b3a6183484cb1.png",
         "width": 2688,
@@ -7907,23 +7907,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_78d9f5.jpg",
-          "path": "/article-images/512a8ad05ace256b.jpg",
-          "sha256": "512a8ad05ace256b3d37611fcd6ca54fb1452bff3b8bbd273078e18d224797d7",
-          "bytes": 169100,
-          "width": 892,
-          "height": 508,
-          "alt": "員工臨退休突告「高薪低報」，前負責人的舊帳到底算誰的？",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/ec5f556b2411e47c.jpg",
+          "path": "/article-images/ec5f556b2411e47c.jpg",
+          "sha256": "c5a61ad383cdc1633b0a01ef59b7a9694b4f23ea6ef6b398a4befe584e3c94e6",
+          "bytes": 515812,
+          "width": 1944,
+          "height": 1116,
+          "alt": "【鏡頭下的司法轉型：數據犯罪聯防與演算法歧視的追訴標準】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/a1a21834c9156be6.jpg",
+          "path": "/article-images/a1a21834c9156be6.jpg",
+          "sha256": "19b55e0377e91ce12d52230ee8d2c33b64378a485559d8ef76ee62b9ec64c714",
+          "bytes": 361074,
+          "width": 1519,
+          "height": 862,
+          "alt": "【AI 決策介入模式：企業便在無聲之中讓渡了決策責任與判斷權】",
           "renderedInBody": true
         },
         {
@@ -8039,14 +8039,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 14900,
-          "textSha256": "31979a6da8987b74a688f07d47752d7eac06f827b4d6075e7610911bf042708c"
+          "textCharacters": 14904,
+          "textSha256": "36b68e6aa5ad1d5a0d5b48f73bbc6a2e6ff445ddd95a5b28d8264d2826bce49e"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2956,
-          "textSha256": "8237e6808ecd8609a74aa1c54e52c7a1f84a836d894917f6327ab47c32bb26fe"
+          "textCharacters": 2963,
+          "textSha256": "d302d5d6ee1db13f79b228cb2bbb1b6e891ee2c13220d3329b8f7882d0a281a9"
         },
         {
           "tag": "section",
@@ -8061,16 +8061,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "6cca83086a6855738ec5ed717b4908030dfa57110c908161421bfce451be41fc",
-      "expectedHtmlBytes": 76336,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "1058b25c9df47a0e67029f96bd201d23d98aa555842e876553f8f95cf621030a",
+      "expectedHtmlBytes": 76390,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "ce3f3e23c7e72da84ed4bfd6ff0d647056cba019336711f56a314f5b7d4b5a47",
       "expectedTocCount": 35,
-      "expectedTextHash": "73132fbfb8f66b3e3154a10dabde7677d40bf1a024742fc79709947dba6803ce",
-      "sourceTextTokensSha256": "aadead3c6326b4baa0e05c0624ba79bc36780b9aa75e3021e47f920e197032a4",
-      "renderedTextTokensSha256": "aadead3c6326b4baa0e05c0624ba79bc36780b9aa75e3021e47f920e197032a4",
+      "expectedTextHash": "835675304f176cb606e6bf332297e3fa201a824143f0ce834bf934af03aa47a1",
+      "sourceTextTokensSha256": "ad75ef766142a5e778ea63b87f8f80347cdba846ba0f065f67ab7e897bc19dc9",
+      "renderedTextTokensSha256": "ad75ef766142a5e778ea63b87f8f80347cdba846ba0f065f67ab7e897bc19dc9",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -8124,8 +8124,8 @@
       "subtitle": "勞資協商、技術資訊權、供應商責任與人工智慧採購治理",
       "sourceFile": "source/31.html",
       "sourceArchiveEntry": "31_企業決定導入AI之前誰應該坐在決策桌前.html",
-      "sourceSha256": "944465da20ff25d6709143ec14b2075767a98236caa183ddafdad9f9d7f61123",
-      "sourceBytes": 107451,
+      "sourceSha256": "3faf3956ff41b448b5ce3bee4f93bb2780b650c2537c5eef312705a5c9179fdf",
+      "sourceBytes": 107486,
       "cover": {
         "src": "/article-images/03bd37e70e361d73.png",
         "width": 2688,
@@ -8150,23 +8150,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_78d9f5.jpg",
-          "path": "/article-images/512a8ad05ace256b.jpg",
-          "sha256": "512a8ad05ace256b3d37611fcd6ca54fb1452bff3b8bbd273078e18d224797d7",
-          "bytes": 169100,
-          "width": 892,
-          "height": 508,
-          "alt": "員工臨退休突告「高薪低報」，前負責人的舊帳到底算誰的？",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/3754751fc0961a39.jpg",
+          "path": "/article-images/3754751fc0961a39.jpg",
+          "sha256": "db7775f090e50a0ab3a0fc6b2db73dfa9e97e28689c8eb8fd0fc93ff577c53eb",
+          "bytes": 400722,
+          "width": 2119,
+          "height": 1208,
+          "alt": "AI 基本法下企業治理再定義：從技術合規走向戰略主動的典範轉移",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/0d3eca5867920cd6.jpg",
+          "path": "/article-images/0d3eca5867920cd6.jpg",
+          "sha256": "ce451cd46619a1b4b702a68605bf02ee5023789c50fa4dcead6544ae1e1385ee",
+          "bytes": 271187,
+          "width": 1216,
+          "height": 689,
+          "alt": "【策略軍師的法律之錨：輔佐CEO決策的忠實義務與風險管理典範】",
           "renderedInBody": true
         },
         {
@@ -8282,14 +8282,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15739,
-          "textSha256": "cf47551083553b8c0a121e80103445bfc1d5b2e9b0f69b72f3e94491708bce2c"
+          "textCharacters": 15746,
+          "textSha256": "4ffc5babd1d6ed77abbd38df6dd43b068d8c120c4a2fe4c2a7059440a6e3c8a0"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 3259,
-          "textSha256": "5b8d9ac562f16d46f6c2c58ba8bad103718bd6b135453c9c8c7b78c6fc6608fe"
+          "textCharacters": 3266,
+          "textSha256": "1336776c44b1737393b0ad0c78cf6c63f1b0aac61ec8b1b490f4ca54c2fb4c3e"
         },
         {
           "tag": "section",
@@ -8304,16 +8304,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "0d4ee3d9d20a80cbe3b76986519e5e40a9ca9bec878eb30ac1404736b072848d",
-      "expectedHtmlBytes": 78777,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "72429e6f5ee0125f923a0b9770dc05d618f6478fc32978b9fc7ebbc3b395a861",
+      "expectedHtmlBytes": 78837,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "445b6c3adcb77f4dfe652bd98b8c1f79cc705b23324cf4a11845951f1c76e447",
       "expectedTocCount": 35,
-      "expectedTextHash": "f67f430a0e71aba0a887a679b324c7b5c9ce956364f1822fafb1e2f563e8831d",
-      "sourceTextTokensSha256": "9e1517dfc899ecf9f249a523d543daa8c707a53298ef2336c3a21f9dd2ed49f1",
-      "renderedTextTokensSha256": "9e1517dfc899ecf9f249a523d543daa8c707a53298ef2336c3a21f9dd2ed49f1",
+      "expectedTextHash": "436f03e33457d66d663bc4c4dbd27ece30db2173de0128c6422d1aa325a35939",
+      "sourceTextTokensSha256": "b1d95afa03cf9adc960c6d61d0175bb684cbff07c8a008bfc3d274f403689d32",
+      "renderedTextTokensSha256": "b1d95afa03cf9adc960c6d61d0175bb684cbff07c8a008bfc3d274f403689d32",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -8367,8 +8367,8 @@
       "subtitle": "人工智慧時代的承攬化、跨境外包、非典型勞動與社會保障邊界",
       "sourceFile": "source/32.html",
       "sourceArchiveEntry": "32_當企業不再僱用員工勞動法還能保護哪些工作的人.html",
-      "sourceSha256": "7c0fb1f210bfb618436378fd7688a17d90825357dd0c1bde46ae6c68bdd0ed90",
-      "sourceBytes": 107680,
+      "sourceSha256": "ddcf947fcc2b55a39fed1d38f76b377cbddbc723e0f51592410ea8acde0addad",
+      "sourceBytes": 107755,
       "cover": {
         "src": "/article-images/f8065e526a3adcd4.png",
         "width": 2688,
@@ -8393,23 +8393,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_78d9f5.jpg",
-          "path": "/article-images/512a8ad05ace256b.jpg",
-          "sha256": "512a8ad05ace256b3d37611fcd6ca54fb1452bff3b8bbd273078e18d224797d7",
-          "bytes": 169100,
-          "width": 892,
-          "height": 508,
-          "alt": "員工臨退休突告「高薪低報」，前負責人的舊帳到底算誰的？",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/50a7f0c776d86ef0.jpg",
+          "path": "/article-images/50a7f0c776d86ef0.jpg",
+          "sha256": "7f6afe6883b8481e6a3807e4359c79a90fefc91228ce08f48fec1db1e3743db5",
+          "bytes": 254069,
+          "width": 1421,
+          "height": 808,
+          "alt": "【平台經濟的權力校正：論外送專法下之治理重構與防禦性策略】",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_130b83.jpg",
-          "path": "/article-images/e464932142736b91.jpg",
-          "sha256": "e464932142736b91b5c9bd7a1507b94d85e278fbca48ddd2b83db42489b49505",
-          "bytes": 189969,
-          "width": 892,
-          "height": 508,
-          "alt": "【AI 生成責任的臨界點】從平台免責時代走向治理責任時代",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/fc2c0360b080f7b7.jpg",
+          "path": "/article-images/fc2c0360b080f7b7.jpg",
+          "sha256": "9a42eefcb3cd582cdd449af0d03ad4f01740374560e5a68efe24df45a140781a",
+          "bytes": 529432,
+          "width": 2120,
+          "height": 1210,
+          "alt": "【企業永續新戰略：勞動法遵與社會責任的關鍵交匯】",
           "renderedInBody": true
         },
         {
@@ -8525,14 +8525,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15635,
-          "textSha256": "f4f0ac30c21a581e988d35884284562fc94d76bc768f4cd50f76642883e8cd05"
+          "textCharacters": 15633,
+          "textSha256": "8a3b424e2ed9a31b21acf8393fed550a18627705e3ca651777eefdedfc6bc855"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 3414,
-          "textSha256": "cb61ce5a7eee94357ef58d0c84b974dc3b220c15303da3073bfc8b060e44ec1b"
+          "textCharacters": 3422,
+          "textSha256": "7e6d363b6fa26496a007945ef624db510a2282e5602e848b29966039cebdaac0"
         },
         {
           "tag": "section",
@@ -8547,16 +8547,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "8feafac5be2249a6c06b7a1aa059bfb3af4eca5de416bc4fe83a8b64027eff38",
-      "expectedHtmlBytes": 78984,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "3fe3266ff86b61c90653c019507a4c879870a0e630e42b2ed3bd8158aa998c58",
+      "expectedHtmlBytes": 79084,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "69e5e75f697a1505431aa3d097fe99a7cb12e2bd44161275fbe9ff635ade2b4a",
       "expectedTocCount": 35,
-      "expectedTextHash": "e79a51adf38edd490969753b133401d675e7820ba07b09fd435fb11e1e95ac13",
-      "sourceTextTokensSha256": "8c829daf9b0d814cf4df6bd1d2a1aca100a0ead93462201fd1dc20d983073b88",
-      "renderedTextTokensSha256": "8c829daf9b0d814cf4df6bd1d2a1aca100a0ead93462201fd1dc20d983073b88",
+      "expectedTextHash": "11248cd62bf3728061a1d3f73c8f2860877cc7b4d132cbad2fcea523ede5efdc",
+      "sourceTextTokensSha256": "42b12160c2366f41d10f2f5446debaaeb57b844a52a76b86766ca22a6d3a7469",
+      "renderedTextTokensSha256": "42b12160c2366f41d10f2f5446debaaeb57b844a52a76b86766ca22a6d3a7469",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -8610,8 +8610,8 @@
       "subtitle": "從利率連十凍到雙軌政策轉折，理解國家金融決策的時點、工具與制度責任",
       "sourceFile": "source/33.html",
       "sourceArchiveEntry": "33_央行為什麼在升息的同時放寬不動產信用管制.html",
-      "sourceSha256": "6b0ad3bb9860a824bf3de461157948105f9c8d657ccf3e82d4759efbfdc73172",
-      "sourceBytes": 112945,
+      "sourceSha256": "e99f7b03e79a27dc2659592dcf3d006c521a7c135149e6f53b344a304e737786",
+      "sourceBytes": 112838,
       "cover": {
         "src": "/article-images/4de558f8276432f2.png",
         "width": 2688,
@@ -8636,23 +8636,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fea8d8.jpg",
-          "path": "/article-images/bc4d5c7f9f414113.jpg",
-          "sha256": "bc4d5c7f9f4141131ce4861e2a078e1c56918edf80e4aa7923347577314f9227",
-          "bytes": 250446,
-          "width": 892,
-          "height": 508,
+          "sourceUrl": "https://stt-003.vercel.app/article-images/31f60d18bd58273e.png",
+          "path": "/article-images/31f60d18bd58273e.png",
+          "sha256": "1255e0841b2c7fe826970aa837fa064f77fc0e3e974f8c0865f92ac3e457a32f",
+          "bytes": 2842678,
+          "width": 1536,
+          "height": 1024,
           "alt": "【央行連九凍的制度防禦】利率不動、信用轉向與比例原則下的治理重構",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_570cca.jpg",
-          "path": "/article-images/5434b99a95d9df1b.jpg",
-          "sha256": "5434b99a95d9df1b8c350c676e81f6b28a9b3bbb504c610a3a59e53a288bf3a4",
-          "bytes": 191379,
-          "width": 892,
-          "height": 508,
-          "alt": "【新青安2.0與收支比重估】從補貼政策走向現金流風控的門檻重設",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/4f46ab21c27460d4.png",
+          "path": "/article-images/4f46ab21c27460d4.png",
+          "sha256": "9b82023ce6ea84385a5142bb937796307db6b71768b045a22500246f3c07cf0f",
+          "bytes": 2289182,
+          "width": 1672,
+          "height": 941,
+          "alt": "【當房貸不再跟著財富走】",
           "renderedInBody": true
         },
         {
@@ -8768,14 +8768,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 16391,
-          "textSha256": "9d19409c72eecc2a52db227ebe32dba753b95e4f1669593f1c33086618d077d8"
+          "textCharacters": 16372,
+          "textSha256": "b15782c6aad2c11affeeaba1fd425110c44186400f9119ac0f28302897403d13"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 2386,
-          "textSha256": "3be0b3c9a82b616c52d558332af3ae0d88c5ac0591ff60d7e2f25725fabc7594"
+          "textCharacters": 2389,
+          "textSha256": "3648e5e1c69318b919c008020f0d4e98e13592e9e34697eb0cf7f2caa4491506"
         },
         {
           "tag": "section",
@@ -8790,16 +8790,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "52ee34147a81271bfa468afd4f083e27574a3aa7c335483d7867de599536fcd0",
-      "expectedHtmlBytes": 84455,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "d168e33c44960256c42514e7a5a971db41d7aea2dbfb3a172d479cc81be93d80",
+      "expectedHtmlBytes": 84373,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "08b09858cd259ce32d995293b3b1f781d8e1fd478a4e4d5c9da11f13a2bb1a31",
       "expectedTocCount": 40,
-      "expectedTextHash": "c20b31a3b203f9c7e4b9c38c3cbf72175992afeb3f50b7629c13b4a698db4faf",
-      "sourceTextTokensSha256": "519d027f251777ded24d1e02d9bf17ed2535c45bb69ce50f82ccfac4a3335bcf",
-      "renderedTextTokensSha256": "519d027f251777ded24d1e02d9bf17ed2535c45bb69ce50f82ccfac4a3335bcf",
+      "expectedTextHash": "324b7f899d872d3db2ee47dfd3c393121b844b2f42effcea7c17d392c0cc6db7",
+      "sourceTextTokensSha256": "1d6006a413c0bd8d88c866b2e04d5bc5b999317371d45af20e44626f4c892df3",
+      "renderedTextTokensSha256": "1d6006a413c0bd8d88c866b2e04d5bc5b999317371d45af20e44626f4c892df3",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -8853,8 +8853,8 @@
       "subtitle": "不動產信用鬆綁、建商資金循環、工業土地與臺灣企業資本配置的法律治理",
       "sourceFile": "source/34.html",
       "sourceArchiveEntry": "34_當銀行重新打開資金之門資本將流向哪裡.html",
-      "sourceSha256": "61fbd319e01a3635f56a093f5db0450611232644e72f821f23ddb993a94ae648",
-      "sourceBytes": 109493,
+      "sourceSha256": "9a9ced57a151df0ed76a9cd274975d7517a6905231b08a9140b13592b0ed3055",
+      "sourceBytes": 109466,
       "cover": {
         "src": "/article-images/74076ab28d18c03e.png",
         "width": 2688,
@@ -8879,23 +8879,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_570cca.jpg",
-          "path": "/article-images/5434b99a95d9df1b.jpg",
-          "sha256": "5434b99a95d9df1b8c350c676e81f6b28a9b3bbb504c610a3a59e53a288bf3a4",
-          "bytes": 191379,
-          "width": 892,
-          "height": 508,
+          "sourceUrl": "https://stt-003.vercel.app/article-images/cac23904da053d3d.jpg",
+          "path": "/article-images/cac23904da053d3d.jpg",
+          "sha256": "0b8a04d5977fb029616ed29151c549359c00c670982b34e7c669f92d82b86521",
+          "bytes": 698521,
+          "width": 1920,
+          "height": 1280,
           "alt": "【新青安2.0與收支比重估】從補貼政策走向現金流風控的門檻重設",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fea8d8.jpg",
-          "path": "/article-images/bc4d5c7f9f414113.jpg",
-          "sha256": "bc4d5c7f9f4141131ce4861e2a078e1c56918edf80e4aa7923347577314f9227",
-          "bytes": 250446,
-          "width": 892,
-          "height": 508,
-          "alt": "【央行連九凍的制度防禦】利率不動、信用轉向與比例原則下的治理重構",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/04c04603f9df0256.png",
+          "path": "/article-images/04c04603f9df0256.png",
+          "sha256": "a3c04a015a77a52084cb23960842392022684cb2a2eaf2862d09207367e585ac",
+          "bytes": 2077178,
+          "width": 1672,
+          "height": 941,
+          "alt": "【銀行有錢，為何你的交屋款仍不到位】",
           "renderedInBody": true
         },
         {
@@ -9011,14 +9011,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 15879,
-          "textSha256": "0349eeaffc9629d20deff84ebcdcba4baa9d92ac20908beb6e1f2951b1594e8d"
+          "textCharacters": 15828,
+          "textSha256": "b0f9a8b041255a9aae1140110a67d01a61cca7615d97d0d985197e32e7d26ada"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 3079,
-          "textSha256": "b02b4dd5e7f464f648d2add42c09e7fe3523cb435701fc3c8f4936cc651c312e"
+          "textCharacters": 3121,
+          "textSha256": "ce70171d0a179b927231f1cd2336aecd620f6932f027856d2d3b22441f840866"
         },
         {
           "tag": "section",
@@ -9033,16 +9033,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "aa5c16f058b6db016c2c652de9cd2550957a2fe5299a1e46878ebd24bb637647",
-      "expectedHtmlBytes": 81482,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "5e7ed687c6f071311786b197e89db3263f76b7eb2cacfab6d291491e8879fc9e",
+      "expectedHtmlBytes": 81480,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "904a7a0a6fc3cb1193bdad58b79f16468609ae708f7d846169f96ec0de8535e1",
       "expectedTocCount": 51,
-      "expectedTextHash": "2c410b45db1ab980ac3bcfc18d229873cf12e7a66b4bb2e05269ab7d0d4f322b",
-      "sourceTextTokensSha256": "0b64b351a0b01b55c5491f7107aaa077f592e7a45b936787a9a23e56224ea628",
-      "renderedTextTokensSha256": "0b64b351a0b01b55c5491f7107aaa077f592e7a45b936787a9a23e56224ea628",
+      "expectedTextHash": "7ea46db82d175801a1cfe8e89a687fa54e80647aa703395f8010143a7ece2bd9",
+      "sourceTextTokensSha256": "b9794945322b1a187a1825c87f2af7c69d78e1565d43856abaca74cbbad74408",
+      "renderedTextTokensSha256": "b9794945322b1a187a1825c87f2af7c69d78e1565d43856abaca74cbbad74408",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -9096,8 +9096,8 @@
       "subtitle": "購屋信用、家庭資產負債表、利率風險與實質居住安全",
       "sourceFile": "source/35.html",
       "sourceArchiveEntry": "35_房貸鬆綁之後人民得到的是居住機會還是更多負債.html",
-      "sourceSha256": "5b5d58bafb5528ce488647b9df25d67f2c067db4e97ca904a3b2dc47fb06cccf",
-      "sourceBytes": 118755,
+      "sourceSha256": "617dedb8dc0de8c8a47fcc3e55c41670767eacc31f601bc2bc54f58c3a4dd150",
+      "sourceBytes": 118678,
       "cover": {
         "src": "/article-images/c97adff1338218ce.png",
         "width": 2688,
@@ -9122,23 +9122,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_570cca.jpg",
-          "path": "/article-images/5434b99a95d9df1b.jpg",
-          "sha256": "5434b99a95d9df1b8c350c676e81f6b28a9b3bbb504c610a3a59e53a288bf3a4",
-          "bytes": 191379,
-          "width": 892,
-          "height": 508,
+          "sourceUrl": "https://stt-003.vercel.app/article-images/cac23904da053d3d.jpg",
+          "path": "/article-images/cac23904da053d3d.jpg",
+          "sha256": "0b8a04d5977fb029616ed29151c549359c00c670982b34e7c669f92d82b86521",
+          "bytes": 698521,
+          "width": 1920,
+          "height": 1280,
           "alt": "【新青安2.0與收支比重估】從補貼政策走向現金流風控的門檻重設",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fea8d8.jpg",
-          "path": "/article-images/bc4d5c7f9f414113.jpg",
-          "sha256": "bc4d5c7f9f4141131ce4861e2a078e1c56918edf80e4aa7923347577314f9227",
-          "bytes": 250446,
-          "width": 892,
-          "height": 508,
-          "alt": "【央行連九凍的制度防禦】利率不動、信用轉向與比例原則下的治理重構",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/3aaa28257d43ec62.png",
+          "path": "/article-images/3aaa28257d43ec62.png",
+          "sha256": "707facfbb96582d94b17fc6cbe60f82640967a2030bfeaa21f671cc16c34b38f",
+          "bytes": 2251975,
+          "width": 1672,
+          "height": 941,
+          "alt": "【貸款成數不是買房技巧而是家庭資產配置】",
           "renderedInBody": true
         },
         {
@@ -9254,14 +9254,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 16929,
-          "textSha256": "557ef871bd1b5f0eed08861806a7893298a7e243319fb2a5f626c8127c3dc316"
+          "textCharacters": 16917,
+          "textSha256": "e2c16d0fd677a5f7e5e1868dab53540fa3c8bcf223f69804a86c35631f283d80"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 3199,
-          "textSha256": "365249783d14a8d63d3f4dcae04893bfad6620aa950530018580ef794b105c34"
+          "textCharacters": 3202,
+          "textSha256": "f45099513921807560ea6706c883164c1dd274083c4ef07ecbe785ac80b2e558"
         },
         {
           "tag": "section",
@@ -9276,16 +9276,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "9bddda07d8066ba7f01e9c8a5708aa62e0c47a5c6310109180ace3cafaf0ef06",
-      "expectedHtmlBytes": 90842,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "3ac5679b71e80894564f12dfb9e6737b39cdf12760e572404ba1ed4de89e3e57",
+      "expectedHtmlBytes": 90790,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "9ebee7276c7bb1e4fad8721e02336b60ee9062cbe30beb6e427977bbb9402cf3",
       "expectedTocCount": 53,
-      "expectedTextHash": "b3583f85c7bf8138336bcd35ebe38e0adc13e1728efeaeb9253464e9da4f60e8",
-      "sourceTextTokensSha256": "2630e46cdeca4174933c063de78cff3e24ac8ff9f6d920bfb7a415225b0fc270",
-      "renderedTextTokensSha256": "2630e46cdeca4174933c063de78cff3e24ac8ff9f6d920bfb7a415225b0fc270",
+      "expectedTextHash": "5bacf47c904e7ad267c056af584167ce9bc46595a10b04ddea43bba57945db02",
+      "sourceTextTokensSha256": "7f1375e37dd186ceb98e2b89aaeb2a64cff504b32c42abae323309db15e8fe83",
+      "renderedTextTokensSha256": "7f1375e37dd186ceb98e2b89aaeb2a64cff504b32c42abae323309db15e8fe83",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -9339,8 +9339,8 @@
       "subtitle": "從人工智慧產業、勞動所得與金融資產，重新理解臺灣的經濟安全、世代公平及永續治理",
       "sourceFile": "source/36.html",
       "sourceArchiveEntry": "36_當國家經濟持續成長人民的生活是否也同步變得更安定.html",
-      "sourceSha256": "3731af81ec786c231c0e5a8565e8bb5dcb882479aa860b62adbdef8f250106b7",
-      "sourceBytes": 121763,
+      "sourceSha256": "3e5d985c4cb7b27c88d734e6cf4c431ad5f59bf3aa0f7d80c69ab598dfa6a932",
+      "sourceBytes": 122061,
       "cover": {
         "src": "/article-images/e0cbe41832aecb14.png",
         "width": 2688,
@@ -9365,23 +9365,23 @@
           "renderedInBody": false
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fcc997.jpg",
-          "path": "/article-images/a87adce965c05400.jpg",
-          "sha256": "a87adce965c0540088b47cd14dc4005035d5768ae73a4dbc22891eb0c2df9412",
-          "bytes": 288259,
-          "width": 1040,
-          "height": 636,
-          "alt": "【AI 泡沫論戰的偽命題】市場猜頂底，董事會定生死",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/31f60d18bd58273e.png",
+          "path": "/article-images/31f60d18bd58273e.png",
+          "sha256": "1255e0841b2c7fe826970aa837fa064f77fc0e3e974f8c0865f92ac3e457a32f",
+          "bytes": 2842678,
+          "width": 1536,
+          "height": 1024,
+          "alt": "【央行連九凍的制度防禦】利率不動、信用轉向與比例原則下的治理重構",
           "renderedInBody": true
         },
         {
-          "sourceUrl": "https://stt-003.vercel.app/column-assets/rel_fea8d8.jpg",
-          "path": "/article-images/bc4d5c7f9f414113.jpg",
-          "sha256": "bc4d5c7f9f4141131ce4861e2a078e1c56918edf80e4aa7923347577314f9227",
-          "bytes": 250446,
-          "width": 892,
-          "height": 508,
-          "alt": "【央行連九凍的制度防禦】利率不動、信用轉向與比例原則下的治理重構",
+          "sourceUrl": "https://stt-003.vercel.app/article-images/22dc300e0765d9a8.jpg",
+          "path": "/article-images/22dc300e0765d9a8.jpg",
+          "sha256": "90d15838170209869b416da6de03b15fc104000102bff0ba6d2ca46480cb55bf",
+          "bytes": 588282,
+          "width": 2128,
+          "height": 1213,
+          "alt": "【居住正義的法律治理策略：社會住宅與租賃市場的體系建構】",
           "renderedInBody": true
         },
         {
@@ -9497,14 +9497,14 @@
         {
           "tag": "main",
           "class": "article-body",
-          "textCharacters": 17877,
-          "textSha256": "633b541ab969076606f37d4e1c16ae3c70aafb1c9d1d95355ba1eb77ee7e2e57"
+          "textCharacters": 17849,
+          "textSha256": "1bb2818bbe007755a4454a053e53cfbc41281c0d96701a9032d2a9ab0f89947a"
         },
         {
           "tag": "section",
           "class": "legal-zone",
-          "textCharacters": 3483,
-          "textSha256": "4efd75084d4f2507e7f4f1cf2e50122c4ab199c7342a5cf7d55aafa563ff8d5e"
+          "textCharacters": 3599,
+          "textSha256": "978e73a4e4549ffd970d68343019a680eff48dd419d9b934a0479b2d8b64be45"
         },
         {
           "tag": "section",
@@ -9519,16 +9519,16 @@
           "textSha256": "c362da3edb3528e570500f10b9cf3ea661ed85582c2b95f9c53d55025ca2d6fc"
         }
       ],
-      "expectedHtmlSha256": "ebecefe01aa04feda9f5fc699fc43c4633654900e05853eb8212100e2361cf1e",
-      "expectedHtmlBytes": 93459,
-      "expectedCssSha256": "e601fe663575a4be54264c6065e0e15640bed8142f68443031201783f7398486",
-      "expectedCssBytes": 30014,
+      "expectedHtmlSha256": "ca924500b61b707d1effdc862e58a943bf1c4b504a1c0777e25779e36f940d76",
+      "expectedHtmlBytes": 93782,
+      "expectedCssSha256": "e23c94916f8923f18e00c676ddac7276f6621e3163fb691cf0913b5ee76c0f34",
+      "expectedCssBytes": 29978,
       "expectedBodyImageCount": 11,
       "expectedTocSha256": "2043cdc0b05531603ab8daff743697cd4dca759ff293b949c8c0b7ff674ab0eb",
       "expectedTocCount": 45,
-      "expectedTextHash": "97a45d77ed51e90e737276ce201b1098b1c88325cc9f0917283b09a2ab6f39bd",
-      "sourceTextTokensSha256": "7688833118ecccf0fb9fa7bac8a0e90c8e8f1231234b062a1391d9d5b9f45611",
-      "renderedTextTokensSha256": "7688833118ecccf0fb9fa7bac8a0e90c8e8f1231234b062a1391d9d5b9f45611",
+      "expectedTextHash": "f84a49d0577af933e923630c2af6260b0e8521c610c839be268895949a1d8886",
+      "sourceTextTokensSha256": "8b1aab700cfced20723f5201bcdf88ce26c36d4c1dc656ace916480ea528ed98",
+      "renderedTextTokensSha256": "8b1aab700cfced20723f5201bcdf88ce26c36d4c1dc656ace916480ea528ed98",
       "sourceMarkupCounts": {
         "div": 43,
         "img": 12,
@@ -9574,10 +9574,356 @@
     }
   ],
   "notes": [
-    "Source HTML files are exact original bytes from the user-selected STT_36_new_layout.zip (without a numeric filename suffix).",
-    "All news, supplied poster, and referenced shared-source image bytes are stored unchanged at content-addressed public paths.",
-    "The previous hero image is retained only as source evidence; the explicitly supplied WEBP is the edition columnArtwork.",
+    "Source HTML files are exact original bytes from the latest user-selected STT_36_new_layout (3).zip. This revision supersedes the previously published source package; prior bytes remain available in Git history.",
+    "The 36 news covers, supplied poster, and shared edition image bytes remain unchanged. The 43 historical related-reading images are existing assets with metadata copied exactly from the immutable preservation baseline.",
+    "The previous hero image is retained only as source evidence; the explicitly supplied WEBP remains the edition columnArtwork.",
     "Only this publication edition is upserted; unrelated articles, assets, and reading rules are retained.",
-    "The current supplied source retains rel_ related-reading images and contains the revised six-image clickable service panel."
+    "The revised source uses its selected article-image paths and corresponding original related-reading links. Historical source URLs and the 394-entry image registry are not rewritten."
+  ],
+  "referencedAssets": [
+    {
+      "path": "/article-images/03273f807c62353d.jpg",
+      "sha256": "aa7011ab99e3033bf7cdc7cd645dbebadd192ed233e7b340083ad9d7274840a3",
+      "bytes": 499938,
+      "width": 2006,
+      "height": 1125,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/6404/081.jpg"
+    },
+    {
+      "path": "/article-images/04c04603f9df0256.png",
+      "sha256": "a3c04a015a77a52084cb23960842392022684cb2a2eaf2862d09207367e585ac",
+      "bytes": 2077178,
+      "width": 1672,
+      "height": 941,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/13357/Codex_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8826%E6%97%A5_%E4%B8%8B%E5%8D%8807_11_46-1.png"
+    },
+    {
+      "path": "/article-images/0bcd5b14ae186f1b.png",
+      "sha256": "6a26553e02a80b1452a4eb2a64a49d46c19fe0cef98086ab94fb5b09a701ff6c",
+      "bytes": 2662723,
+      "width": 1536,
+      "height": 1024,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/10759/ChatGPT_Image_2026%E5%B9%B45%E6%9C%8812%E6%97%A5_%E4%B8%8A%E5%8D%8802_43_22.png"
+    },
+    {
+      "path": "/article-images/0d3eca5867920cd6.jpg",
+      "sha256": "ce451cd46619a1b4b702a68605bf02ee5023789c50fa4dcead6544ae1e1385ee",
+      "bytes": 271187,
+      "width": 1216,
+      "height": 689,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/6915/094.jpg"
+    },
+    {
+      "path": "/article-images/17dd0fe7809b2791.jpg",
+      "sha256": "1da1a4c581145abe877be75650c978c2e909e178c8fc32866274d61d15860f20",
+      "bytes": 638868,
+      "width": 2129,
+      "height": 1211,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/6338/075.jpg"
+    },
+    {
+      "path": "/article-images/1c1c5efc9e69e6f5.png",
+      "sha256": "97ff95ea1da29b9261621571c83e7adbf6a98bb877fc149c521e8998eade9559",
+      "bytes": 457633,
+      "width": 1810,
+      "height": 1358,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/11870/%E9%80%80%E4%BC%91%E9%87%91%E5%B9%B4%E9%87%91%E8%88%87%E8%80%81%E5%BE%8C%E7%8F%BE%E9%87%91%E6%B5%81(2).png"
+    },
+    {
+      "path": "/article-images/22dc300e0765d9a8.jpg",
+      "sha256": "90d15838170209869b416da6de03b15fc104000102bff0ba6d2ca46480cb55bf",
+      "bytes": 588282,
+      "width": 2128,
+      "height": 1213,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/5544/055.jpg"
+    },
+    {
+      "path": "/article-images/2488aa9745a444d0.jpg",
+      "sha256": "86983e7df2ca7cd5e6071dbe79ee084d8a9ac940ac41fe2f030c6f56514c3314",
+      "bytes": 697632,
+      "width": 2120,
+      "height": 1212,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/9168/145.jpg"
+    },
+    {
+      "path": "/article-images/3169f1a538d30b02.png",
+      "sha256": "374d0d0353327b189651b4fb675d27f45d9a3e9caa8b99e0bb4dd09c684d72b4",
+      "bytes": 1858960,
+      "width": 1672,
+      "height": 941,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/13764/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B410%E6%9C%8811%E6%97%A5_%E4%B8%8B%E5%8D%8803_17_48-4.png"
+    },
+    {
+      "path": "/article-images/31f60d18bd58273e.png",
+      "sha256": "1255e0841b2c7fe826970aa837fa064f77fc0e3e974f8c0865f92ac3e457a32f",
+      "bytes": 2842678,
+      "width": 1536,
+      "height": 1024,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/11585/S__87302335_0(2).png"
+    },
+    {
+      "path": "/article-images/3754751fc0961a39.jpg",
+      "sha256": "db7775f090e50a0ab3a0fc6b2db73dfa9e97e28689c8eb8fd0fc93ff577c53eb",
+      "bytes": 400722,
+      "width": 2119,
+      "height": 1208,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/9154/143.jpg"
+    },
+    {
+      "path": "/article-images/3aaa28257d43ec62.png",
+      "sha256": "707facfbb96582d94b17fc6cbe60f82640967a2030bfeaa21f671cc16c34b38f",
+      "bytes": 2251975,
+      "width": 1672,
+      "height": 941,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/11790/%E8%B2%B8%E6%AC%BE%E6%88%90%E6%95%B8%E4%B8%8D%E6%98%AF%E8%B2%B7%E6%88%BF%E6%8A%80%E5%B7%A7%E8%80%8C%E6%98%AF%E5%AE%B6%E5%BA%AD%E8%B3%87%E7%94%A2%E9%85%8D%E7%BD%AE.png"
+    },
+    {
+      "path": "/article-images/40864f72b31503b3.jpg",
+      "sha256": "7f1d0a3c3499018a347963eed20c9cfea96a667f00512994cc9dd0bd3afd031e",
+      "bytes": 198229,
+      "width": 1215,
+      "height": 694,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/6785/111jpg.jpg"
+    },
+    {
+      "path": "/article-images/48de073b9a0bea39.jpg",
+      "sha256": "8606b30fd9a664b6649883f99c87bacab5890e7fea7b30cacb63ebedf0a7cce3",
+      "bytes": 637081,
+      "width": 2124,
+      "height": 1211,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/10124/217.jpg"
+    },
+    {
+      "path": "/article-images/4f46ab21c27460d4.png",
+      "sha256": "9b82023ce6ea84385a5142bb937796307db6b71768b045a22500246f3c07cf0f",
+      "bytes": 2289182,
+      "width": 1672,
+      "height": 941,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/13356/Codex_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8826%E6%97%A5_%E4%B8%8B%E5%8D%8807_11_03.png"
+    },
+    {
+      "path": "/article-images/4f8a0ad00aa83ede.jpg",
+      "sha256": "d0fc644ee3a4d9f11e2c2d502390ac788a6455f352607167d77418cdf6021b10",
+      "bytes": 233534,
+      "width": 1418,
+      "height": 806,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/7011/117.jpg"
+    },
+    {
+      "path": "/article-images/50a7f0c776d86ef0.jpg",
+      "sha256": "7f6afe6883b8481e6a3807e4359c79a90fefc91228ce08f48fec1db1e3743db5",
+      "bytes": 254069,
+      "width": 1421,
+      "height": 808,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/7744/131.jpg"
+    },
+    {
+      "path": "/article-images/52f29854438020c2.jpg",
+      "sha256": "768352017e13254a3553b6dc06a08644bbe9bf7e7e401243dfe8717139e143fd",
+      "bytes": 635056,
+      "width": 1920,
+      "height": 1280,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/11041/S__82223232.jpg"
+    },
+    {
+      "path": "/article-images/5dc20ac6e35893c4.png",
+      "sha256": "4c32427c3cfe2eb6f3255f003babc020cc0c564f889073f5f51622d73d526e0b",
+      "bytes": 2223389,
+      "width": 1672,
+      "height": 941,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/13505/Codex_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8826%E6%97%A5_%E4%B8%8B%E5%8D%8807_13_54-12.png"
+    },
+    {
+      "path": "/article-images/62924965abd17733.png",
+      "sha256": "b70214618b854241ca0e4b2cbf9205eb292a2545613342e8ebd21e843ec4fcdd",
+      "bytes": 1974873,
+      "width": 1672,
+      "height": 941,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/13412/Codex_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8826%E6%97%A5_%E4%B8%8B%E5%8D%8807_13_38-2.png"
+    },
+    {
+      "path": "/article-images/75ddaa74f483edd3.jpg",
+      "sha256": "6a1ea1b87eaa8fa7f0ff87dc83b66a279efd8f4b21b84ca65bb2c2fb442c0357",
+      "bytes": 590069,
+      "width": 2127,
+      "height": 1208,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/4934/035(2).jpg"
+    },
+    {
+      "path": "/article-images/7ff32970f5372b79.png",
+      "sha256": "7c2e5b4f50320cbe84c05252ae02469db40bf9687ca5c03fce650ba127f0a1e9",
+      "bytes": 1650357,
+      "width": 1672,
+      "height": 941,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/11630/%E5%8F%AF%E8%A2%AB%E7%A8%BD%E6%A0%B8%E7%9A%84%E5%AE%9A%E9%8C%A8_Legal_AI_%E8%88%87%E9%87%8F%E5%88%91%E7%9A%84%E6%95%B8%E4%BD%8D%E6%B2%BB%E7%90%86.png"
+    },
+    {
+      "path": "/article-images/810e5116b10a5f11.jpg",
+      "sha256": "0aba9f5dae4c4d4cbb9543caac478811ec3434edf156ff7ea6edf9164d21137c",
+      "bytes": 532284,
+      "width": 2123,
+      "height": 1203,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/5244/043.jpg"
+    },
+    {
+      "path": "/article-images/87559c02aa5c7f77.png",
+      "sha256": "550b91ef9508591c46b5365e525ef0f896d5b47906bf07732bded60a65464930",
+      "bytes": 432196,
+      "width": 1810,
+      "height": 1358,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/11902/%E8%80%81%E5%BE%8C%E6%9C%89%E6%88%BF%E4%B8%8D%E4%BB%A3%E8%A1%A8%E8%80%81%E5%BE%8C%E6%9C%89%E9%8C%A2.png"
+    },
+    {
+      "path": "/article-images/8a5731d6f7c57462.png",
+      "sha256": "3cd2cb97195800dac752e2a5ec984a6dae7372c2b1a18bd8166a70344b84c9cf",
+      "bytes": 2298866,
+      "width": 1672,
+      "height": 941,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/13416/Codex_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8826%E6%97%A5_%E4%B8%8B%E5%8D%8807_13_44-5.png"
+    },
+    {
+      "path": "/article-images/8b1c89714acf898f.jpg",
+      "sha256": "02d4d32ad4566c0fb0a1138430a490bb217245bcea0ac69b7fd61a8affd74b76",
+      "bytes": 426090,
+      "width": 2003,
+      "height": 1134,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/6428/080.jpg"
+    },
+    {
+      "path": "/article-images/96f522cd06a52bc3.jpg",
+      "sha256": "2e53399cba159806aba050b65edd1d4d6e85ce480f0a54b7b53b5e5461f68d07",
+      "bytes": 221338,
+      "width": 1419,
+      "height": 809,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/7728/130.jpg"
+    },
+    {
+      "path": "/article-images/a1a21834c9156be6.jpg",
+      "sha256": "19b55e0377e91ce12d52230ee8d2c33b64378a485559d8ef76ee62b9ec64c714",
+      "bytes": 361074,
+      "width": 1519,
+      "height": 862,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/8176/140.jpg"
+    },
+    {
+      "path": "/article-images/a5606bd5997ef9aa.jpg",
+      "sha256": "e9b2e26e8f10ddcba878220aa4292026f706caf33fbcff9d8beaf88e81d853ee",
+      "bytes": 579120,
+      "width": 2262,
+      "height": 1698,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/11895/S__89464860_0.jpg"
+    },
+    {
+      "path": "/article-images/af841195e5f8c340.jpg",
+      "sha256": "dfa123d033a5b4d120a84601b4432b186b3e6aec36339856097ce64d7d8316e7",
+      "bytes": 588030,
+      "width": 2127,
+      "height": 1211,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/5917/070.jpg"
+    },
+    {
+      "path": "/article-images/be3f7891a662d12e.jpg",
+      "sha256": "6606edae52493b7ac744b5e193f796be8bffa689a7a10231aa0e150a770f1912",
+      "bytes": 775864,
+      "width": 2128,
+      "height": 1211,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/5651/057.jpg"
+    },
+    {
+      "path": "/article-images/beaeeba86c9a30cc.jpg",
+      "sha256": "4269c53abe5ba992e3c83d2a0759350b5019f6d3d13e466b24323fa924949f5c",
+      "bytes": 592397,
+      "width": 2129,
+      "height": 1210,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/5726/063.jpg"
+    },
+    {
+      "path": "/article-images/bf192312cf843a52.jpg",
+      "sha256": "e7783e931f14bb6cc2bab3aec8c42de7941ba669651d886edd021fab789e8906",
+      "bytes": 227334,
+      "width": 1418,
+      "height": 807,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/7088/120.jpg"
+    },
+    {
+      "path": "/article-images/c7d3186985062376.png",
+      "sha256": "853d2507b157a9a3268509bdabfff561d3505bf0b69591bcb389c23e7be3e535",
+      "bytes": 2240928,
+      "width": 1672,
+      "height": 941,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/13411/Codex_%E5%9C%96%E5%83%8F_2026%E5%B9%B49%E6%9C%8826%E6%97%A5_%E4%B8%8B%E5%8D%8807_13_37-1.png"
+    },
+    {
+      "path": "/article-images/c8e6087ecdce2a96.jpg",
+      "sha256": "bafa0dbf22c4557ecd79048521ebe93e7c2fafccf305dbddb06e8929ce46280e",
+      "bytes": 324544,
+      "width": 1420,
+      "height": 807,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/7257/125(2).jpg"
+    },
+    {
+      "path": "/article-images/cac23904da053d3d.jpg",
+      "sha256": "0b8a04d5977fb029616ed29151c549359c00c670982b34e7c669f92d82b86521",
+      "bytes": 698521,
+      "width": 1920,
+      "height": 1280,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/11584/S__87302337_0.jpg"
+    },
+    {
+      "path": "/article-images/cd49b8bea2dd00f2.jpg",
+      "sha256": "f85d36750af086aab42585c7eedd91bf7c95d48da78a77dec65ff7a3917a5055",
+      "bytes": 418314,
+      "width": 1810,
+      "height": 1358,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/11920/S__89546792.jpg"
+    },
+    {
+      "path": "/article-images/cf2afbdb63ee4c11.jpg",
+      "sha256": "4dbc181fd679450e96d3dd2d35c687cc7e44afd99ceb2408958cb1f9a80950b4",
+      "bytes": 564251,
+      "width": 2120,
+      "height": 1213,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/10125/219.jpg"
+    },
+    {
+      "path": "/article-images/d021139dfb44b4dd.jpg",
+      "sha256": "2f364d6121b5c294994373a2cece142e1d4fb49829ae7a5737da6f231ba3b402",
+      "bytes": 539471,
+      "width": 2126,
+      "height": 1208,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/5540/056.jpg"
+    },
+    {
+      "path": "/article-images/e3ce38c5c6e3ccdf.jpg",
+      "sha256": "99ceb585f86463abaae0f4dea594b8150465a87b0838cc3a3c022fbec84c8bd3",
+      "bytes": 669376,
+      "width": 1942,
+      "height": 1199,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/11591/S__87302482_0.jpg"
+    },
+    {
+      "path": "/article-images/ebbf145bdef18581.png",
+      "sha256": "43f5ee956896f9333e7a92559daec9ca1123af4e8f94467faa8a9828ce05efef",
+      "bytes": 1986854,
+      "width": 1672,
+      "height": 941,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/13765/ChatGPT_%E5%9C%96%E5%83%8F_2026%E5%B9%B410%E6%9C%8811%E6%97%A5_%E4%B8%8B%E5%8D%8803_17_50-5.png"
+    },
+    {
+      "path": "/article-images/ec5f556b2411e47c.jpg",
+      "sha256": "c5a61ad383cdc1633b0a01ef59b7a9694b4f23ea6ef6b398a4befe584e3c94e6",
+      "bytes": 515812,
+      "width": 1944,
+      "height": 1116,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/6427/079.jpg"
+    },
+    {
+      "path": "/article-images/fc2c0360b080f7b7.jpg",
+      "sha256": "9a42eefcb3cd582cdd449af0d03ad4f01740374560e5a68efe24df45a140781a",
+      "bytes": 529432,
+      "width": 2120,
+      "height": 1210,
+      "sourceUrl": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/4103/014.jpg"
+    }
   ]
 }
