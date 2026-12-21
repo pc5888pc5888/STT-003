@@ -16,7 +16,7 @@ const IMPORT = path.join(ROOT, 'content/legal-insights-20261221');
 const OUT = path.join(ROOT, 'temp/legal-insights-20261221-qa');
 const ORIGIN = 'https://stt-003.vercel.app';
 const PUBLISHER = 'STT Governance｜策略智庫智慧治理';
-const SELECTED_SOURCE_ARCHIVE = { filename: 'STT_36_new_layout(2).zip', sha256: '04268bffd5a5d0471f46196ae39bcf374a431f0a8d66b257b4755fd2f9644c5b' };
+const SELECTED_SOURCE_ARCHIVE = { filename: 'STT_36_new_layout (1)(1).zip', sha256: '787c6f731ba787e4d72ab0bedbc251f490f9d2beccdb096dbe9d75744ad22f4e' };
 const VIEWPORTS = [{ width: 1440, height: 1000 }, { width: 768, height: 1024 }, { width: 390, height: 844 }];
 const REPRESENTATIVES = new Set([1, 13, 25, 36]);
 const sha256 = value => createHash('sha256').update(value).digest('hex');
