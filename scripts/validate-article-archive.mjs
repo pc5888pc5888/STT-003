@@ -23,10 +23,10 @@ assert.deepEqual(baseline.publicationManifest, {
   sha256: '299fca8737bbe18d7923074ebd104ed68e14f44a2282d8d2456ae71092f6d93f',
 }, 'The original reviewed publication snapshot must remain intact');
 const publicationManifestBytes = fs.readFileSync(baseline.publicationManifest.path);
-// The owner selected STT_36_new_layout (3).zip after the initial publication.
+// The owner selected STT_36_new_layout (1)(1).zip after the initial publication.
 // Pin this explicit superseding manifest while retaining the original baseline.
-assert.equal(publicationManifestBytes.length, 392280, 'Current publication manifest byte count changed');
-assert.equal(sha256(publicationManifestBytes), '02d7999435e947b342467c927130763ee52b483744ab874b306d1b22cdb86743', 'Current publication manifest changed');
+assert.equal(publicationManifestBytes.length, 392276, 'Current publication manifest byte count changed');
+assert.equal(sha256(publicationManifestBytes), '479fb16caa091955ff147ff124542132a629526d66c72d1ea5478185883f5870', 'Current publication manifest changed');
 // Re-derive all 36 documents from the exact supplied source bytes. This also
 // verifies every source section, approved image, scoped CSS and manifest hash.
 const { manifest: publication, results: publicationResults } = preparePublication();

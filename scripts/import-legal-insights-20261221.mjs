@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 // placement and local asset resolution only; it does not rewrite article text.
 export const EDITION = 'legal-insights-20261221';
 export const PACKAGE_PATH = 'content/' + EDITION;
-export const SOURCE_ARCHIVE_SHA256 = 'ce3479be0f294053b2c0884b7d8eca11eb9de5c201cf3203baa69612f4ac6c92';
+export const SOURCE_ARCHIVE_SHA256 = '787c6f731ba787e4d72ab0bedbc251f490f9d2beccdb096dbe9d75744ad22f4e';
 export const sha256 = value => crypto.createHash('sha256').update(value).digest('hex');
 const jsonHash = value => sha256(JSON.stringify(value));
 const readJson = filename => JSON.parse(fs.readFileSync(filename, 'utf8'));
@@ -137,9 +137,9 @@ export function readPublicationPackage(repositoryRoot = process.cwd(), { verifyA
   assert.equal(manifest.schemaVersion, 1);
   assert.equal(manifest.edition, EDITION);
   assert.equal(manifest.modifiedAt, '2026-12-21');
-  assert.equal(manifest.sourceArchive.filename, 'STT_36_new_layout (3).zip');
+  assert.equal(manifest.sourceArchive.filename, 'STT_36_new_layout (1)(1).zip');
   assert.equal(manifest.sourceArchive.sha256, SOURCE_ARCHIVE_SHA256, 'The latest user-selected source archive is required');
-  assert.equal(manifest.sourceArchive.bytes, 984094);
+  assert.equal(manifest.sourceArchive.bytes, 975447);
   assert.equal(manifest.supplementarySources.length, 3);
   for (const item of manifest.supplementarySources) {
     assert.ok(/^supporting\/source-0[1-3]\.csv$/.test(item.sourceFile));
