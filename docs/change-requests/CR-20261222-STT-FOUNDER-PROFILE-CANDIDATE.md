@@ -28,3 +28,11 @@ Existing build, image/archive integrity, identity, language, navigation, webhook
 ## Review and release
 
 Review all four profile languages and representative desktop/tablet/mobile layouts, native expandable sections, source-backed counts, publications, links, metadata and the unchanged portraits. Record validation separately from owner approval. Production remains on the baseline until the owner approves the concrete candidate.
+
+## Candidate validation
+
+The existing full build and TypeScript checks passed. An independent source audit confirmed all 95 substantive source paragraphs longer than 45 characters, the remaining short statements and all source-backed facts are retained in the Chinese page or expandable reading sections. The eight existing works and all four original portrait files remain unchanged.
+
+The initial preview was reviewed at 1440, 834 and 390 CSS-pixel widths in all four STT profile languages. No horizontal document overflow was observed; course lists contain 32 entries, with 29 completion badges and three no-assessment items. Native biography and course expansion and keyboard activation were checked. This is scoped profile validation, not a claim of complete site-wide QA.
+
+Preview inspection identified that the existing language switcher retains the current URL fragment. Six corresponding section IDs were therefore added to the localized profile sections, with the same fixed-header scroll offset, so switching languages can retain the chosen profile section. This change adds navigation targets only and does not change any prose or order.
