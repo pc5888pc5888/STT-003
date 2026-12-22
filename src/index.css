@@ -184,6 +184,9 @@
 #root header,
 #root footer { background-color:#ffffff !important; color:#2a251f !important; }
 
+/* Keep content headings on their section surface; the site navigation stays unchanged. */
+#root main header { background-color: transparent !important; }
+
 .scrollbar-none {
   -ms-overflow-style: none;
   scrollbar-width: none;
