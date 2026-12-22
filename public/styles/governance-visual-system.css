@@ -267,6 +267,11 @@
     font-size: 13px !important;
     line-height: 1.5 !important;
   }
+  #app .primary {
+    font-size: var(--visual-ui) !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+  }
   :where(#root) :is(.stt-g0-primary-cta, .g4-head-cta, .cis-actions > a,
     .g4-actions > a, .g4-actions > button, .stt-profile-primary-link):is(:hover, :focus-visible),
   :where(#app) :is(.primary, .ghost):is(:hover, :focus-visible) {
