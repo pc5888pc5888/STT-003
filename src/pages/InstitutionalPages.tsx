@@ -1,10 +1,8 @@
-import PublicProfileLinks from "../components/PublicProfileLinks";
 import { useEffect, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import UnifiedTitleHero from "../components/UnifiedTitleHero";
 
-import FOUNDER_MASTER from "../data/founderProfileMaster20261217.json";
-import AUTHOR_PROFILE from "../data/authorProfile.json";
+import FounderProfileContent20261222 from "../components/FounderProfileContent20261222";
 
 const M_MEDIA_URL = "https://94m.com.tw/editors/ed55fc";
 
@@ -62,7 +60,7 @@ export function AboutPage(){
 }
 
 export function EricPage(){
-  usePageMeta("莊鈞翔博士｜治理判讀與制度設計｜STT Governance","莊鈞翔博士為 STT Governance 創辦人暨執行長，並負責制度設計與重大決策判讀；研究與實務聚焦企業策略、公司治理與法遵、家族企業接班及 AI 治理。");
+  usePageMeta("莊鈞翔博士｜治理判讀與制度設計｜STT Governance","莊鈞翔博士為 STT Governance 創辦人暨執行長、企業治理策略家暨治理、風險與法遵制度設計專家，關注企業重大決策、家族傳承與 AI 治理。");
   return <div className="stt-inst-page stt-eric-page">
     <UnifiedTitleHero
       kicker="CHUANG CHUN HSIANG Ph.D."
@@ -74,22 +72,7 @@ export function EricPage(){
       imagePosition="right bottom"
       id="eric-title"
     />
-    {FOUNDER_MASTER.text.split(/\n\s*·─+·\s*\n/).filter(block=>block.trim()).map((block,index)=>{
-      const lines=block.split("\n").map(line=>line.trim()).filter(Boolean).map(line=>line.replace(/\*\*/g,""));
-      const heading=lines.shift() || "";
-      return <Section key={index} title={heading.replace(/^[▊▎▮]\s*/,"")}>
-        {lines.map((line,i)=> /^https:\/\//.test(line) ? <p key={i}><a href={line} target="_blank" rel="noopener noreferrer">{line}</a></p> : /^[▎▮]/.test(line) ? <p key={i}><strong>{line}</strong></p> : <p key={i} style={{marginTop:18,overflowWrap:"anywhere"}}>{line}</p>)}
-        {heading.includes("Anthropic & Google") && <p>Claude Academy 研修屬課程完成徽章（Course Completion Badge），並非職業執照或獨立專業認證。</p>}
-      </Section>;
-    })}
-    <Section kicker="RESEARCH & PUBLICATIONS" title="研究與出版">
-      <p>莊博士的研究與出版主軸，長期圍繞企業接班、家族價值、公司治理、法遵導入、專業服務永續、AI Governance，以及「內在法遵」所延伸的人類判斷與決策主權。</p>
-      <div className="stt-eric-publication-list">{AUTHOR_PROFILE.publications.map(title=><div className="stt-eric-publication-row" key={title}><b>PUBLICATION</b><div>{title}</div></div>)}</div>
-      <Link to="/insights">進入研究與出版 →</Link>
-    </Section>
-
-
-    <Section title="治理委任"><Link to="/start">開始治理判讀 →</Link><PublicProfileLinks id="author-platforms" /></Section>
+    <FounderProfileContent20261222 />
   </div>;
 }
 

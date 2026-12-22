@@ -1,6 +1,7 @@
 import { STT_MARK_SRC, STT_SHARE_SRC } from "./sttLogo";
 import { ARTICLE_INDEX, ARTICLE_BY_PATH, articleSchema } from "./data/articleArchive";
 import AUTHOR_PROFILE from "./data/authorProfile.json";
+import FOUNDER_FACTS from "./data/founderProfileFacts20261222.json";
 import { RETAINED_META } from "./data/retainedRouteMetadata";
 import { BOOKS } from "./data/contentRegistry";
 export const STT_CANONICAL_ORIGIN = "https://stt-003.vercel.app";
@@ -116,7 +117,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   },
   "/eric-chuang": {
     title: "莊鈞翔博士｜治理判讀與制度設計｜STT Governance",
-    description: "莊鈞翔博士為 STT Governance 創辦人暨執行長，研究與實務聚焦企業策略、公司治理與法遵、家族企業接班及 AI 治理。",
+    description: "莊鈞翔博士為 STT Governance 創辦人暨執行長、企業治理策略家暨治理、風險與法遵制度設計專家，關注企業重大決策、家族傳承與 AI 治理。",
     image: "/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp",
     label: "莊鈞翔博士",
   },
@@ -553,7 +554,7 @@ export function applyGovernedMetadata(pathname: string) {
       alternateName: AUTHOR_PROFILE.englishName,
       url: canonical,
       image: `${STT_CANONICAL_ORIGIN}/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp`,
-      jobTitle: AUTHOR_PROFILE.positions[0],
+      jobTitle: FOUNDER_FACTS.positions[0].labelZh,
       affiliation: {
         "@type": "Organization",
         name: "STT Governance",

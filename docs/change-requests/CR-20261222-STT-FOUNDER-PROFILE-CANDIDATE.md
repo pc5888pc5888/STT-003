@@ -1,0 +1,30 @@
+# STT founder profile content candidate — 2026-12-22
+
+Status: proposed content and preview only; pending owner review. This record does not authorize a production branch update or an alias change.
+
+## Scope and source
+
+The owner provided the complete `Pasted markdown.md` and asked for analysis and a plan to adjust the two founder profiles, followed by a request for next steps. The next concrete deliverable is a reviewable website candidate. Baseline: STT main `1defbd4b585a01484ecdf56b9267c19b1721c8ff`.
+
+The new master retains the entire original text. Source SHA-256: `a8d74b3c536708f9bc75b8c5e7cc20b3cd3d97189178f0cf8097571fdf9d2a5d`. The shared facts preserve the six positions, eight expertise areas, four pillars, 32 Anthropic study items, 29 completion badges, three no-assessment items, one Google education credential and four management qualifications. Counts are based on the owner-provided document; no claim of external certificate validation is made.
+
+## Proposed changes
+
+- Scope to `/eric-chuang` and its English, Japanese and Korean counterparts, plus their relevant metadata.
+- Keep the existing hero title, full hero lead, image paths, image bytes and hero geometry.
+- Organize the Chinese page into overview, positions, expertise, existing research/publications, qualifications, professional presence and engagement.
+- Preserve unique source paragraphs in the page or native expandable reading sections. Retain the original master separately for exact source recovery.
+- Keep the English-name kicker once on each rendered profile. Consolidate repeated signature blocks and replace the redundant full English-name insertion in the LinkedIn introduction with its existing Chinese name and ERIC CHUANG alias.
+- Preserve the eight existing publications and the existing research destination. No publication titles, articles, books or images are rewritten.
+- Update the localized profiles from the same facts, retaining original course names. The three study resources without supplied English names retain their Chinese names alongside clearly labeled descriptive translations.
+- Render the supplied Markdown links as actual links. Remove four pasted attachment filename residues from the display version only.
+- Retain the established STT LINE destination without publishing an unverified `@stt-group` identifier. The source-master text still preserves the original identifier for review.
+- No degrees, dates of appointment, badge validation URLs, certificate numbers or claimed qualifications beyond the supplied material are introduced.
+
+## Retained controls
+
+Existing build, image/archive integrity, identity, language, navigation, webhook and interview gates remain in place. No STT validator is relaxed or removed. Preview deployment must use the supported explicit redeploy option if branch build filtering skips this candidate; project settings and production aliases must remain unchanged.
+
+## Review and release
+
+Review all four profile languages and representative desktop/tablet/mobile layouts, native expandable sections, source-backed counts, publications, links, metadata and the unchanged portraits. Record validation separately from owner approval. Production remains on the baseline until the owner approves the concrete candidate.

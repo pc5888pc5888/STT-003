@@ -1,0 +1,391 @@
+{
+  "version": "2026-12-22",
+  "source": {
+    "filename": "Pasted markdown.md",
+    "sha256": "a8d74b3c536708f9bc75b8c5e7cc20b3cd3d97189178f0cf8097571fdf9d2a5d"
+  },
+  "identity": {
+    "englishName": "CHUANG CHUN HSIANG Ph.D.",
+    "chineseName": "莊鈞翔博士",
+    "professionalTitleEn": "Corporate Governance Strategist & GRC Architect",
+    "professionalTitleZh": "企業治理策略家暨治理、風險與法遵制度設計專家"
+  },
+  "positions": [
+    {
+      "id": "stt",
+      "organizationZh": "策略智庫智慧治理",
+      "titleZh": "創辦人暨執行長",
+      "labelZh": "策略智庫智慧治理｜創辦人暨執行長"
+    },
+    {
+      "id": "gcsda",
+      "organizationZh": "中華企業策略永續發展學會",
+      "titleZh": "創會理事長",
+      "labelZh": "中華企業策略永續發展學會｜創會理事長"
+    },
+    {
+      "id": "taiwanhouse",
+      "organizationZh": "臺灣厝文化發展協會",
+      "titleZh": "永續長",
+      "labelZh": "臺灣厝文化發展協會｜永續長"
+    },
+    {
+      "id": "mediareview",
+      "organizationZh": "數位媒體法遵暨審查委員會",
+      "titleZh": "主委",
+      "labelZh": "數位媒體法遵暨審查委員會｜主委"
+    },
+    {
+      "id": "fcu",
+      "organizationZh": "逢甲大學商學院",
+      "titleZh": "兼任助理教授",
+      "labelZh": "逢甲大學商學院｜兼任助理教授"
+    },
+    {
+      "id": "mmedia",
+      "organizationZh": "M傳媒法律策略專欄",
+      "titleZh": "特約評論",
+      "labelZh": "M傳媒法律策略專欄｜特約評論"
+    }
+  ],
+  "expertise": [
+    {
+      "en": "Corporate Governance",
+      "zh": "企業治理"
+    },
+    {
+      "en": "Family Governance",
+      "zh": "家族治理"
+    },
+    {
+      "en": "Business Succession",
+      "zh": "企業接班與傳承"
+    },
+    {
+      "en": "Strategic Decision Assessment",
+      "zh": "重大決策判讀"
+    },
+    {
+      "en": "Institutional Design",
+      "zh": "制度設計"
+    },
+    {
+      "en": "Risk & Compliance",
+      "zh": "風險管理與法令遵循"
+    },
+    {
+      "en": "Contract Governance",
+      "zh": "契約治理"
+    },
+    {
+      "en": "AI Governance",
+      "zh": "人工智慧治理"
+    }
+  ],
+  "pillars": [
+    {
+      "id": "law",
+      "nameEn": "LAW",
+      "titleZh": "法律與制度秩序",
+      "paragraphs": [
+        "從法律關係、契約安排、權利義務、法令遵循及責任歸屬出發，理解企業經營與組織決策所面對的制度條件，使法律不僅作為事後爭議處理的依據，也成為企業事前風險辨識與治理制度設計的重要基礎。"
+      ]
+    },
+    {
+      "id": "strategy",
+      "nameEn": "STRATEGY",
+      "titleZh": "策略與重大決策",
+      "paragraphs": [
+        "關注企業發展方向、重大策略選擇、經營權配置、家族傳承與組織轉型，從不同決策方案所涉及的利益、風險、責任與長期影響，思考企業如何在不確定環境中建立具有一致性與延續性的治理方向。"
+      ]
+    },
+    {
+      "id": "business",
+      "nameEn": "BUSINESS",
+      "titleZh": "商業與價值創造",
+      "paragraphs": [
+        "從企業經營、商業模式、資源配置、利害關係人及永續發展等面向，理解企業價值形成與延續的條件，使商業活動與企業的治理責任、長期利益及社會信任相互連結。"
+      ]
+    },
+    {
+      "id": "management",
+      "nameEn": "MANAGEMENT",
+      "titleZh": "管理與制度落實",
+      "paragraphs": [
+        "著重組織權責配置、內部控制、管理監督、作業流程及人工智慧應用，使企業策略與治理決策得以透過清楚的制度安排進入組織運作，並建立相應的執行、評估、監督及責任機制。"
+      ]
+    }
+  ],
+  "totals": {
+    "anthropic": 32,
+    "badges": 29,
+    "noAssessment": 3,
+    "google": 1,
+    "management": 4,
+    "all": 37
+  },
+  "trainingGroups": [
+    {
+      "id": "enterprise",
+      "titleEn": "Enterprise AI Governance & Human-Agent Collaboration",
+      "titleZh": "企業級 AI 治理與人機協作",
+      "courses": [
+        {
+          "id": "enterprise-01",
+          "titleEn": "Deploying Claude Enterprise with confidence: The five decisions that shape your rollout",
+          "titleZh": "Claude 企業級部署與五項關鍵導入決策",
+          "sourceLabel": "Deploying Claude Enterprise with confidence: The five decisions that shape your rollout｜Claude 企業級部署與五項關鍵導入決策",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "enterprise-02",
+          "titleEn": "Building effective human-agent teams (beta)",
+          "titleZh": "高效人機代理團隊建構",
+          "sourceLabel": "Building effective human-agent teams (beta)｜高效人機代理團隊建構",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "enterprise-03",
+          "titleEn": "Introduction to evals",
+          "titleZh": "AI 評估機制概論",
+          "sourceLabel": "Introduction to evals｜AI 評估機制概論",
+          "completion": "completion-badge"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "titleEn": "Claude Technical Practice",
+      "titleZh": "Claude 技術實務",
+      "courses": [
+        {
+          "id": "technical-01",
+          "titleEn": "Claude 101",
+          "titleZh": null,
+          "sourceLabel": "Claude 101",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-02",
+          "titleEn": "Claude Platform 101",
+          "titleZh": null,
+          "sourceLabel": "Claude Platform 101",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-03",
+          "titleEn": "Claude Code 101",
+          "titleZh": null,
+          "sourceLabel": "Claude Code 101",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-04",
+          "titleEn": "Claude Code in action",
+          "titleZh": "AI 程式開發實務",
+          "sourceLabel": "Claude Code in action｜AI 程式開發實務",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-05",
+          "titleEn": "Building with the Claude API",
+          "titleZh": "Claude API 應用開發",
+          "sourceLabel": "Building with the Claude API｜Claude API 應用開發",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-06",
+          "titleEn": "Claude with Amazon Bedrock",
+          "titleZh": "雲端整合應用",
+          "sourceLabel": "Claude with Amazon Bedrock｜雲端整合應用",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-07",
+          "titleEn": "Claude on Google Cloud",
+          "titleZh": "Google Cloud 平台企業級 AI 整合",
+          "sourceLabel": "Claude on Google Cloud｜Google Cloud 平台企業級 AI 整合",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-08",
+          "titleEn": "Introduction to Claude Cowork",
+          "titleZh": "AI 協作工具應用",
+          "sourceLabel": "Introduction to Claude Cowork｜AI 協作工具應用",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-09",
+          "titleEn": "Introduction to Claude Tag",
+          "titleZh": "Claude Tag 應用概論",
+          "sourceLabel": "Introduction to Claude Tag｜Claude Tag 應用概論",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-10",
+          "titleEn": "Tool use with the Messages API",
+          "titleZh": "Messages API 工具調用實務",
+          "sourceLabel": "Tool use with the Messages API｜Messages API 工具調用實務",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-11",
+          "titleEn": "Give Claude the right context",
+          "titleZh": "為 Claude 提供適當上下文",
+          "sourceLabel": "Give Claude the right context｜為 Claude 提供適當上下文",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "technical-12",
+          "titleEn": null,
+          "titleZh": "AI 原生 SDLC 手冊",
+          "sourceLabel": "AI 原生 SDLC 手冊｜免測驗研修課程，已完成",
+          "completion": "no-assessment"
+        }
+      ]
+    },
+    {
+      "id": "fluency",
+      "titleEn": "AI Fluency, Education & Research",
+      "titleZh": "AI 素養、教育與研究",
+      "courses": [
+        {
+          "id": "fluency-01",
+          "titleEn": "AI Fluency: Framework and foundations",
+          "titleZh": "AI 素養框架與應用基礎",
+          "sourceLabel": "AI Fluency: Framework and foundations｜AI 素養框架與應用基礎",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "fluency-02",
+          "titleEn": "AI capabilities and limitations",
+          "titleZh": "AI 能力與限制評估",
+          "sourceLabel": "AI capabilities and limitations｜AI 能力與限制評估",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "fluency-03",
+          "titleEn": "AI Fluency for builders",
+          "titleZh": "AI 建構者應用",
+          "sourceLabel": "AI Fluency for builders｜AI 建構者應用",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "fluency-04",
+          "titleEn": "AI Fluency for educators",
+          "titleZh": "教育工作者 AI 素養與應用",
+          "sourceLabel": "AI Fluency for educators｜教育工作者 AI 素養與應用",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "fluency-05",
+          "titleEn": "AI Fluency for students",
+          "titleZh": "學生 AI 素養與應用",
+          "sourceLabel": "AI Fluency for students｜學生 AI 素養與應用",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "fluency-06",
+          "titleEn": "AI Fluency for pK–12 educators",
+          "titleZh": "學前至十二年級教育工作者人工智慧素養",
+          "sourceLabel": "AI Fluency for pK–12 educators｜學前至十二年級教育工作者人工智慧素養",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "fluency-07",
+          "titleEn": "AI Fluency for nonprofits",
+          "titleZh": "非營利組織 AI 應用",
+          "sourceLabel": "AI Fluency for nonprofits｜非營利組織 AI 應用",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "fluency-08",
+          "titleEn": "AI Fluency for small businesses",
+          "titleZh": "中小企業 AI 應用",
+          "sourceLabel": "AI Fluency for small businesses｜中小企業 AI 應用",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "fluency-09",
+          "titleEn": "AI Fluency for creative work",
+          "titleZh": "創意工作與 AI 素養應用",
+          "sourceLabel": "AI Fluency for creative work｜創意工作與 AI 素養應用",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "fluency-10",
+          "titleEn": "Teaching AI Fluency",
+          "titleZh": "AI 素養教學",
+          "sourceLabel": "Teaching AI Fluency｜AI 素養教學",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "fluency-11",
+          "titleEn": null,
+          "titleZh": "科學家的 AI 流暢度（測試版）",
+          "sourceLabel": "科學家的 AI 流暢度（測試版）｜免測驗研修課程，已完成",
+          "completion": "no-assessment"
+        },
+        {
+          "id": "fluency-12",
+          "titleEn": null,
+          "titleZh": "pK-12 AI 流暢度培訓講師課程",
+          "sourceLabel": "pK-12 AI 流暢度培訓講師課程｜免測驗研修課程，已完成",
+          "completion": "no-assessment"
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "titleEn": "Agentic AI, Model Context Protocol & Workflow",
+      "titleZh": "代理式 AI、MCP 與工作流",
+      "courses": [
+        {
+          "id": "agents-01",
+          "titleEn": "Introduction to Model Context Protocol",
+          "titleZh": "模型上下文協議概論",
+          "sourceLabel": "Introduction to Model Context Protocol｜模型上下文協議概論",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "agents-02",
+          "titleEn": "Model Context Protocol: Advanced topics",
+          "titleZh": "模型上下文協議進階議題",
+          "sourceLabel": "Model Context Protocol: Advanced topics｜模型上下文協議進階議題",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "agents-03",
+          "titleEn": "Build an MCP server",
+          "titleZh": "MCP 伺服器建置",
+          "sourceLabel": "Build an MCP server｜MCP 伺服器建置",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "agents-04",
+          "titleEn": "Introduction to agent skills",
+          "titleZh": "AI 代理技能架構概論",
+          "sourceLabel": "Introduction to agent skills｜AI 代理技能架構概論",
+          "completion": "completion-badge"
+        },
+        {
+          "id": "agents-05",
+          "titleEn": "Introduction to subagents",
+          "titleZh": "子代理架構概論",
+          "sourceLabel": "Introduction to subagents｜子代理架構概論",
+          "completion": "completion-badge"
+        }
+      ]
+    }
+  ],
+  "google": {
+    "title": "Google for Education｜Gemini Certified Educator",
+    "descriptionZh": "Gemini 教育應用資格"
+  },
+  "managementQualifications": [
+    "CEO 國際認證中心｜永續發展碳管理 SDCMM 甲級管理師認證",
+    "CEO 國際認證中心｜ESG 不動產淨零 RENZM 甲級管理師認證",
+    "中華經濟研究院 綠色經濟研究中心｜減碳管理師 Carbon Reduction Professional 認證",
+    "CEO 國際認證中心｜兩岸勞資法務管理 甲級管理師認證｜相關訓練課程經 TÜV Rheinland 審查認證"
+  ]
+}

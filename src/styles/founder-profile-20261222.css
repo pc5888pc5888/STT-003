@@ -1,0 +1,52 @@
+/* Profile content only: approved portraits and shared site geometry remain unchanged. */
+#root .stt-eric-page .stt-profile-navigation{display:flex;flex-wrap:wrap;gap:12px 28px;max-width:1180px;margin:0 auto;padding:26px 36px;border-bottom:1px solid #d7c4a4;}
+#root .stt-eric-page .stt-profile-navigation a{font-size:15px;line-height:1.8;color:#775736;text-decoration:none;border-bottom:1px solid transparent;}
+#root .stt-eric-page .stt-profile-navigation a:hover{border-color:currentColor;}
+#root .stt-eric-page .stt-profile-section{scroll-margin-top:116px;}
+#root .stt-eric-page .stt-profile-section .stt-inst-body>p{max-width:74ch;}
+#root .stt-eric-page .stt-profile-professional-title{font-family:Arial,sans-serif;font-size:17px;letter-spacing:.025em;color:#775736;}
+#root .stt-eric-page .stt-profile-quote{margin:36px 0;padding:6px 0 6px 26px;border-left:2px solid #b79565;max-width:68ch;}
+#root .stt-eric-page .stt-profile-quote p{margin:0;text-indent:0;}
+#root .stt-eric-page .stt-profile-reading{margin:28px 0;padding:18px 0;border-top:1px solid #d8ccb8;border-bottom:1px solid #d8ccb8;}
+#root .stt-eric-page .stt-profile-reading summary{cursor:pointer;color:#775736;font-weight:600;line-height:1.8;}
+#root .stt-eric-page .stt-profile-reading[open] summary{margin-bottom:25px;}
+#root .stt-eric-page .stt-profile-reading>p{max-width:74ch;overflow-wrap:anywhere;}
+#root .stt-eric-page .stt-profile-source-heading{margin:26px 0 12px;font-size:22px;line-height:1.6;}
+#root .stt-eric-page .stt-profile-expertise-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin:24px 0 36px;}
+#root .stt-eric-page .stt-profile-expertise-grid article{padding:20px 0;border-bottom:1px solid #d8ccb8;}
+#root .stt-eric-page .stt-profile-expertise-grid h3{font-size:22px;margin:0 0 7px;}
+#root .stt-eric-page .stt-profile-expertise-grid p{font-family:Arial,sans-serif;font-size:15px;margin:0;color:#76654e;text-indent:0;}
+#root .stt-eric-page .stt-profile-subheading{font-size:27px;line-height:1.6;margin:42px 0 18px;}
+#root .stt-eric-page .stt-profile-pillar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin:28px 0;}
+#root .stt-eric-page .stt-profile-pillar-grid article{padding:24px 0;border-top:1px solid #bda37d;}
+#root .stt-eric-page .stt-profile-pillar-grid h3{font-size:24px;margin:8px 0 16px;}
+#root .stt-eric-page .stt-profile-pillar-grid p{overflow-wrap:anywhere;}
+#root .stt-eric-page .stt-profile-training-summary{max-width:74ch;padding:25px 28px;background:#f2ebdf;border-left:2px solid #a88453;margin:20px 0 28px;}
+#root .stt-eric-page .stt-profile-training-summary p{margin:0 0 16px;}
+#root .stt-eric-page .stt-profile-training-summary p:last-child{margin-bottom:0;}
+#root .stt-eric-page .stt-profile-updated{font-size:15px;color:#776750;}
+#root .stt-eric-page .stt-profile-course-group{margin:14px 0;border:1px solid #d8ccb8;padding:20px 24px;}
+#root .stt-eric-page .stt-profile-course-group summary{cursor:pointer;line-height:1.7;color:#23384a;font-weight:600;}
+#root .stt-eric-page .stt-profile-course-count{margin-left:18px;font-size:15px;font-weight:400;color:#775736;white-space:nowrap;}
+#root .stt-eric-page .stt-profile-course-list{padding:0 0 0 24px;margin:24px 0;}
+#root .stt-eric-page .stt-profile-course-list li{padding:17px 0;border-top:1px solid #e1d7c7;overflow-wrap:anywhere;}
+#root .stt-eric-page .stt-profile-course-list strong{font-family:inherit;font-weight:600;line-height:1.6;}
+#root .stt-eric-page .stt-profile-course-list p{font-size:16px;margin:7px 0;text-indent:0;}
+#root .stt-eric-page .stt-profile-course-status{display:inline-block;font-size:14px;line-height:1.6;margin-top:8px;color:#775736;}
+#root .stt-eric-page .stt-profile-course-source{display:block;font-size:14px;line-height:1.7;color:#786a59;}
+#root .stt-eric-page .stt-profile-management-list{padding-left:25px;}
+#root .stt-eric-page .stt-profile-management-list li{margin:18px 0;overflow-wrap:anywhere;}
+#root .stt-eric-page .stt-profile-actions{display:flex;gap:25px;align-items:center;flex-wrap:wrap;margin:32px 0;}
+#root .stt-eric-page .stt-profile-primary-link{display:inline-block;padding:12px 24px;background:#79562c;color:#fff;text-decoration:none;}
+#root .stt-eric-page .stt-profile-contact{font-style:normal;display:flex;flex-wrap:wrap;gap:16px 30px;font-size:16px;}
+#root .stt-eric-page .stt-profile-contact a{overflow-wrap:anywhere;}
+#root .stt-eric-page .stt-profile-navigation a:focus-visible,#root .stt-eric-page .stt-profile-reading summary:focus-visible,#root .stt-eric-page .stt-profile-course-group summary:focus-visible{outline:2px solid #79562c;outline-offset:5px;}
+@media(max-width:760px){
+ #root .stt-eric-page .stt-profile-navigation{padding:22px 24px;gap:11px 23px;}
+ #root .stt-eric-page .stt-profile-expertise-grid,#root .stt-eric-page .stt-profile-pillar-grid{grid-template-columns:1fr;gap:15px;}
+ #root .stt-eric-page .stt-profile-training-summary{padding:20px;}
+ #root .stt-eric-page .stt-profile-course-group{padding:17px;}
+ #root .stt-eric-page .stt-profile-subheading{font-size:24px;}
+ #root .stt-eric-page .stt-profile-quote{padding-left:18px;}
+ #root .stt-eric-page .stt-profile-actions{align-items:flex-start;flex-direction:column;}
+}
