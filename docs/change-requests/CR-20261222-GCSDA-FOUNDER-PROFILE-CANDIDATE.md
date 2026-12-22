@@ -46,3 +46,23 @@ The former presentation guard for the 21-course number is replaced by a stronger
 - Independent source audit: counts, qualification scope, original names, preserved copy, portrait bytes and unchanged guardrails passed.
 
 Browser review of both founder routes at desktop, tablet and mobile sizes, course-expansion interaction, keyboard focus, actual deployment metadata and final editorial approval remain pending. A successful build is not a declaration of full-site QA or approval to publish. No commit, push, deployment or alias action was performed for this candidate.
+
+## Owner-authorized qualification wording — 2026-12-22
+
+The owner subsequently instructed: 「請依照以上，請修正 STT 網站和學會網站中，莊博士的介紹」. This supersedes the earlier candidate-only content status for the requested introduction update. The following approved qualification wording supersedes the prior display terminology; original source data and provenance remain unchanged. Release execution remains with root, and this scoped edit performs no commit, push, deployment or alias operation.
+
+Approved Traditional Chinese summary:
+
+「截至 2026 年 12 月 22 日，莊鈞翔博士已完成 32 門 Anthropic／Claude Academy 人工智慧專業課程與研修，其中 29 項取得官方課程完成證明（Course Completion Badges），另 3 項為已完成之專題研修。另具 Google for Education｜Gemini Certified Educator 教育應用資格，以及四項永續、減碳與法遵管理資格，合計 37 項專業資格與研修。」
+
+The 29 item labels are now `課程完成證明` / `Course completion record`; the three thematic-study labels are `專題研修｜已完成` / `Thematic study | Completed`. Classification summaries use `專題研修` / `thematic studies`. The English summary first expands the record type as `official course completion records (Course Completion Badges)`.
+
+The single explanatory note is:
+
+「課程完成證明記錄課程層級的修習成果；上述三項專題研修依課程安排不設測驗。課程研修、教育應用資格與管理資格，均依各自性質分項呈現。」
+
+The English note states that the three thematic studies do not include quizzes under their course arrangements. Prior no-assessment display labels are no longer used. No badges, badge images, verification links, new claims of personal certification or changes to the 32 / 29 / 3 / 37 totals are introduced.
+
+Only `src/components/GCSDAFounderProfile.tsx` and this CR entry are changed in this wording pass. The existing `scripts/validate-presentation.mjs` is retained byte-for-byte from candidate `e11e65629e93438110a81672668243f11081cf7b`, including all previously approved 32 / 29 / 3 / 37 and source-count gates; no new exact-wording token guards are added. The shared facts, original course names, hero, founding vision, portraits, six positions and publications remain untouched. The full build and deployment are handled by root.
+
+Focused SSR checks passed: static React rendering in both languages confirmed 32 course entries, exactly 29 approved course-completion labels, exactly three approved thematic-study labels, four categories, the full approved summary and one explanatory note. No superseded display labels appeared. SHA-256 comparisons confirmed the shared facts and both page-composition files are unchanged from immediately before this wording pass. `git diff --check` passed. Root reported the full build passed; no deployment was performed in this scoped pass.

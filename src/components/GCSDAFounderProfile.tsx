@@ -74,10 +74,13 @@ export function FounderCurrentPositions({ locale }: { locale: ProfileLocale }) {
 export function FounderTrainingRecord({ locale }: { locale: ProfileLocale }) {
   const english = locale === "en";
   return <div className="g4-founder-learning-record">
+    <p className="g4-founder-learning-total">{english
+      ? <>As of <time dateTime={facts.version}>22 December 2026</time>, Dr. Chuang has completed {facts.totals.anthropic} professional AI courses and studies through Anthropic / Claude Academy, including {facts.totals.badges} official course completion records (Course Completion Badges) and {facts.totals.noAssessment} completed thematic studies. He also holds the {facts.google.title} education application qualification and four qualifications in sustainability, carbon reduction and compliance management, bringing the total to {facts.totals.all} professional qualifications and learning items.</>
+      : <>截至 <time dateTime={facts.version}>2026 年 12 月 22 日</time>，莊鈞翔博士已完成 {facts.totals.anthropic} 門 Anthropic／Claude Academy 人工智慧專業課程與研修，其中 {facts.totals.badges} 項取得官方課程完成證明（Course Completion Badges），另 {facts.totals.noAssessment} 項為已完成之專題研修。另具 {facts.google.title} 教育應用資格，以及四項永續、減碳與法遵管理資格，合計 {facts.totals.all} 項專業資格與研修。</>}</p>
     <div className="g4-founder-qualification-summary" aria-label={english ? "Qualifications and professional learning, by category" : "專業資格與研修分類摘要"}>
       <article>
-        <p className="g4-founder-stat"><strong>{facts.totals.anthropic}</strong><span>{english ? "Anthropic courses" : "Anthropic 研修課程"}</span></p>
-        <p>{english ? <>{facts.totals.badges} completion badges · {facts.totals.noAssessment} completed courses with no assessment</> : <>{facts.totals.badges} 項完成徽章・{facts.totals.noAssessment} 項免測驗研修</>}</p>
+        <p className="g4-founder-stat"><strong>{facts.totals.anthropic}</strong><span>{english ? "Professional AI courses and studies" : "人工智慧專業課程與研修"}</span></p>
+        <p>{english ? <>{facts.totals.badges} course completion records · {facts.totals.noAssessment} thematic studies</> : <>{facts.totals.badges} 項課程完成證明・{facts.totals.noAssessment} 項專題研修</>}</p>
       </article>
       <article>
         <p className="g4-founder-stat"><strong>{facts.totals.google}</strong><span>{english ? "Education application qualification" : "教育應用資格"}</span></p>
@@ -86,13 +89,9 @@ export function FounderTrainingRecord({ locale }: { locale: ProfileLocale }) {
       </article>
       <article>
         <p className="g4-founder-stat"><strong>{facts.totals.management}</strong><span>{english ? "Management qualifications" : "專業管理資格"}</span></p>
-        <p>{english ? "Sustainability, carbon management and labor relations" : "永續發展、減碳與勞資法務管理"}</p>
+        <p>{english ? "Sustainability, carbon reduction and compliance management" : "永續、減碳與法遵管理"}</p>
       </article>
     </div>
-
-    <p className="g4-founder-learning-total">{english
-      ? <><strong>{facts.totals.all} qualifications and professional learning items</strong> = {facts.totals.anthropic} courses + {facts.totals.google} education application qualification + {facts.totals.management} management qualifications. The {facts.totals.badges} completion badges form part of the {facts.totals.anthropic} courses and are not counted again.</>
-      : <><strong>專業資格與研修合計 {facts.totals.all} 項</strong>＝{facts.totals.anthropic} 項課程＋{facts.totals.google} 項教育應用資格＋{facts.totals.management} 項管理資格；{facts.totals.badges} 項完成徽章已包含於 {facts.totals.anthropic} 項課程，不另行加計。</>}</p>
 
     <div className="g4-founder-learning-heading">
       <div>
@@ -113,8 +112,8 @@ export function FounderTrainingRecord({ locale }: { locale: ProfileLocale }) {
           </summary>
           <div className="g4-founder-course-group__body">
             <p className="g4-founder-course-group__status">{english
-              ? `${badges} completion badges${noAssessment ? ` · ${noAssessment} completed without assessment` : ""}`
-              : `${badges} 項完成徽章${noAssessment ? `・${noAssessment} 項免測驗研修` : ""}`}</p>
+              ? `${badges} course completion records${noAssessment ? ` · ${noAssessment} thematic ${noAssessment === 1 ? "study" : "studies"}` : ""}`
+              : `${badges} 項課程完成證明${noAssessment ? `・${noAssessment} 項專題研修` : ""}`}</p>
             <ol className="g4-founder-course-list">
               {group.courses.map(course => <li key={course.id}>
                 <div>
@@ -123,8 +122,8 @@ export function FounderTrainingRecord({ locale }: { locale: ProfileLocale }) {
                   {!course.titleEn && english && <span className="g4-founder-course-translation">Original Chinese course title</span>}
                 </div>
                 <span className="g4-founder-course-status">{course.completion === "completion-badge"
-                  ? english ? "Completion badge" : "完成徽章"
-                  : english ? "Completed · no assessment" : "已完成・免測驗"}</span>
+                  ? english ? "Course completion record" : "課程完成證明"
+                  : english ? "Thematic study | Completed" : "專題研修｜已完成"}</span>
               </li>)}
             </ol>
           </div>
@@ -143,8 +142,8 @@ export function FounderTrainingRecord({ locale }: { locale: ProfileLocale }) {
       </ol>
     </div>
     <p className="g4-founder-learning-source">{english
-      ? <>Record as of <time dateTime={facts.version}>22 December 2026</time>. Courses, completion badges, no-assessment learning and qualifications are listed separately according to their respective status. The combined total is not a count of certifications.</>
-      : <>紀錄截至 <time dateTime={facts.version}>2026 年 12 月 22 日</time>。課程、完成徽章、免測驗研修與專業資格依各自性質列示；合計項數不等同認證張數。</>}</p>
+      ? <>Course completion records document learning achievements at the course level. The three thematic studies do not include quizzes under their course arrangements. Course learning, education application qualifications and management qualifications are presented separately according to their respective nature.</>
+      : <>課程完成證明記錄課程層級的修習成果；上述三項專題研修依課程安排不設測驗。課程研修、教育應用資格與管理資格，均依各自性質分項呈現。</>}</p>
   </div>;
 }
 
