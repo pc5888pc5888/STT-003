@@ -52,7 +52,7 @@ export default function EricLocalized({lang}:{lang:Language}) {
   },[lang,t]);
   return <div className="stt-inst-page stt-eric-page" lang={lang}>
     <UnifiedTitleHero kicker="STT GOVERNANCE" title={t.title} subtitle={t.subtitle}
-      image="/visual-approved/portrait-stt-20261102-hd.webp"
+      image="/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp"
       imageFit="contain" imagePosition="right bottom" id={lang+"-eric-title"} />
     <section className="stt-inst-section"><div className="stt-inst-shell"><p className="stt-inst-kicker">GOVERNANCE ROLE</p><h2>{t.role}</h2><div className="stt-inst-body"><p>{t.roleText}</p></div></div></section>
     <section className="stt-inst-section"><div className="stt-inst-shell"><p className="stt-inst-kicker">DECISION AUTHORITY</p><h2>{t.principle}</h2><div className="stt-inst-body"><p>{t.principleText}</p></div></div></section>

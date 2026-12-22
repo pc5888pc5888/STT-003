@@ -50,7 +50,7 @@ export default function GovernedHero({kicker,title,subtitle,lead,image,id,childr
   const profileLocale=route.match(/^\/(en|ja|ko)\/eric-chuang$/)?.[1];
   const lines=profileLocale ? title.split(/\s*[|｜]\s*/) : (page?.lines||[title]);
   const profileOriginal=route==="/eric-chuang" || Boolean(profileLocale);
-  const picture=profileOriginal ? "/visual-approved/portrait-stt-20261106-8946x6330-original.png" : (image ?? visualPage?.image ?? undefined);
+  const picture=profileOriginal ? "/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp" : (image ?? visualPage?.image ?? undefined);
   const titleId=id||"page-title";
   const clearLeft=Boolean(picture && (picture.includes("/user-approved-six/") || picture.includes("cooperation-hero-20260917")));
   const ownerOriginal=Boolean(picture?.includes("eric-page-owner-original.png") || picture?.includes("portrait-stt-20261101.webp" ) || picture?.includes("portrait-stt-20261102-hd.webp"));
@@ -61,14 +61,14 @@ export default function GovernedHero({kicker,title,subtitle,lead,image,id,childr
   // All four founder locales share the same photo-safe component and unchanged image.
   if (profileHires && picture) return <>
     {profileLocale&&<style>{localizedProfileStyles}</style>}
-    <section className="stt-intact-hero" aria-labelledby={titleId} data-profile-locale={profileLocale} data-founder-visual-version="20261106-original-8946x6330">
+    <section className="stt-intact-hero" aria-labelledby={titleId} data-profile-locale={profileLocale} data-founder-visual-version="20261222-original-1344x756">
       <div className="stt-intact-hero__stage">
         <img
           className="stt-intact-hero__image"
           src={picture}
           alt={portraitAlt}
-          width={8946}
-          height={6330}
+          width={1344}
+          height={756}
           fetchPriority="high"
           decoding="async"
         />

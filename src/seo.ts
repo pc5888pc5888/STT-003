@@ -93,7 +93,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/en/eric-chuang": {
     title: "Eric Chuang, Ph.D. | STT Governance",
     description: "Founder and CEO of STT Governance, focusing on governance interpretation, institutional design and major decisions.",
-    image: "/visual-approved/portrait-stt-20261102-hd.webp",
+    image: "/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp",
     label: "Eric Chuang, Ph.D.",
     language: "en",
     locale: "en_US",
@@ -101,7 +101,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/ja/eric-chuang": {
     title: "莊鈞翔博士｜STT Governance",
     description: "STT Governance創設者・CEO。重大意思決定、企業統治、家族承継、AIガバナンスの判断と制度設計。",
-    image: "/visual-approved/portrait-stt-20261102-hd.webp",
+    image: "/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp",
     label: "莊鈞翔博士",
     language: "ja",
     locale: "ja_JP",
@@ -109,7 +109,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/ko/eric-chuang": {
     title: "좡쥔샹 박사 | STT Governance",
     description: "STT Governance 창립자 겸 CEO. 중대한 의사결정, 기업 및 가족 거버넌스와 AI 거버넌스의 제도 설계.",
-    image: "/visual-approved/portrait-stt-20261102-hd.webp",
+    image: "/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp",
     label: "좡쥔샹 박사",
     language: "ko",
     locale: "ko_KR",
@@ -117,7 +117,7 @@ export const FORMAL_META: Record<string, MetaRecord> = {
   "/eric-chuang": {
     title: "莊鈞翔博士｜治理判讀與制度設計｜STT Governance",
     description: "莊鈞翔博士為 STT Governance 創辦人暨執行長，研究與實務聚焦企業策略、公司治理與法遵、家族企業接班及 AI 治理。",
-    image: "/visual-approved/portrait-stt-20261102-hd.webp",
+    image: "/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp",
     label: "莊鈞翔博士",
   },
   "/institutions": {
@@ -552,7 +552,7 @@ export function applyGovernedMetadata(pathname: string) {
       name: AUTHOR_PROFILE.chineseName,
       alternateName: AUTHOR_PROFILE.englishName,
       url: canonical,
-      image: `${STT_CANONICAL_ORIGIN}/visual-approved/portrait-stt-20261102-hd.webp`,
+      image: `${STT_CANONICAL_ORIGIN}/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp`,
       jobTitle: AUTHOR_PROFILE.positions[0],
       affiliation: {
         "@type": "Organization",

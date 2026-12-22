@@ -16,7 +16,7 @@ export default function PortraitClosing({ id, lang, eyebrow, title, description,
   return (
     <section id={id} lang={lang} className="portrait-closing" aria-labelledby={`${id}-heading`}>
       <div className="portrait-closing__art" aria-hidden="true">
-        <img src={image} width="2048" height="969" alt="" loading="lazy" decoding="async" />
+        <img src={image} width="1472" height="697" alt="" loading="lazy" decoding="async" />
       </div>
       <div className="portrait-closing__copy">
         <p className="portrait-closing__eyebrow">{eyebrow}</p>

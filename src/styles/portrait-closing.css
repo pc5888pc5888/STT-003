@@ -1,11 +1,10 @@
-/* The owner-supplied artwork is served unchanged at its original aspect ratio.
-   A soft reading surface covers the embedded STT lettering so each institution
-   can render its own selectable, accessible text over the same composition. */
+/* The 2026-12-22 owner-supplied clean artwork is served unchanged at 1472:697.
+   Existing accessible copy is retained; the original no longer needs a lettering mask. */
 #root main .portrait-closing {
   position: relative;
   display: flex;
   align-items: flex-start;
-  min-height: 47.314453125vw;
+  min-height: 47.3505434783vw;
   padding: 0;
   border-top: 1px solid #dfd1bd;
   background: #fcf5eb;
@@ -29,10 +28,7 @@
   object-fit: contain;
 }
 .portrait-closing__art::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, #fcf8f1 0%, #fcf5eb 48%, #fcf3e7 55%, transparent 63%);
+  content: none;
 }
 #root .portrait-closing__copy {
   /* STT homepage text origin: 56px from the left, 180px from the top.
@@ -122,9 +118,6 @@
   #root main .portrait-closing h2 { font-size: 28px !important; line-height: 1.48 !important; }
   #root main .portrait-closing .portrait-closing__lead { max-width: 42em; }
   .portrait-closing__art { position: relative; z-index: 0; margin: 0; }
-  .portrait-closing__art::after {
-    background: linear-gradient(180deg, #fcf5eb, transparent 22%), linear-gradient(90deg, #fcf5eb 0%, #fcf5eb 55%, transparent 63%);
-  }
 }
 @media (max-width: 560px) {
   #root main .portrait-closing .portrait-closing__eyebrow { margin-bottom: 17px; }

@@ -31,6 +31,6 @@ export default function HomeClosing({ lang }: { lang: keyof typeof copy }) {
   const content = copy[lang];
   return <PortraitClosing id="governance-engagement" lang={lang}
     eyebrow="GOVERNANCE ENGAGEMENT" title={content.title} description={content.description}
-    image="/visual-approved/closing/stt-engagement-20261118.jpg"
+    image="/visual-approved/portraits-20261222/stt-home-hands-folded-original.webp"
     action={{ to: content.to, label: content.label }} />;
 }

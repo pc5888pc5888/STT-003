@@ -83,14 +83,14 @@ export const PAGE_PRESENTATION: Record<string, PagePresentation> = {
       "創辦人暨執行長｜莊鈞翔博士"
     ],
     "type": 1,
-    "image": "/visual-approved/portrait-stt-20261102-hd.webp",
+    "image": "/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp",
     "originalTitle": "創辦人暨執行長｜莊鈞翔博士",
     "context": null,
     "portrait": true,
     "byline": AUTHOR_PROFILE.englishName,
     "bylineBefore": false,
-    "imageWidth": 3344,
-    "imageHeight": 1882
+    "imageWidth": 1344,
+    "imageHeight": 756
   },
   "/institutions": {
     "lines": [

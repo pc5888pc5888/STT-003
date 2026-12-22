@@ -69,7 +69,7 @@ export function EricPage(){
       title="創辦人暨執行長｜莊鈞翔博士"
       subtitle="Corporate Governance Strategist & GRC Architect｜企業治理策略家暨治理、風險與法遵制度設計專家"
       lead="以治理理解企業，以制度承接決策，以技術延伸治理能力。"
-      image="/visual-approved/portrait-stt-20261102-hd.webp"
+      image="/visual-approved/portraits-20261222/stt-founder-arms-crossed-original.webp"
       imageFit="contain"
       imagePosition="right bottom"
       id="eric-title"
