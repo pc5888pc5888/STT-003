@@ -28,7 +28,13 @@ export function JapaneseShell({children}:{children:ReactNode}){
   useEffect(()=>{
     setMenuOpen(false);
     applyGovernedMetadata(location.pathname);
-    const frame=requestAnimationFrame(()=>window.scrollTo({top:0,behavior:"instant"}));
+    const frame=requestAnimationFrame(()=>{
+      if(location.pathname==="/ja/eric-chuang" && /^#profile-(overview|positions|expertise|publications|training|engagement)$/.test(location.hash)){
+        const target=document.getElementById(location.hash.slice(1));
+        if(target){target.scrollIntoView({block:"start",behavior:"instant"});return;}
+      }
+      window.scrollTo({top:0,behavior:"instant"});
+    });
     return()=>cancelAnimationFrame(frame);
   },[location.pathname]);
 
