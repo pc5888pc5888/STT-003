@@ -1,0 +1,415 @@
+/* STT / GCSDA shared presentation contract, 2026-12-23.
+ * Keep this file byte-identical on both release branches.
+ * This named layer deliberately takes precedence over legacy, unlayered
+ * !important page rules and article styles inserted after initial rendering.
+ * Content, routing, original artwork, image geometry and form behavior remain
+ * owned by their existing components. No generated image or content replacement.
+ */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap");
+
+@layer governance-visual-system {
+  :root {
+    --visual-serif: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", "PMingLiU", Georgia, serif;
+    --visual-sans: "Noto Sans TC", "Noto Sans CJK TC", Inter, system-ui, sans-serif;
+    --visual-ink: #0B2345;
+    --visual-accent: #965632;
+    --visual-gold: #D7B27F;
+    --visual-secondary: #5A321B;
+    --visual-paper: #F8F6EF;
+    --visual-card: #fffdf9;
+    --visual-h1: 48px;
+    --visual-h2: 28px;
+    --visual-h3: 22px;
+    --visual-body: 17px;
+    --visual-body-line: 1.95;
+    --visual-card-text: 16px;
+    --visual-meta: 14px;
+    --visual-kicker: 11px;
+    --visual-ui: 15px;
+  }
+
+  :where(#root, #root .stt-g0-shell, #root .g4, #app) {
+    --gov-serif: var(--visual-serif) !important;
+    --gov-sans: var(--visual-sans) !important;
+    --cis-serif: var(--visual-serif) !important;
+    --cis-ui: var(--visual-sans) !important;
+    --cis-paper: var(--visual-paper) !important;
+    --cis-white: var(--visual-card) !important;
+    --cis-ink: var(--visual-ink) !important;
+    --cis-muted: var(--visual-secondary) !important;
+    --cis-gold: var(--visual-accent) !important;
+    --cis-line: var(--visual-gold) !important;
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-body) !important;
+    line-height: var(--visual-body-line) !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root .g4) {
+    --ink: var(--visual-ink) !important;
+    --muted: var(--visual-secondary) !important;
+    --gold: var(--visual-gold) !important;
+    --gold2: var(--visual-accent) !important;
+    --paper: var(--visual-paper) !important;
+    --line: var(--visual-gold) !important;
+  }
+
+  /* Editorial hierarchy: section titles are serif; reading and UI are sans. */
+  :where(#root main, #app) :where(h1, h2) {
+    font-family: var(--visual-serif) !important;
+    font-weight: 500 !important;
+    letter-spacing: 0 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root main, #app) h1 {
+    font-size: var(--visual-h1) !important;
+    line-height: 1.38 !important;
+  }
+  :where(#root main, #app) h2 {
+    font-size: var(--visual-h2) !important;
+    line-height: 1.55 !important;
+  }
+  :where(#root main, #app) h3 {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-h3) !important;
+    line-height: 1.55 !important;
+    font-weight: 500 !important;
+    letter-spacing: 0 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root main, #app) :where(h4, h5, h6) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-body) !important;
+    font-weight: 600 !important;
+    line-height: 1.8 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root main, #app) :where(p, li, dd, dt, blockquote) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-body) !important;
+    font-weight: 400 !important;
+    line-height: var(--visual-body-line) !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root, #app) :where(a, button, input, select, textarea, label, summary, small, figcaption) {
+    font-family: var(--visual-sans) !important;
+  }
+  :where(#root main, #app) :where(p, li, dd, dt, blockquote) :where(span, font, b, strong, i, em, a) {
+    font-family: inherit !important;
+    font-size: inherit !important;
+    line-height: inherit !important;
+    color: inherit !important;
+  }
+  :where(#root main, #app) :where(h1, h2, h3, h4) :where(a, span, strong, em) {
+    font-family: inherit !important;
+    font-size: inherit !important;
+    line-height: inherit !important;
+    color: inherit !important;
+  }
+  :where(#root main, #app) :where(p, li, dd, dt, blockquote) :where(strong, b) {
+    font-weight: 600 !important;
+  }
+  :where(#root main, #app) a { color: var(--visual-accent) !important; }
+
+  /* Non-heading markup used for the same card and record roles. */
+  :where(#root) :is(
+    .stt-inst-grid > article > strong, .stt-g2-index strong, .stt-g4-index strong,
+    .g4-card h2, .g4-value h2, .g4-note h2,
+    .author-section-title, .author-name-zh, .rel-title,
+    .g4-membership-flow-item strong
+  ) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-h3) !important;
+    font-weight: 500 !important;
+    line-height: 1.55 !important;
+    letter-spacing: 0 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root) :is(.author-heading, [data-stt-prose-role="heading"]) {
+    font-family: var(--visual-serif) !important;
+    font-size: var(--visual-h2) !important;
+    font-weight: 500 !important;
+    line-height: 1.55 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root) :is(.g4-row > div, .g4-founder-record-row > div, .g4-founder-course-name,
+    .g4-founder-management-title, .stt-profile-professional-title, .g4-founder-professional-subtitle) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-body) !important;
+    font-weight: 400 !important;
+    line-height: var(--visual-body-line) !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root) :is(.stt-profile-course-group summary, .g4-founder-course-group__title) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-body) !important;
+    font-weight: 600 !important;
+    line-height: 1.8 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root) :is(.stt-inst-grid, .stt-profile-expertise-grid,
+    .g4-card, .g4-value, .g4-person, .g4-founder-domain, .g4-founder-credential,
+    .g4-founder-qualification-summary, .gcsda-navigator-card) p,
+  :where(#root) .author-list-line {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-card-text) !important;
+    line-height: 1.9 !important;
+    color: var(--visual-ink) !important;
+  }
+
+  /* Metadata stays subordinate on both platforms, including newer profiles. */
+  :where(#root, #app) :is(
+    figcaption, .lib-meta, .stt-profile-updated, .stt-profile-course-count,
+    .stt-profile-course-status, .stt-profile-course-source,
+    .stt-intact-hero__byline, .gcsda-intact-hero__byline,
+    .g4-founder-record-date, .g4-founder-original-label,
+    .g4-founder-course-group__count, .g4-founder-course-group__status,
+    .g4-founder-course-translation, .g4-founder-course-status, .g4-founder-learning-source,
+    .g4-founder-learning-heading p, .g4-person small, .g4-event time,
+    .g4-row > b, .g4-step > b, .g4-badge, .g4-line-qr > span,
+    .g4-form-step-indicator > span, .g4-form-summary > span,
+    .g4-form-choice-block small, .g4-privacy-mini, .g4-line-boundary,
+    .gcsda-navigator-form__meta > span,
+    .author-name-en, .author-mini, .rel-link,
+    .stt-archive-meta, .stt-article-meta, .stt-library-meta,
+    .stt-archive-publication, .stt-archive-source,
+    .step-label, .soft-note, .tip, .answer-meta, .save-state, .optional-note,
+    .backup-note, .post-submit-note
+  ) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-meta) !important;
+    font-weight: 400 !important;
+    line-height: 1.8 !important;
+    color: var(--visual-secondary) !important;
+  }
+  :where(#root, #app) :is(.soft-note, .optional-note, .backup-note, .post-submit-note) p {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-meta) !important;
+    line-height: 1.8 !important;
+    color: var(--visual-secondary) !important;
+  }
+  :where(#root, #app) :is(
+    .cis-kicker, .stt-g1-kicker, .stt-g2-kicker, .stt-g3-kicker, .stt-g4-kicker,
+    .stt-inst-kicker, .stt-insights-kicker, .g4-kicker, .stt-library-kicker,
+    .stt-archive-kicker, .research-eyebrow, .research-section-kicker,
+    .stt-intact-hero__kicker, .gcsda-intact-hero__kicker,
+    .g4-founder-perspectives, .author-topline, .rel-label, .eyebrow,
+    .portrait-closing__eyebrow, .g4-founder-domain__meta, .g4-card > span, .g4-value > span,
+    .stt-g3-step > header > small, .stt-g4-engagement-row__head > p
+  ) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-kicker) !important;
+    font-weight: 600 !important;
+    line-height: 1.8 !important;
+    letter-spacing: .12em !important;
+    color: var(--visual-accent) !important;
+  }
+
+  /* Same navigation and control grammar; each logo keeps its own aspect ratio. */
+  :where(#root) :is(.stt-g0-nav-link, .g4-nav > a) {
+    font-family: var(--visual-sans) !important;
+    font-weight: 500 !important;
+    line-height: 1.45 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root) :is(.stt-g0-nav-link.is-active, .g4-nav > a.active, .g4-nav > a[aria-current="page"]) {
+    color: var(--visual-accent) !important;
+  }
+  :where(#root) :is(.stt-g0-nav-link.is-active, .g4-nav > a.active, .g4-nav > a[aria-current="page"])::after {
+    background: var(--visual-accent) !important;
+  }
+  :where(#root) :is(.stt-g0-lang-cluster a, .g4-lang-switch, .g4-lang-top) {
+    font-family: var(--visual-sans) !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+    color: var(--visual-secondary) !important;
+  }
+  :where(#root) :is(.stt-g0-mobile-menu a, .g4-drawerpanel > a, .g4-drawerpanel > button:not(.g4-close)),
+  #portable-navigation nav a {
+    font-family: var(--visual-sans) !important;
+    font-size: 17px !important;
+    font-weight: 500 !important;
+    line-height: 1.8 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root, #app) :is(button, .cis-actions > a, .g4-actions > a,
+    .stt-profile-actions > a, .gcsda-record-actions a) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-ui) !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+  }
+  :where(#root) :is(.cis-actions > a, .g4-actions > a, .g4-actions > button, .gcsda-record-actions a),
+  :where(#app) .ghost {
+    color: var(--visual-ink) !important;
+    border-color: var(--visual-accent) !important;
+    border-radius: 999px !important;
+    background: transparent !important;
+  }
+  :where(#root) :is(.stt-g0-primary-cta, .g4-head-cta,
+    .cis-actions > .cis-primary, .g4-actions > .primary,
+    .stt-profile-primary-link, .g4-drawer-join, .stt-intake-page button[type="submit"],
+    .g4-membership-form button[type="submit"], .g4-form-nav button:not(.is-secondary),
+    .gcsda-navigator-form button, .portrait-closing__action),
+  :where(#app) .primary {
+    font-family: var(--visual-sans) !important;
+    font-weight: 600 !important;
+    color: var(--visual-ink) !important;
+    background: var(--visual-gold) !important;
+    border: 1px solid var(--visual-gold) !important;
+    border-radius: 999px !important;
+    box-shadow: none !important;
+  }
+  :where(#root) :is(.stt-g0-primary-cta, .g4-head-cta) {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+  }
+  :where(#root) :is(.stt-g0-primary-cta, .g4-head-cta, .cis-actions > a,
+    .g4-actions > a, .g4-actions > button, .stt-profile-primary-link):is(:hover, :focus-visible),
+  :where(#app) :is(.primary, .ghost):is(:hover, :focus-visible) {
+    background: var(--visual-accent) !important;
+    color: #fff !important;
+    border-color: var(--visual-accent) !important;
+  }
+  :where(#root, #app) :where(input, select, textarea) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-body) !important;
+    font-weight: 400 !important;
+    line-height: 1.8 !important;
+    color: var(--visual-ink) !important;
+    accent-color: var(--visual-accent) !important;
+  }
+  :where(#root, #app) label,
+  :where(#root) :is(.g4-membership-form label > span, .g4-form-choice-block legend,
+    .g4-choice > span, .g4-consent > span) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-body) !important;
+    line-height: 1.8 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root, #app) :where(a, button, input, select, textarea, summary):focus-visible {
+    outline-color: var(--visual-accent) !important;
+  }
+  :where(#root) :is(.stt-g0-footer, .g4-footer) {
+    background: var(--visual-paper) !important;
+    color: var(--visual-ink) !important;
+    border-color: var(--visual-gold) !important;
+  }
+  :where(#root) :is(.stt-g0-footer, .g4-footer) :is(p, a, button, small, span) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-meta) !important;
+    font-weight: 400 !important;
+    line-height: 1.8 !important;
+    color: var(--visual-secondary) !important;
+  }
+  #site-footer.institutional-footer {
+    --footer-ink: var(--visual-ink) !important;
+    --footer-link: var(--visual-ink) !important;
+    --footer-accent: var(--visual-accent) !important;
+    --footer-rule: var(--visual-gold) !important;
+    background: var(--visual-paper) !important;
+    color: var(--visual-ink) !important;
+  }
+  #site-footer .footer-identity strong {
+    font-family: var(--visual-serif) !important;
+    font-size: var(--visual-h3) !important;
+    font-weight: 500 !important;
+    line-height: 1.55 !important;
+    color: var(--visual-ink) !important;
+  }
+  #site-footer :is(.footer-identity p, .footer-entries a, .footer-entries button,
+    .footer-base a, .footer-base button) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-meta) !important;
+    font-weight: 400 !important;
+    line-height: 1.8 !important;
+    color: var(--visual-ink) !important;
+  }
+  #site-footer .footer-identity p { color: var(--visual-secondary) !important; }
+  #site-footer :is(a, button):hover { color: var(--visual-accent) !important; }
+  #site-footer .footer-group :is(h2, summary) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-meta) !important;
+    font-weight: 600 !important;
+    line-height: 1.8 !important;
+    color: var(--visual-accent) !important;
+  }
+  :where(#root) .g4-founder-stat > strong {
+    font-family: var(--visual-serif) !important;
+    font-size: 48px !important;
+    font-weight: 400 !important;
+    line-height: 1 !important;
+    color: var(--visual-accent) !important;
+  }
+  :where(#root) .g4-founder-stat > span {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-card-text) !important;
+    font-weight: 500 !important;
+    line-height: 1.8 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root) :is(.g4-form-notice > strong, .g4-form-summary strong) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-body) !important;
+    font-weight: 600 !important;
+    line-height: 1.8 !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root) .g4-form-nav button.is-secondary {
+    color: var(--visual-ink) !important;
+    background: transparent !important;
+    border-color: var(--visual-accent) !important;
+    border-radius: 999px !important;
+  }
+
+  /* Imported publication layouts retain their original artwork and structure. */
+  :where(#root) :is(.related-dark, .gateway, .tags, .copyright) {
+    background: var(--visual-ink) !important;
+    color: var(--visual-paper) !important;
+  }
+  :where(#root) :is(.related-dark, .gateway, .tags, .copyright) :is(p, a, div, span, strong, h2, h3, li) {
+    color: var(--visual-paper) !important;
+  }
+  :where(#root) :is(.related-dark, .gateway) :is(.rel-label, .gw-title, .gw-en) {
+    color: var(--visual-gold) !important;
+  }
+  :where(#root) .related-dark .rel-title { color: var(--visual-paper) !important; }
+  :where(#root) :is(.copyright, .tags) {
+    font-family: var(--visual-sans) !important;
+    font-size: var(--visual-meta) !important;
+    line-height: 1.8 !important;
+  }
+  :where(#root) :is(.author-shell-current-v23, .related-light) {
+    background: var(--visual-paper) !important;
+    color: var(--visual-ink) !important;
+  }
+  :where(#root) :is(.author-card, .publication-card) {
+    background: var(--visual-card) !important;
+    color: var(--visual-ink) !important;
+  }
+  /* Status meanings must not be recolored as ordinary editorial copy. */
+  :where(#root, #app) :is(.g4-form-error, .gcsda-navigator-warning, .cis-form-status,
+    .submit-status.error, [role="alert"]) { color: #854021 !important; }
+  :where(#root, #app) :is(.g4-form-status, .submit-status.success) { color: #245B42 !important; }
+
+  @media (min-width: 1400px) {
+    :where(#root) :is(.stt-g0-nav-link, .g4-nav > a:not(.g4-lang-switch)) { font-size: 13px !important; }
+    :where(html[lang="en"], html[lang="ja"], html[lang="ko"]) :is(.stt-g0-nav-link, .g4-nav > a:not(.g4-lang-switch)) { font-size: 11.75px !important; }
+  }
+  @media (min-width: 1121px) and (max-width: 1399px) {
+    :where(#root) :is(.stt-g0-nav-link, .g4-nav > a:not(.g4-lang-switch)) { font-size: 11.25px !important; }
+    :where(html[lang="en"], html[lang="ja"], html[lang="ko"]) :is(.stt-g0-nav-link, .g4-nav > a:not(.g4-lang-switch)) { font-size: 10.25px !important; }
+    :where(#root) :is(.stt-g0-primary-cta, .g4-head-cta) { font-size: 11.25px !important; }
+  }
+  @media (max-width: 1200px) { :root { --visual-h1: 36px; } }
+  @media (max-width: 560px) {
+    :root {
+      --visual-h1: 29px;
+      --visual-h2: 24px;
+      --visual-h3: 21px;
+      --visual-body: 16px;
+      --visual-body-line: 1.9;
+      --visual-ui: 14px;
+    }
+  }
+}
