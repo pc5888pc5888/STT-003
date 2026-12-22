@@ -180,6 +180,11 @@
 #root header,
 #root footer { background-color:#ffffff !important; color:#2a251f !important; }
 
+/* Let section headings reveal the existing page background. */
+#root main header {
+  background-color: transparent !important;
+}
+
 .scrollbar-none {
   -ms-overflow-style: none;
   scrollbar-width: none;
