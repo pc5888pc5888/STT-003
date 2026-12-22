@@ -37,7 +37,7 @@
 #root .stt-eric-page .stt-profile-management-list{padding-left:25px;}
 #root .stt-eric-page .stt-profile-management-list li{margin:18px 0;overflow-wrap:anywhere;}
 #root .stt-eric-page .stt-profile-actions{display:flex;gap:25px;align-items:center;flex-wrap:wrap;margin:32px 0;}
-#root .stt-eric-page .stt-profile-primary-link{display:inline-block;padding:12px 24px;background:#79562c;color:#fff;text-decoration:none;}
+#root .stt-eric-page .stt-profile-primary-link{display:inline-block;padding:12px 24px;background:#79562c;color:#fff!important;text-decoration:none;}
 #root .stt-eric-page .stt-profile-contact{font-style:normal;display:flex;flex-wrap:wrap;gap:16px 30px;font-size:16px;}
 #root .stt-eric-page .stt-profile-contact a{overflow-wrap:anywhere;}
 #root .stt-eric-page .stt-profile-navigation a:focus-visible,#root .stt-eric-page .stt-profile-reading summary:focus-visible,#root .stt-eric-page .stt-profile-course-group summary:focus-visible{outline:2px solid #79562c;outline-offset:5px;}
