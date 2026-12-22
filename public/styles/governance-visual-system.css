@@ -109,6 +109,8 @@
     font-weight: 600 !important;
   }
   :where(#root main, #app) a { color: var(--visual-accent) !important; }
+  :where(#root main, #app) :is(h1, h2, h3) a { color: inherit !important; }
+  :where(#root) [data-stt-prose-role="heading"] :is(strong, b) { font-weight: inherit !important; }
 
   /* Non-heading markup used for the same card and record roles. */
   :where(#root) :is(
@@ -172,6 +174,7 @@
     .author-name-en, .author-mini, .rel-link,
     .stt-archive-meta, .stt-article-meta, .stt-library-meta,
     .stt-archive-publication, .stt-archive-source,
+    :where(#submit-status),
     .step-label, .soft-note, .tip, .answer-meta, .save-state, .optional-note,
     .backup-note, .post-submit-note
   ) {
@@ -387,10 +390,16 @@
     background: var(--visual-card) !important;
     color: var(--visual-ink) !important;
   }
+  :where(#root) .stt-article-body :is([style*="background-color:#2980b9" i],
+    [style*="background-color: #2980b9" i], [style*="background-color:#3498db" i],
+    [style*="background-color: #3498db" i]) {
+    background-color: var(--visual-gold) !important;
+    color: var(--visual-ink) !important;
+  }
   /* Status meanings must not be recolored as ordinary editorial copy. */
   :where(#root, #app) :is(.g4-form-error, .gcsda-navigator-warning, .cis-form-status,
     .submit-status.error, [role="alert"]) { color: #854021 !important; }
-  :where(#root, #app) :is(.g4-form-status, .submit-status.success) { color: #245B42 !important; }
+  :where(#root, #app) :is(.g4-form-status, .submit-status.success, #success-message) { color: #245B42 !important; }
 
   @media (min-width: 1400px) {
     :where(#root) :is(.stt-g0-nav-link, .g4-nav > a:not(.g4-lang-switch)) { font-size: 13px !important; }
