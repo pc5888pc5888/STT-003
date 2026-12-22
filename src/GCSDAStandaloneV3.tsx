@@ -1,4 +1,5 @@
 import GCSDAHomeClosing from "./components/GCSDAHomeClosing";
+import { FounderCurrentPositions, FounderProfessionalIntroduction, FounderTrainingRecord } from "./components/GCSDAFounderProfile";
 import InstitutionalFooter from "./components/InstitutionalFooter";
 // GCSDA independent institutional CIS; shared STT/GCSDA responsive and editorial design contract, with independent brand assets, content, routes and legal identity.
 import GovernedHero from "./components/GovernedHero";
@@ -144,23 +145,6 @@ const founderDomains = [
   ["策略與營運治理", "將企業策略、營運風險與組織責任放在同一治理脈絡中理解。"],
   ["永續與減碳治理", "連結 ESG、減碳管理與企業長期治理能力。"],
   ["AI 與數位治理", "關注 AI 能力、限制、人機責任與企業數位治理邊界。"],
-] as const;
-
-const founderSelectedBackground: ReadonlyArray<readonly [string, ReactNode]> = [
-  ["AI／數位治理", <>深耕前沿 AI 架構與動態工作流治理，已實質推進並完成 <strong>21 項 Anthropic AI / Claude 核心技術學程</strong>（涵蓋 Platform、Code、API、Amazon Bedrock、Google Vertex AI、AI Fluency、MCP、Agent Skills 與 Subagents ），並取得 <strong>Google for Education | Gemini Certified Educator</strong> 專家資格。</>],
-  ["永續／減碳", <>聚焦企業綠色轉型與淨零路徑，具備<strong>永續發展碳管理（SDCMM）甲級管理師</strong>、<strong>ESG 不動產淨零（RENZM）甲級管理師</strong>，以及<strong>中華經濟研究院綠色經濟研究中心減碳管理師</strong>等實質專業資格。</>],
-  ["法遵／勞資治理", <>落實法律架構於組織實務的合規重構，具備<strong>兩岸勞資法務管理甲級管理師</strong>資歷；相關專業訓練課程均通過 <strong>TÜV Rheinland（德國萊因）</strong> 之嚴謹審查與認證。</>],
-] as const;
-
-const founderPositions = [
-  "策略智庫數媒出版｜創辦人暨執行長",
-  "策略智庫數媒新聞｜法遵長暨營運長",
-  "策略智庫數媒新聞｜專家評論發行人",
-  "中華企業策略永續發展學會｜創會理事長",
-  "臺灣厝文化發展協會｜永續長",
-  "數位媒體法遵暨審查委員會｜主委",
-  "Ｍ傳媒法律策略專欄｜特約評論",
-  "逢甲大學商學院｜兼任助理教授",
 ] as const;
 
 const founderSelectedPublications = [
@@ -325,13 +309,16 @@ function Home(){return <><GovernedHero kicker="GCSDA · NATIONAL PROFESSIONAL AS
 
 function About(){return <div className="g4-page"><PageHead eyebrow="INSTITUTIONAL IDENTITY" title="讓企業、專業與學術在治理議題上，形成可以持續對話的正式共同體。" lead="GCSDA 以公司治理法遵、企業策略、風險控管、跨界交流與永續發展為核心，透過正式社團制度，把一次性交流轉化為可以逐年累積的組織與知識。"/><section className="g4-section"><div className="g4-wrap"><div className="g4-list">{charterHighlights.slice(0,3).map(([a,b])=><div className="g4-row" key={a}><b>{a}</b><div>{b}</div></div>)}<div className="g4-row"><b>法定立案</b><div>內政部 114/8 台內團字第 1140030747 號。</div></div></div><div className="g4-note"><h2>機構獨立性聲明｜INSTITUTIONAL INDEPENDENCE</h2><p><strong>中華企業策略永續發展學會 GCSDA 與策略智庫智慧治理 STT Governance 為各自獨立之法人主體。</strong></p><p>雙方於治理知識、活動與內容上建立策略合作；然而，<strong>GCSDA 之會員大會、理監事會、章程與法定責任均維持自主運作，不由 STT Governance 取代</strong>；同理，<strong>STT Governance</strong> 亦不因業務連結而成為 <strong>GCSDA</strong> 之法定機關，雙方權責分明。</p></div></div></section></div>}
 
-function FounderChairman(){return <div className="g4-page g4-founder-page g4-founder-editorial">
+function FounderChairman(){return <div className="g4-page g4-founder-page g4-founder-editorial g4-founder-profile-20261222">
   <PageHead
     eyebrow=""
     title="創會理事長｜莊鈞翔博士"
     subtitle="中華企業策略永續發展學會｜創會理事長"
     lead="莊鈞翔博士為中華企業策略永續發展學會創會理事長。創會的核心，不是增加一個活動平台，而是讓企業、專業與學術在治理議題上形成可以持續累積的正式共同體。"
   />
+
+  <FounderProfessionalIntroduction locale="zh" />
+  <FounderCurrentPositions locale="zh" />
 
   <section className="g4-section g4-founder-section g4-founder-section--vision">
     <div className="g4-wrap g4-founder-split">
@@ -380,26 +367,7 @@ function FounderChairman(){return <div className="g4-page g4-founder-page g4-fou
         </div>
         <p className="g4-lead">本章節僅臚列與本學會「創會宗旨、學術脈絡及核心治理」直接關聯之代表性資歷，為秉持誠信揭露原則，所有學程研習、專業資格與認證成果，均依其客觀實質屬性分項獨立呈現；我們深信，嚴謹的資訊揭露是法遵精神的基石，更是實踐「策略為先、治理為本、管理為終」之核心。</p>
       </div>
-      <div className="g4-founder-credential-grid">
-        {founderSelectedBackground.map(([title,description],index)=><article className="g4-founder-credential" key={title}>
-          <div className="g4-founder-credential__index">{String(index+1).padStart(2,"0")}</div>
-          <h3>{title}</h3>
-          <div className="g4-founder-credential__body">{description}</div>
-        </article>)}
-      </div>
-    </div>
-  </section>
-
-  <section className="g4-section soft g4-founder-section g4-founder-section--record">
-    <div className="g4-wrap g4-founder-record">
-      <header className="g4-founder-record__head">
-        <div className="g4-kicker">CURRENT POSITION</div>
-        <h2 className="g4-title">現任職務</h2>
-      </header>
-      <div>
-        <div className="g4-founder-record-list">{founderPositions.map((position,index)=><div className="g4-founder-record-row" key={position}><b>{String(index+1).padStart(2,"0")}</b><div>{position}</div></div>)}</div>
-        <p className="g4-lead g4-founder-record-note">上述職務分屬各自機構或法人，列示僅表示莊鈞翔博士之現任職務，不代表各機構均由莊博士創設、亦不代表均屬 GCSDA 或 STT Governance 所有；Ｍ傳媒為外部第三方媒體。</p>
-      </div>
+      <FounderTrainingRecord locale="zh" />
     </div>
   </section>
 

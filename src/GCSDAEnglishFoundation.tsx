@@ -1,4 +1,5 @@
 import GCSDAHomeClosing from "./components/GCSDAHomeClosing";
+import { FounderCurrentPositions, FounderEnglishGovernanceDomains, FounderEnglishPublications, FounderProfessionalIntroduction, FounderTrainingRecord } from "./components/GCSDAFounderProfile";
 import InstitutionalFooter from "./components/InstitutionalFooter";
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
@@ -258,7 +259,7 @@ export function GCSDAEnglishGovernance(){
 
 
 export function GCSDAEnglishFounderChairman(){
-  return <div className="g4-page g4-en-page g4-founder-page">
+  return <div className="g4-page g4-en-page g4-founder-page g4-founder-editorial g4-founder-profile-20261222">
     <GovernedHero
       kicker="FOUNDING CHAIRMAN"
       title="Founding Chairman | Chuang Chun-Hsiang, Ph.D."
@@ -266,15 +267,46 @@ export function GCSDAEnglishFounderChairman(){
       lead="Dr. Chuang Chun-Hsiang serves as the founding chairman of GCSDA. The founding purpose is not to add another event platform, but to build a durable professional community in which enterprise, professional and academic participants can develop a shared language for governance."
       image={VISUALS["/en/founder-chairman"]}
     />
-    <Section kicker="FOUNDING VISION" title="Professional exchange becomes durable only when it enters an institutional structure.">
-      <p className="g4-lead">Major enterprise questions increasingly cross strategy, law, finance, succession, authority, sustainability, digital transformation and AI. GCSDA was established as a standing professional platform where different disciplines can collaborate while retaining their own qualifications, duties and accountability.</p>
-      <p className="g4-lead">The objective is not to combine professions into an all-purpose advisory identity. It is to make cross-disciplinary exchange more useful by keeping roles and responsibility boundaries explicit.</p>
-    </Section>
-    <Section kicker="INSTITUTIONAL BOUNDARY" title="The founding chairman provides direction; the association's formal institutions govern authority." soft>
-      <p className="g4-lead">The founding chairman represents the association's founding vision and institutional direction, but does not constitute the whole authority of GCSDA. Formal governance remains with the General Assembly, Board of Directors, Board of Supervisors, bylaws and formal association procedures.</p>
-      <p className="g4-lead">Dr. Chuang is also the founder of STT Governance. GCSDA and STT Governance may connect through governance knowledge, research and public content, while remaining separate institutional actors with separate membership, bylaws, governance and legal responsibilities.</p>
-      <div className="g4-actions"><Link className="primary" to="/founder-chairman">Open the formal Traditional Chinese profile</Link></div>
-    </Section>
+    <FounderProfessionalIntroduction locale="en" />
+    <FounderCurrentPositions locale="en" />
+    <section className="g4-section g4-founder-section g4-founder-section--vision">
+      <div className="g4-wrap g4-founder-split">
+        <header className="g4-founder-sectionhead">
+          <div className="g4-kicker">FOUNDING VISION</div>
+          <h2 className="g4-title">Professional exchange becomes durable only when it enters an institutional structure.</h2>
+          <span className="g4-founder-rule" aria-hidden="true" />
+        </header>
+        <div className="g4-founder-prose">
+          <p className="g4-lead">Major enterprise questions increasingly cross strategy, law, finance, succession, authority, sustainability, digital transformation and AI. GCSDA was established as a standing professional platform where different disciplines can collaborate while retaining their own qualifications, duties and accountability.</p>
+          <p className="g4-lead">The objective is not to combine professions into an all-purpose advisory identity. It is to make cross-disciplinary exchange more useful by keeping roles and responsibility boundaries explicit.</p>
+        </div>
+      </div>
+    </section>
+    <FounderEnglishGovernanceDomains />
+    <section className="g4-section g4-founder-section g4-founder-section--credentials">
+      <div className="g4-wrap">
+        <div className="g4-founder-credentials-intro">
+          <div><div className="g4-kicker">PROFESSIONAL BACKGROUND</div><h2 className="g4-title">Professional background</h2></div>
+          <p className="g4-lead">This record presents selected qualifications and learning relevant to the association's founding purpose, research context and governance focus. Courses, professional qualifications and certification outcomes are disclosed separately according to their actual nature, reflecting the association's emphasis on strategy, governance and responsible management.</p>
+        </div>
+        <FounderTrainingRecord locale="en" />
+      </div>
+    </section>
+    <FounderEnglishPublications />
+    <section className="g4-section soft g4-founder-section g4-founder-section--boundary">
+      <div className="g4-wrap g4-founder-split">
+        <header className="g4-founder-sectionhead">
+          <div className="g4-kicker">INSTITUTIONAL BOUNDARY</div>
+          <h2 className="g4-title">The founding chairman provides direction; the association's formal institutions govern authority.</h2>
+          <span className="g4-founder-rule" aria-hidden="true" />
+        </header>
+        <div className="g4-founder-prose">
+          <p className="g4-lead">The founding chairman represents the association's founding vision and institutional direction, but does not constitute the whole authority of GCSDA. Formal governance remains with the General Assembly, Board of Directors, Board of Supervisors, bylaws and formal association procedures.</p>
+          <p className="g4-lead">Dr. Chuang is also the founder of STT Governance. GCSDA and STT Governance may connect through governance knowledge, research and public content, while remaining separate institutional actors with separate membership, bylaws, governance and legal responsibilities.</p>
+          <div className="g4-actions"><Link className="primary" to="/founder-chairman">Open the formal Traditional Chinese profile</Link></div>
+        </div>
+      </div>
+    </section>
   </div>;
 }
 

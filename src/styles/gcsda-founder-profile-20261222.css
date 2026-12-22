@@ -1,0 +1,296 @@
+/* Candidate founder profile, 2026-12-22. Scoped to the two founder routes. */
+#root .g4 .g4-founder-profile-20261222 .g4-founder-professional-intro {
+  background:#fffdf9;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-professional-subtitle {
+  margin:24px 0 0;
+  font:400 15px/1.65 Georgia,serif;
+  color:#756b5d;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-perspectives {
+  margin:30px 0 0;
+  font:500 11px/1.9 Inter,system-ui,sans-serif;
+  letter-spacing:.13em;
+  color:#835c2e;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-record-date {
+  margin-top:20px;
+  font-size:14px;
+  line-height:1.8;
+  color:#756b5d;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-semantic-list {
+  padding:0;
+  margin:0;
+  list-style:none;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-original-label {
+  display:block;
+  margin-top:8px;
+  font-size:14px;
+  line-height:1.8;
+  color:#756b5d;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-learning-record {
+  margin-top:64px;
+  min-width:0;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-qualification-summary {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  border:1px solid #cdbb9e;
+  background:#fbfaf7;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-qualification-summary article {
+  min-width:0;
+  padding:30px 28px;
+  border-right:1px solid #cdbb9e;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-qualification-summary article:last-child {
+  border-right:0;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-qualification-summary p {
+  margin:14px 0 0;
+  color:#675e54;
+  font-size:15px;
+  line-height:1.8;
+  overflow-wrap:anywhere;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-qualification-summary .g4-founder-stat {
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  margin:0;
+  color:#2c271f;
+  font:500 19px/1.55 var(--gov-serif);
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-stat strong {
+  color:#835c2e;
+  font:400 48px/1 Georgia,serif;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-learning-total {
+  margin:0;
+  padding:24px 0;
+  border-bottom:1px solid #cdbb9e;
+  color:#675e54;
+  font-size:16px;
+  line-height:1.9;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-learning-total strong {
+  color:#3b352e;
+  font-weight:600;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-learning-heading {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,.8fr);
+  gap:30px;
+  align-items:end;
+  margin:56px 0 24px;
+}
+
+#root .g4 .g4-founder-profile-20261222 :is(.g4-founder-learning-heading,.g4-founder-management-record) h3 {
+  margin:0;
+  color:#2c271f;
+  font:500 23px/1.55 var(--gov-serif);
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-learning-heading p {
+  margin:10px 0 0;
+  color:#756b5d;
+  font-size:14px;
+  line-height:1.8;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group {
+  border-top:1px solid #cdbb9e;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group:last-child {
+  border-bottom:1px solid #cdbb9e;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group summary {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto 20px;
+  gap:24px;
+  align-items:center;
+  min-height:80px;
+  padding:22px 4px;
+  cursor:pointer;
+  list-style:none;
+  color:#3b352e;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group summary::-webkit-details-marker {
+  display:none;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group summary::after {
+  content:"+";
+  justify-self:center;
+  font:400 24px/1 Georgia,serif;
+  color:#835c2e;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group[open] summary::after {
+  content:"−";
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group summary:focus-visible {
+  outline:2px solid #835c2e;
+  outline-offset:4px;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group__title {
+  font:500 19px/1.6 var(--gov-serif);
+  overflow-wrap:anywhere;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group__count {
+  font:400 14px/1.6 Inter,system-ui,sans-serif;
+  color:#756b5d;
+  white-space:nowrap;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group__body {
+  padding:0 28px 28px;
+  background:#fbfaf7;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-group__status {
+  margin:0;
+  padding:22px 0 12px;
+  color:#835c2e;
+  font-size:14px;
+  line-height:1.7;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-list {
+  padding:0 0 0 25px;
+  margin:0;
+  color:#835c2e;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-list li {
+  padding:18px 0 18px 8px;
+  border-top:1px solid rgba(201,173,130,.35);
+  font-size:15px;
+  line-height:1.75;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-name {
+  color:#3b352e;
+  font-weight:500;
+  overflow-wrap:anywhere;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-translation {
+  display:block;
+  margin:6px 0 0;
+  color:#756b5d;
+  font-size:14px;
+  line-height:1.8;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-course-status {
+  display:block;
+  margin-top:10px;
+  color:#835c2e;
+  font-size:12px;
+  line-height:1.8;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-management-record {
+  margin-top:56px;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-management-list {
+  padding-left:24px;
+  margin:24px 0 0;
+  border-top:1px solid #cdbb9e;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-management-list li {
+  padding:20px 0 20px 8px;
+  border-bottom:1px solid rgba(201,173,130,.45);
+  font-size:16px;
+  line-height:1.85;
+  color:#675e54;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-management-title {
+  display:block;
+  margin-bottom:8px;
+  font-weight:500;
+  color:#3b352e;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-learning-source {
+  margin:28px 0 0;
+  font-size:13px;
+  line-height:1.85;
+  color:#756b5d;
+}
+
+#root .g4 .g4-founder-profile-20261222.g4-en-page .g4-lead {
+  text-indent:0!important;
+  text-align:left!important;
+}
+
+#root .g4 .g4-founder-profile-20261222.g4-en-page .g4-founder-prose .g4-lead {
+  text-indent:0!important;
+}
+
+#root .g4 .g4-founder-profile-20261222 .g4-founder-english-thesis {
+  margin:0;
+  font-size:17px;
+  line-height:1.9;
+}
+
+@media(max-width:760px) {
+  #root .g4 .g4-founder-profile-20261222 .g4-founder-qualification-summary,
+  #root .g4 .g4-founder-profile-20261222 .g4-founder-learning-heading {
+    grid-template-columns:1fr;
+  }
+  #root .g4 .g4-founder-profile-20261222 .g4-founder-qualification-summary article {
+    border-right:0;
+    border-bottom:1px solid #cdbb9e;
+  }
+  #root .g4 .g4-founder-profile-20261222 .g4-founder-qualification-summary article:last-child {
+    border-bottom:0;
+  }
+  #root .g4 .g4-founder-profile-20261222 .g4-founder-learning-heading {
+    gap:6px;
+  }
+  #root .g4 .g4-founder-profile-20261222 .g4-founder-course-group summary {
+    grid-template-columns:minmax(0,1fr) auto 16px;
+    gap:12px;
+  }
+  #root .g4 .g4-founder-profile-20261222 .g4-founder-course-group__title {
+    font-size:17px;
+  }
+  #root .g4 .g4-founder-profile-20261222 .g4-founder-course-group__count {
+    font-size:12px;
+  }
+  #root .g4 .g4-founder-profile-20261222 .g4-founder-course-group__body {
+    padding:0 16px 20px;
+  }
+  #root .g4 .g4-founder-profile-20261222 .g4-founder-learning-record {
+    margin-top:42px;
+  }
+}
