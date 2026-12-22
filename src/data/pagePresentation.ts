@@ -32,13 +32,13 @@ export const PAGE_PRESENTATION: Record<string, PagePresentation> = {
       "創會理事長｜莊鈞翔博士"
     ],
     "type": 1,
-    "image": "/images/portrait-gcsda-20261102-hd.webp",
+    "image": "/visual-approved/portraits-20261222/gcsda-founder-hands-in-pockets-original.webp",
     "originalTitle": "創會理事長｜莊鈞翔博士",
     "context": null,
     "portrait": true,
     "byline": "CHUANG CHUN HSIANG Ph.D.",
-    "imageWidth": 3344,
-    "imageHeight": 1882
+    "imageWidth": 1344,
+    "imageHeight": 756
   },
   "/governance": {
     "lines": [

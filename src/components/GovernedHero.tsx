@@ -19,7 +19,7 @@ export default function GovernedHero({ kicker, title, subtitle, lead, image, id,
   const lines = route === "/en/founder-chairman" ? ["Founding Chairman", "Chuang Chun-Hsiang, Ph.D."] : (page?.lines || [title]);
   const requestedPicture = image ?? page?.image ?? undefined;
   const profileOriginal = route === "/founder-chairman" || route === "/en/founder-chairman";
-  const picture = profileOriginal ? "/visual-approved/portrait-gcsda-20261106-8946x6330-original.png" : (requestedPicture === INCOMPLETE_HOME_DERIVATIVE ? COMPLETE_HOME_ART : requestedPicture);
+  const picture = profileOriginal ? "/visual-approved/portraits-20261222/gcsda-founder-hands-in-pockets-original.webp" : (requestedPicture === INCOMPLETE_HOME_DERIVATIVE ? COMPLETE_HOME_ART : requestedPicture);
   const titleId = id || "page-title";
   const clearLeft = picture?.includes("/user-approved-six/");
   const ownerOriginal = Boolean(picture?.includes("eric-page-owner-original.png") || picture?.includes("portrait-gcsda-20261101.webp") || picture?.includes("portrait-gcsda-20261102-hd.webp"));
@@ -28,14 +28,14 @@ export default function GovernedHero({ kicker, title, subtitle, lead, image, id,
 
   // Founder-only photo-safe rendering. The global cis-hero crop system is not used.
   if (profileHires && picture) return <>
-    <section className="gcsda-intact-hero" aria-labelledby={titleId} data-founder-visual-version="20261106-original-8946x6330">
+    <section className="gcsda-intact-hero" aria-labelledby={titleId} data-founder-visual-version="20261222-original-1344x756">
       <div className="gcsda-intact-hero__stage">
         <img
           className="gcsda-intact-hero__image"
           src={picture}
           alt="莊鈞翔博士雙手插袋肖像，完整保留原始照片構圖"
-          width={8946}
-          height={6330}
+          width={1344}
+          height={756}
           fetchPriority="high"
           decoding="async"
         />

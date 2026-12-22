@@ -140,22 +140,22 @@
   width:min(47%,760px);
 }
 
-/* Exact 8946x6330 owner original, 2026-11-06. No image processing. */
-#root .g4-founder-page .gcsda-intact-hero__image{aspect-ratio:8946 / 6330;clip-path:none;mask-image:none;border-radius:0;}
+/* Exact 1344x756 owner original, 2026-12-22. No image processing. */
+#root .g4-founder-page .gcsda-intact-hero__image{aspect-ratio:1344 / 756;clip-path:none;mask-image:none;border-radius:0;}
 #root .g4-founder-page .gcsda-intact-hero__copy{box-sizing:border-box;min-width:0;}
 #root .g4-founder-page .gcsda-intact-hero__title, #root .g4-founder-page .gcsda-intact-hero__title span{max-width:100%;overflow-wrap:anywhere;}
 @media(max-width:1100px){#root .g4-founder-page.g4-en-page .gcsda-intact-hero__copy{width:100%;}}
 
 /* 2026-11-06 owner correction: homepage-aligned title, restrained complete photo.
- * Layout only. The original 8946x6330 PNG is unchanged.
+ * Layout only. The current owner-supplied 1344x756 WebP is unchanged.
  * 219.8px = homepage offset 180px + kicker line 19.8px + gap 20px.
  * The reading-field gradient ends at 45% of the photograph, before the person.
  * No image generation, crop, resampling, filter, mask or transform.
  */
 #root .g4-founder-page .gcsda-intact-hero {
-  --founder-layout-revision:20261106-home-aligned;
+  --founder-layout-revision:20261222-original-ratio;
   --founder-photo-height:clamp(520px,calc(100svh - 94px),760px);
-  --founder-photo-width:min(100%,calc(var(--founder-photo-height) * 1.4132701422));
+  --founder-photo-width:min(100%,calc(var(--founder-photo-height) * 1.7777777778));
   --founder-copy-x:56px;
   --founder-title-y:219.8px;
 }

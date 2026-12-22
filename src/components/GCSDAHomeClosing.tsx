@@ -15,5 +15,5 @@ export default function GCSDAHomeClosing({ lang }: { lang: keyof typeof copy }) 
   const content = copy[lang];
   return <PortraitClosing id="institutional-knowledge" lang={lang} eyebrow="GCSDA"
     title={content.title} description={content.description}
-    image="/visual-approved/closing/gcsda-knowledge-20261118.jpg" />;
+    image="/visual-approved/portraits-20261222/gcsda-home-pointing-original.webp" />;
 }
