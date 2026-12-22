@@ -80,9 +80,9 @@ export const FOUNDER_PROFILE_TRANSLATIONS_20261222: Record<FounderProfileLanguag
     trainingTitle: "Professional qualifications and continuing education",
     trainingIntroduction: "Continuing education connects AI applications, enterprise deployment, human-agent collaboration, evaluation, context use and agent architectures with sustainability, carbon reduction and compliance. The focus is on understanding technical capabilities and limits, and translating that understanding into clear authorization, oversight and accountability.",
     asOf: "As of",
-    trainingSummary: `Dr. Chuang has completed ${totals.anthropic} Anthropic / Claude Academy courses and learning programs: ${totals.badges} with Course Completion Badges and ${totals.noAssessment} completed programs that do not require an assessment.`,
-    credentialsSummary: `Together with ${totals.google} Google for Education credential and ${totals.management} qualifications in sustainability, carbon reduction and compliance management, the record comprises ${totals.all} qualifications and completed learning programs.`,
-    trainingNote: "Course Completion Badges record the completion of the relevant course requirements. They are presented separately from the programs without assessments, the education credential and the management qualifications below.",
+    trainingSummary: `Dr. Chuang has completed ${totals.anthropic} Anthropic / Claude Academy courses and studies, comprising ${totals.badges} official course completion records (Course Completion Badges) and ${totals.noAssessment} completed thematic studies.`,
+    credentialsSummary: `The record also includes ${totals.google} education application credential (Google for Education | Gemini Certified Educator) and ${totals.management} qualifications in sustainability, carbon reduction and compliance management, bringing the total to ${totals.all} professional qualifications and completed studies.`,
+    trainingNote: `Course completion records document learning outcomes at the course level. The ${totals.noAssessment} thematic studies were completed under course arrangements that do not include a test. Courses and studies, education application credentials and management qualifications are listed separately according to their nature.`,
     courseGroups: {
       enterprise: {
         title: "Enterprise AI Governance & Human-Agent Collaboration",
@@ -101,9 +101,9 @@ export const FOUNDER_PROFILE_TRANSLATIONS_20261222: Record<FounderProfileLanguag
         detail: "MCP servers, agent skills, subagents and workflows are considered alongside task boundaries, tool permissions, verification and human decision-making within accountable organizational processes.",
       },
     },
-    courseCountLabel: "courses and learning programs",
-    completionBadge: "Course Completion Badge",
-    noAssessment: "Completed · no assessment required",
+    courseCountLabel: "courses and studies",
+    completionBadge: "Course completion record",
+    noAssessment: "Thematic study | Completed",
     descriptiveCourseNames: {
       "technical-12": "AI-native SDLC handbook",
       "fluency-11": "AI fluency for scientists (beta)",
@@ -175,9 +175,9 @@ export const FOUNDER_PROFILE_TRANSLATIONS_20261222: Record<FounderProfileLanguag
     trainingTitle: "専門資格と継続研修",
     trainingIntroduction: "AI活用、企業導入、人間とエージェントの協働、評価、コンテキスト活用、エージェント構成の研修を、持続可能性、炭素削減、コンプライアンスと結びつけています。技術の能力と限界を理解し、明確な権限委任、監督、責任の仕組みへとつなげることを重視しています。",
     asOf: "基準日：",
-    trainingSummary: `莊博士はAnthropic／Claude Academyの${totals.anthropic}講座・研修を修了しています。内訳はCourse Completion Badges（課程修了バッジ）${totals.badges}件と、試験を必要としない修了済み研修${totals.noAssessment}件です。`,
-    credentialsSummary: `Google for Educationの教育活用資格${totals.google}件、および持続可能性・炭素削減・コンプライアンス管理に関する資格${totals.management}件を合わせ、専門資格と修了済み研修は合計${totals.all}件です。`,
-    trainingNote: "Course Completion Badgesは、各講座に定められた修了条件を満たしたことを示します。試験不要の研修、教育活用資格、管理関連資格とは区分して掲載しています。",
+    trainingSummary: `莊博士はAnthropic／Claude Academyの${totals.anthropic}講座・研修を修了しています。内訳は公式の講座修了証明（Course Completion Badges）${totals.badges}件と、修了済みのテーマ別研修${totals.noAssessment}件です。`,
+    credentialsSummary: `Google for Education｜Gemini Certified Educatorの教育活用資格${totals.google}件と、持続可能性・炭素削減・コンプライアンス管理に関する資格${totals.management}件を合わせ、専門資格と修了済み研修は合計${totals.all}件です。`,
+    trainingNote: `講座修了証明は、講座単位の学習成果を記録するものです。${totals.noAssessment}件のテーマ別研修は、講座の構成上、試験を設けていません。講座・研修、教育活用資格、管理関連資格は、それぞれの性質に応じて分けて掲載しています。`,
     courseGroups: {
       enterprise: {
         title: "企業向けAIガバナンスと人間・エージェントの協働",
@@ -197,8 +197,8 @@ export const FOUNDER_PROFILE_TRANSLATIONS_20261222: Record<FounderProfileLanguag
       },
     },
     courseCountLabel: "講座・研修",
-    completionBadge: "課程修了バッジ",
-    noAssessment: "修了済み・試験不要の研修",
+    completionBadge: "講座修了証明",
+    noAssessment: "テーマ別研修｜修了済み",
     descriptiveCourseNames: {
       "technical-12": "AIネイティブSDLCハンドブック",
       "fluency-11": "科学者のためのAIリテラシー（ベータ版）",
@@ -270,9 +270,9 @@ export const FOUNDER_PROFILE_TRANSLATIONS_20261222: Record<FounderProfileLanguag
     trainingTitle: "전문 자격과 지속적 연수",
     trainingIntroduction: "AI 활용, 기업 도입, 인간과 에이전트의 협업, 평가, 컨텍스트 활용, 에이전트 구조에 관한 학습을 지속가능성, 탄소 감축과 준법에 연결합니다. 기술의 역량과 한계를 이해하고 이를 명확한 권한 위임, 감독과 책임 체계로 전환하는 데 초점을 둡니다.",
     asOf: "기준일:",
-    trainingSummary: `좡 박사는 Anthropic / Claude Academy의 과정과 연수 ${totals.anthropic}개를 이수했습니다. Course Completion Badges(과정 수료 배지) ${totals.badges}개와 평가가 요구되지 않는 이수 완료 연수 ${totals.noAssessment}개로 구성됩니다.`,
-    credentialsSummary: `Google for Education의 교육 활용 자격 ${totals.google}개, 지속가능성·탄소 감축·준법 관리 자격 ${totals.management}개를 포함하여 전문 자격과 이수한 학습 과정은 총 ${totals.all}개입니다.`,
-    trainingNote: "Course Completion Badges는 해당 과정이 정한 수료 요건을 충족했음을 나타냅니다. 평가가 없는 연수, 교육 활용 자격, 관리 관련 자격은 각각 구분하여 제시합니다.",
+    trainingSummary: `좡 박사는 Anthropic / Claude Academy의 과정과 연수 ${totals.anthropic}개를 이수했습니다. 공식 과정 이수 증명(Course Completion Badges) ${totals.badges}개와 이수 완료한 주제별 연수 ${totals.noAssessment}개로 구성됩니다.`,
+    credentialsSummary: `Google for Education｜Gemini Certified Educator 교육 활용 자격 ${totals.google}개와 지속가능성·탄소 감축·준법 관리 자격 ${totals.management}개를 합쳐 전문 자격과 이수한 연수는 총 ${totals.all}개입니다.`,
+    trainingNote: `과정 이수 증명은 개별 과정 수준의 학습 성과를 기록합니다. 주제별 연수 ${totals.noAssessment}개는 과정 구성에 따라 시험을 두지 않습니다. 과정·연수, 교육 활용 자격, 관리 자격은 각각의 성격에 따라 구분하여 제시합니다.`,
     courseGroups: {
       enterprise: {
         title: "기업 AI 거버넌스와 인간·에이전트 협업",
@@ -292,8 +292,8 @@ export const FOUNDER_PROFILE_TRANSLATIONS_20261222: Record<FounderProfileLanguag
       },
     },
     courseCountLabel: "과정·연수",
-    completionBadge: "과정 수료 배지",
-    noAssessment: "이수 완료 · 평가가 없는 연수",
+    completionBadge: "과정 이수 증명",
+    noAssessment: "주제별 연수 | 이수 완료",
     descriptiveCourseNames: {
       "technical-12": "AI 네이티브 SDLC 핸드북",
       "fluency-11": "과학자를 위한 AI 리터러시(베타)",

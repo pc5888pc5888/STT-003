@@ -38,3 +38,15 @@ The initial preview was reviewed at 1440, 834 and 390 CSS-pixel widths in all fo
 Preview inspection identified that the existing language switcher retains the current URL fragment. Six corresponding section IDs were therefore added to the localized profile sections, with the same fixed-header scroll offset, so switching languages can retain the chosen profile section. This change adds navigation targets only and does not change any prose or order.
 
 Live verification additionally found that each localized shell always resets its route to the top. Its existing scroll callback now resolves only these six allowed fragments on its exact founder-profile route; all other routes, missing targets and unrecognized fragments retain the original top-of-page behavior. No text, navigation labels, form behavior or other page layout is changed by this scoped scroll correction.
+
+## Owner-authorized release and terminology refinement — 2026-12-22
+
+The owner subsequently instructed: 「請依照以上，請修正STT網站和學會網站中，莊博士的介紹」. This authorizes the two profile updates and their formal publication after the existing checks. It supersedes the earlier preview-only status; the historical candidate and validation entries above remain for traceability.
+
+Approved public terminology is 「官方課程完成證明（Course Completion Badges）」 at first introduction, 「課程完成證明」 for the 29 course records and 「專題研修｜已完成」 for the three thematic studies. A single explanatory note states that the three studies do not include quizzes under their course arrangements. Course-level learning outcomes, the Google education application credential and the four management qualifications remain separate. The aggregate is 37 qualifications and learning items, not 37 certifications. English, Japanese and Korean profiles convey the same distinctions.
+
+The original source master, provenance hash, factual course classifications and all course names remain unchanged. Display-only overrides replace the old wording in the qualification summary and its expandable explanatory paragraphs. No badge graphics, badge verification links, new qualifications or independent credential-validation claims are introduced.
+
+Release remains scoped to the already reviewed founder profiles and corresponding language/metadata support. Production update uses the existing main branch with an expected-head lease; the existing site, image bytes, publications, forms, navigation and project build controls are retained. The final revised candidate must pass the existing full build and TypeScript checks, followed by live verification of the formal profile pages.
+
+Revised-candidate validation: `npm run build` and `npm run lint -- --pretty false` passed. Independent rendering checks of all six STT/GCSDA profile editions confirmed the 32 / 29 / 3 classification, one first-use official English term, one no-quiz explanation, no superseded public labels or badge links, all source course names, six current positions, and retained publication lists. The source master remains identical to the supplied document. Live formal-page verification remains a separate release step.

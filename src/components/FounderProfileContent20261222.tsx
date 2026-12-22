@@ -52,8 +52,18 @@ export default function FounderProfileContent20261222() {
   const identityDescription = identity.find(line => line.startsWith("一位"))!;
   const quote = identity.find(line => line.startsWith("「"))!;
   const qualificationIntro = prose("Professional Qualifications & Training");
-  const qualificationSummary = qualificationIntro.filter(line => line.startsWith("截至") || line.startsWith("另具"));
-  const qualificationContext = qualificationIntro.filter(line => !qualificationSummary.includes(line));
+  const qualificationSummary = [
+    "截至 2026 年 12 月 22 日，莊鈞翔博士已完成 32 門 Anthropic／Claude Academy 人工智慧專業課程與研修，其中 29 項取得官方課程完成證明（Course Completion Badges），另 3 項為已完成之專題研修。",
+    "另具 Google for Education｜Gemini Certified Educator 教育應用資格，以及四項永續、減碳與法遵管理資格，合計 37 項專業資格與研修。"
+  ];
+  const qualificationContext = qualificationIntro
+    .filter(line => !line.startsWith("截至") && !line.startsWith("另具"))
+    .map(line => line.replaceAll("課程完成認證", "課程完成證明"));
+  const digitalGovernanceContext = section("Anthropic & Google AI").lines.map(line => {
+    if (line.startsWith("截至")) return "截至 2026 年 12 月 22 日，莊博士已完成 32 門 Anthropic／Claude Academy 人工智慧專業課程與研修，包括 29 項課程完成證明與 3 項已完成之專題研修，並取得 Google for Education｜Gemini Certified Educator 教育應用資格。";
+    if (line.startsWith("相關課程完成認證")) return "相關課程完成證明係依各課程規定的測驗及完成條件取得；專題研修則依各該課程要求完成，兩者共同反映其人工智慧專業學習與持續進修成果。";
+    return line;
+  });
   const pillarLines = section("Four Pillars of Governance").lines;
   const finalPillarDescription = pillarLines.slice(pillarLines.findIndex(line => line.startsWith("法律、策略、商業與管理並非")));
   return <div className="stt-founder-profile-content" data-profile-content-version={FACTS.version}>
@@ -101,16 +111,16 @@ export default function FounderProfileContent20261222() {
     <ProfileSection id="profile-training" title="專業資格與研修" kicker="PROFESSIONAL QUALIFICATIONS & TRAINING">
       <p className="stt-profile-updated">資料更新：2026 年 12 月 22 日</p>
       <div className="stt-profile-training-summary"><Lines lines={qualificationSummary} /></div>
-      <p>課程完成徽章、免測驗研修、教育應用資格及管理資格依各自性質分項呈現。</p>
+      <p>課程完成證明記錄課程層級的修習成果；上述三項專題研修依課程安排不設測驗。課程研修、教育應用資格與管理資格，均依各自性質分項呈現。</p>
       <details className="stt-profile-reading"><summary>研修與治理實務的連結</summary>
-        <Lines lines={qualificationContext} /><Lines lines={section("Anthropic & Google AI").lines} />
+        <Lines lines={qualificationContext} /><Lines lines={digitalGovernanceContext} />
       </details>
       <div className="stt-profile-training-groups">{FACTS.trainingGroups.map(group => <details key={group.id} className="stt-profile-course-group">
         <summary><span>{group.titleZh}</span><span className="stt-profile-course-count">{group.courses.length} 項</span></summary>
         <ol className="stt-profile-course-list">{group.courses.map(course => <li key={course.id}>
           <div><strong lang={course.titleEn ? "en" : "zh-Hant"}>{course.titleEn || course.titleZh}</strong>
             {course.titleEn && course.titleZh && <p>{course.titleZh}</p>}
-          </div><span className="stt-profile-course-status">{course.completion === "completion-badge" ? "課程完成徽章" : "免測驗研修・已完成"}</span>
+          </div><span className="stt-profile-course-status">{course.completion === "completion-badge" ? "課程完成證明" : "專題研修｜已完成"}</span>
         </li>)}</ol>
         <Lines lines={prose(groupSource[group.id as keyof typeof groupSource])} />
       </details>)}</div>
