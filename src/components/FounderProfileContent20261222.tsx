@@ -10,6 +10,7 @@ const prose = (prefix: string) => section(prefix).lines.filter(line => !/^[▎�
 
 function SourceText({ text }: { text: string }) {
   text = text.replace("莊鈞翔博士 CHUANG CHUN HSIANG Ph.D.（ERIC CHUANG）", "莊鈞翔博士（ERIC CHUANG）");
+  text = text.replace("LinkedIn｜國際專業識別與商務交流", "LinkedIn STT Governance NEWS｜策略智庫電子報");
   const parts: ReactNode[] = [];
   const pattern = /\[([^\]]+)\]\((https?:\/\/[^)]+|mailto:[^)]+)\)/g;
   let cursor = 0;
@@ -17,9 +18,10 @@ function SourceText({ text }: { text: string }) {
     const start = match.index!;
     parts.push(text.slice(cursor, start));
     const href = match[2];
+    const label = href === "https://www.linkedin.com/in/stt-governance/" ? "LinkedIn STT Governance NEWS｜策略智庫電子報" : match[1];
     parts.push(href.startsWith("https://stt-003.vercel.app")
-      ? <Link key={start} to={href.slice("https://stt-003.vercel.app".length) || "/"}>{match[1]}</Link>
-      : <a key={start} href={href} {...(href.startsWith("mailto:") ? {} : { target: "_blank", rel: "noopener noreferrer" })}>{match[1]}</a>);
+      ? <Link key={start} to={href.slice("https://stt-003.vercel.app".length) || "/"}>{label}</Link>
+      : <a key={start} href={href} {...(href.startsWith("mailto:") ? {} : { target: "_blank", rel: "noopener noreferrer" })}>{label}</a>);
     cursor = start + match[0].length;
   }
   parts.push(text.slice(cursor));
