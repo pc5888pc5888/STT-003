@@ -1,4 +1,4 @@
-import { STT_MARK_SRC, STT_SHARE_SRC } from "./sttLogo";
+import { STT_OFFICIAL_LOGO_SRC, STT_SHARE_SRC } from "./sttLogo";
 import { ARTICLE_INDEX, ARTICLE_BY_PATH, articleSchema } from "./data/articleArchive";
 import AUTHOR_PROFILE from "./data/authorProfile.json";
 import FOUNDER_FACTS from "./data/founderProfileFacts20261222.json";
@@ -482,7 +482,7 @@ export function applyGovernedMetadata(pathname: string) {
     name: "STT Governance｜策略智庫智慧治理",
     alternateName: "STT Governance",
     url: `${STT_CANONICAL_ORIGIN}/`,
-    logo: `${STT_CANONICAL_ORIGIN}${STT_MARK_SRC}`,
+    logo: `${STT_CANONICAL_ORIGIN}${STT_OFFICIAL_LOGO_SRC}`,
   });
 
   if (formal && normalized !== "/" && normalized !== "/en") {

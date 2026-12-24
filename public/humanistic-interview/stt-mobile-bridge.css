@@ -227,14 +227,26 @@ html,body{background:var(--stt-paper)!important;color:var(--stt-ink)!important}
 }
 .app .topbar {background:rgba(248,246,239,.96)!important;border-bottom-color:var(--stt-gold)!important}
 .topbar .stt-return-home {display:inline-flex;gap:6px;align-items:center;color:var(--stt-ink)!important;white-space:nowrap;text-decoration:none}
-.topbar .stt-return-mark {width:32px;height:auto;display:block;object-fit:contain}
+.topbar .stt-return-mark {width:176px;height:auto;display:block;object-fit:contain;filter:none;opacity:1}
 .app :is(.lead,.tip,.soft-note,textarea,input,button,.review-item,.step-label) {
   font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;
 }
 .topbar .progress-bar {background:var(--stt-gold-deep)}
 .topbar a:focus-visible {outline:2px solid var(--stt-gold-deep);outline-offset:3px}
 @media(max-width:700px){
-  .topbar .stt-return-mark {width:26px}
-  .app .topbar .brand {white-space:normal!important;max-width:36vw!important;letter-spacing:0!important}
-  .app .topbar .step-label {white-space:normal;max-width:24vw;line-height:1.4}
+  /* Full original wordmark needs its own row; keep all progress controls visible. */
+  .app .topbar {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(52px,auto);
+    grid-template-rows:auto auto;
+    min-height:96px!important;
+    height:auto!important;
+    padding-block:8px!important;
+    row-gap:4px!important;
+  }
+  .topbar .stt-return-home {grid-column:1;grid-row:1;min-width:0;max-width:100%}
+  .topbar .stt-return-mark {width:176px;max-width:calc(100% - 44px);flex:0 1 auto}
+  .app .topbar .brand {grid-column:1;grid-row:2;white-space:normal!important;max-width:none!important;letter-spacing:0!important}
+  .app .topbar .step-label {grid-column:2;grid-row:1;white-space:normal;max-width:24vw;line-height:1.4}
+  .app .topbar .progress-track {grid-column:2;grid-row:2;min-width:52px}
 }

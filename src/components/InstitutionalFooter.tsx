@@ -1,6 +1,6 @@
 import { useSyncExternalStore, type ReactNode } from "react";
 import { Globe } from "lucide-react";
-import { STT_MARK_SRC } from "../sttLogo";
+import { STT_OFFICIAL_LOGO_SRC, STT_LOGO_ALT } from "../sttLogo";
 
 type Group = { title: string; links: ReactNode };
 type FooterProps = {
@@ -29,7 +29,9 @@ export default function InstitutionalFooter(props: FooterProps) {
     <footer id="site-footer" className="institutional-footer">
       <div className="footer-wrap">
         <div className="footer-identity">
-          <div style={{display:"flex",alignItems:"center",gap:16,minWidth:0}}><a href="/" aria-label={props.name} style={{display:"block",flex:"0 0 56px"}}><img src={STT_MARK_SRC} alt="" width={940} height={1259} loading="lazy" style={{display:"block",width:56,height:"auto",objectFit:"contain",filter:"none",transform:"none",opacity:1}} /></a><strong style={{minWidth:0,overflowWrap:"anywhere",color:"#0B2345"}}>{props.name}</strong></div>
+          <a className="footer-brand" href="/" aria-label={props.name}>
+            <img src={STT_OFFICIAL_LOGO_SRC} alt={STT_LOGO_ALT} width={1950} height={480} loading="lazy" />
+          </a>
           <p>{props.description}</p>
         </div>
         <nav className="footer-directory" aria-label={props.navigationLabel}>
