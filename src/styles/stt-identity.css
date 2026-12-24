@@ -285,3 +285,31 @@
   --nav-gold-deep:var(--news-copper);
   --nav-line:var(--news-gold);
 }
+
+/* Footer end frame: bottom safety margin everywhere; on desktop the whole footer,
+   seal to wordmark, sits complete below the sticky header at the end of the page. */
+#root .stt-g0-shell #site-footer .footer-sign { padding-bottom:max(48px, calc(env(safe-area-inset-bottom) + 40px)); }
+@media (min-width:1121px) {
+  #root .stt-g0-shell #site-footer { display:flex; flex-direction:column; justify-content:center; min-height:calc(100svh - 93px); box-sizing:border-box; }
+  #root .stt-g0-shell #site-footer .footer-wrap { width:min(1180px,calc(100% - 96px)); margin-inline:auto; padding-top:28px; }
+  #root .stt-g0-shell #site-footer .footer-statement { padding-bottom:22px; }
+  #root .stt-g0-shell #site-footer .footer-seal img { height:48px; }
+  #root .stt-g0-shell #site-footer .footer-headline { margin-top:14px; font-size:30px; line-height:1.45; }
+  #root .stt-g0-shell #site-footer .footer-sub { margin-top:2px; font-size:16px; }
+  #root .stt-g0-shell #site-footer .footer-cta { min-height:42px; margin-top:14px; padding-block:6px; }
+  #root .stt-g0-shell #site-footer .footer-directory { padding:18px 0; }
+  #root .stt-g0-shell #site-footer a:not(.footer-cta,.footer-sign) { min-height:28px; padding:1px 0; font-size:14px; }
+  #root .stt-g0-shell #site-footer .footer-base { padding:8px 0; }
+  #root .stt-g0-shell #site-footer .footer-sign { width:212px; margin-top:24px; padding-bottom:56px; }
+}
+@media (min-width:1121px) and (max-height:760px) {
+  #root .stt-g0-shell #site-footer .footer-wrap { padding-top:18px; }
+  #root .stt-g0-shell #site-footer .footer-statement { padding-bottom:16px; }
+  #root .stt-g0-shell #site-footer .footer-seal img { height:40px; }
+  #root .stt-g0-shell #site-footer .footer-headline { margin-top:8px; font-size:27px; }
+  #root .stt-g0-shell #site-footer .footer-cta { min-height:38px; margin-top:10px; }
+  #root .stt-g0-shell #site-footer .footer-directory { padding:12px 0; }
+  #root .stt-g0-shell #site-footer a:not(.footer-cta,.footer-sign) { min-height:26px; }
+  #root .stt-g0-shell #site-footer .footer-base { padding:4px 0; }
+  #root .stt-g0-shell #site-footer .footer-sign { width:190px; margin-top:16px; padding-bottom:44px; }
+}
