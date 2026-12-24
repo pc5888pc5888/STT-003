@@ -148,6 +148,7 @@
 #root .stt-g0-shell #site-footer .footer-seal img { height:66px; width:auto; display:block; }
 #root .stt-g0-shell #site-footer .footer-headline { margin:28px 0 0; padding:0; max-width:none; color:#0B2345!important; font:600 clamp(24px,2.9vw,36px)/1.55 "Noto Serif TC","Noto Serif JP","Noto Serif KR",Georgia,serif; letter-spacing:.06em; text-align:center; text-wrap:balance; word-break:keep-all; overflow-wrap:anywhere; }
 #root .stt-g0-shell #site-footer .footer-headline span { display:inline-block; }
+#root .stt-g0-shell:is(:lang(en),:lang(ko)) #site-footer .footer-headline span + span { margin-inline-start:.25em; }
 #root .stt-g0-shell #site-footer .footer-sub { margin:8px 0 0; padding:0; max-width:none; color:#965632!important; font:italic 400 clamp(15px,1.5vw,19px)/1.5 "Noto Serif TC",Georgia,serif; text-align:center; }
 #root .stt-g0-shell #site-footer .footer-cta { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-width:240px; min-height:50px; margin-top:26px; padding:10px 30px; border:1px solid #965632; border-radius:999px; background:transparent; color:#0B2345; font-size:15px; font-weight:700; letter-spacing:.08em; text-align:center; text-decoration:none; }
 #root .stt-g0-shell #site-footer .footer-cta:is(:hover,:focus-visible) { background:#965632; color:#fff; }
