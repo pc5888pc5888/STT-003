@@ -50,6 +50,13 @@
   opacity:1!important;
   transform:none!important;
 }
+/* GCSDA artwork has more built-in padding; scale STT so both show the same height. */
+#root .stt-g0-shell .stt-g0-header .stt-g0-brand img {
+  width:91.6%!important;
+}
+@media (max-width:1120px) {
+  #root .stt-g0-shell .stt-g0-header .stt-g0-brand img { width:90.3%!important; }
+}
 #root .stt-g0-shell .stt-g0-header .stt-g0-brand:focus-visible {
   outline:2px solid var(--news-copper)!important;
   outline-offset:2px;
@@ -133,10 +140,15 @@
   }
 }
 
-/* The footer uses the same complete identity instead of a separate old mark. */
+/* Footer signature: same frame and grid as the GCSDA footer. */
+#root .stt-g0-shell #site-footer .footer-identity {
+  grid-template-columns:minmax(0,300px) minmax(0,1fr);
+  align-items:center;
+  gap:24px clamp(32px,5vw,64px);
+}
 #root .stt-g0-shell #site-footer .footer-brand {
   display:block;
-  width:min(360px,100%);
+  width:min(300px,100%);
   min-height:0;
   padding:0;
   line-height:0;
@@ -150,6 +162,16 @@
   filter:none;
   transform:none;
   opacity:1;
+}
+@media (max-width:900px) {
+  #root .stt-g0-shell #site-footer .footer-identity {
+    grid-template-columns:minmax(0,1fr);
+    align-items:start;
+    gap:16px;
+  }
+}
+@media (max-width:720px) {
+  #root .stt-g0-shell #site-footer .footer-brand { width:min(280px,100%); }
 }
 
 /* Use Noto Serif for editorial titles, Noto Sans for body and tertiary text.

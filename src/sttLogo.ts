@@ -5,5 +5,7 @@
 export const STT_OFFICIAL_LOGO_SRC = "/identity/20261224/stt-governance.webp";
 export const STT_MASTHEAD_SRCSET = `${STT_OFFICIAL_LOGO_SRC} 1950w`;
 export const STT_MASTHEAD_SIZES = "(max-width: 720px) 236px, (max-width: 1120px) 260px, 288px";
+// Footer signature: the same artwork arranged as mark-over-wordmark, matching GCSDA.
+export const STT_FOOTER_LOGO_SRC = "/identity/20261224/stt-governance-stacked.png";
 export const STT_SHARE_SRC = STT_OFFICIAL_LOGO_SRC;
 export const STT_LOGO_ALT = "STT Governance｜策略智庫智慧治理";

@@ -1,6 +1,6 @@
 import { useSyncExternalStore, type ReactNode } from "react";
 import { Globe } from "lucide-react";
-import { STT_OFFICIAL_LOGO_SRC, STT_LOGO_ALT } from "../sttLogo";
+import { STT_FOOTER_LOGO_SRC, STT_LOGO_ALT } from "../sttLogo";
 
 type Group = { title: string; links: ReactNode };
 type FooterProps = {
@@ -30,7 +30,7 @@ export default function InstitutionalFooter(props: FooterProps) {
       <div className="footer-wrap">
         <div className="footer-identity">
           <a className="footer-brand" href="/" aria-label={props.name}>
-            <img src={STT_OFFICIAL_LOGO_SRC} alt={STT_LOGO_ALT} width={1950} height={480} loading="lazy" />
+            <img src={STT_FOOTER_LOGO_SRC} alt={STT_LOGO_ALT} width={1442} height={1208} loading="lazy" />
           </a>
           <p>{props.description}</p>
         </div>
