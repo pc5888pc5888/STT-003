@@ -6,3 +6,6 @@
 - 移除原 Logo 旁說明文字。
 - 學會 GCSDA 縮寫置中。圖稿僅裁切、重新排列與縮放，未重打字、未改色。
 - 頁首未變更。
+
+## 2026-12-24 Follow-up: end-of-page frame
+Owner asked for a safe bottom margin and a complete footer at the bottom of the page. Desktop footer compacted to fit below the sticky header; bottom margin added at all widths. Content unchanged.
