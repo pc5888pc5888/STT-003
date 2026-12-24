@@ -84,7 +84,7 @@ export function EnglishShell({ children }: { children: ReactNode }) {
       <main id="main-content" tabIndex={-1} className="stt-g0-main">{children}</main>
       <InstitutionalFooter
         name="STT Governance｜策略智庫智慧治理"
-        description="Governance Judgment & Institutional Design"
+        statement={{ lines: ["Judgment ", "before execution."], cta: { href: "/en/start", label: "Start a Governance Review" } }}
         navigationLabel="Footer navigation"
         utilitiesLabel="Site information"
         languageLabel="Languages"

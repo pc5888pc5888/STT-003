@@ -157,7 +157,7 @@ export function PublicShell({ children }: ShellProps) {
       <main id="main-content" tabIndex={-1} className="stt-g0-main">{children}</main>
       <InstitutionalFooter
         name="STT Governance｜策略智庫智慧治理"
-        description="治理判讀與制度設計"
+        statement={{ lines: ["重大決策，", "先判讀，", "再行動。"], sub: "Judgment before execution.", cta: { href: "/start", label: "開始治理判讀" } }}
         navigationLabel="頁尾導覽"
         utilitiesLabel="網站資訊"
         languageLabel="語言"

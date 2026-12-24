@@ -1,11 +1,11 @@
-import { useSyncExternalStore, type ReactNode } from "react";
+import { Fragment, useSyncExternalStore, type ReactNode } from "react";
 import { Globe } from "lucide-react";
-import { STT_FOOTER_LOGO_SRC, STT_LOGO_ALT } from "../sttLogo";
+import { STT_FOOTER_MARK_SRC, STT_FOOTER_WORDMARK_SRC, STT_LOGO_ALT } from "../sttLogo";
 
 type Group = { title: string; links: ReactNode };
 type FooterProps = {
   name: string;
-  description: string;
+  statement: { lines: string[]; sub?: string; cta: { href: string; label: string } };
   groups: Group[];
   utilities?: ReactNode;
   languages: ReactNode;
@@ -28,11 +28,15 @@ export default function InstitutionalFooter(props: FooterProps) {
   return (
     <footer id="site-footer" className="institutional-footer">
       <div className="footer-wrap">
-        <div className="footer-identity">
-          <a className="footer-brand" href="/" aria-label={props.name}>
-            <img src={STT_FOOTER_LOGO_SRC} alt={STT_LOGO_ALT} width={1442} height={1208} loading="lazy" />
-          </a>
-          <p>{props.description}</p>
+        <div className="footer-statement">
+          <div className="footer-seal" aria-hidden="true">
+            <img src={STT_FOOTER_MARK_SRC} alt="" loading="lazy" decoding="async" />
+          </div>
+          <p className="footer-headline">
+            {props.statement.lines.map((line) => <Fragment key={line}><span>{line.trim()}</span>{line.endsWith(" ") ? " " : ""}</Fragment>)}
+          </p>
+          {props.statement.sub && <p className="footer-sub" lang="en">{props.statement.sub}</p>}
+          <a className="footer-cta" href={props.statement.cta.href}>{props.statement.cta.label} <span aria-hidden="true">→</span></a>
         </div>
         <nav className="footer-directory" aria-label={props.navigationLabel}>
           {props.groups.map(({ title, links }) => {
@@ -57,6 +61,9 @@ export default function InstitutionalFooter(props: FooterProps) {
             {props.languages}
           </nav>
         </div>
+        <a className="footer-sign" href="/" aria-label={props.name}>
+          <img src={STT_FOOTER_WORDMARK_SRC} alt={STT_LOGO_ALT} loading="lazy" decoding="async" />
+        </a>
       </div>
     </footer>
   );

@@ -77,7 +77,7 @@ export function JapaneseShell({children}:{children:ReactNode}){
 
     <InstitutionalFooter
         name="STT Governance｜策略智庫智慧治理"
-        description="ガバナンス判断と制度設計"
+        statement={{ lines: ["重大な決断は、", "判断してから", "実行する。"], sub: "Judgment before execution.", cta: { href: "/ja/start", label: "ガバナンス判断を始める" } }}
         navigationLabel="フッターナビゲーション"
         utilitiesLabel="サイト情報"
         languageLabel="言語"

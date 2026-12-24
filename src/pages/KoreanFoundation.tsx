@@ -77,7 +77,7 @@ export function KoreanShell({children}:{children:ReactNode}){
 
     <InstitutionalFooter
         name="STT Governance｜策略智庫智慧治理"
-        description="거버넌스 판단과 제도 설계"
+        statement={{ lines: ["중대한 결정은 ", "판단한 뒤에 ", "실행합니다."], sub: "Judgment before execution.", cta: { href: "/ko/start", label: "거버넌스 판단 시작" } }}
         navigationLabel="푸터 내비게이션"
         utilitiesLabel="사이트 정보"
         languageLabel="언어"
