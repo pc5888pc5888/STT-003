@@ -9,5 +9,33 @@
   "source_preserved_byte_for_byte": true,
   "official_name_zh": "中華企業策略永續發展學會",
   "official_name_en": "Association for Sustainable Development Strategy of Enterprises in Greater China",
-  "previous_identity": "Historical files are retained but no longer referenced by the current website identity."
+  "previous_identity": "Historical files are retained but no longer referenced by the current website identity.",
+  "additional_applications": [
+    {
+      "source_package": "中華企業策略永續發展學會logo設計",
+      "source_filename": "GCSDA、中華企業策略永續發展學會、Association for Sustainable Development Strategy of Enterprises in Greater China.png",
+      "public_path": "/identity/20261224/gcsda-signature-stacked.png",
+      "usage": "footer",
+      "width": 1442,
+      "height": 1208,
+      "format": "image/png",
+      "color_mode": "RGBA",
+      "sha256": "e27807f1c24206dee8d47cb6afd5be5946b6df92a2328f176737f84cc8450eea",
+      "size_bytes": 524333,
+      "source_preserved_byte_for_byte": true
+    },
+    {
+      "source_package": "中華企業策略永續發展學會logo設計",
+      "source_filename": "LINE_avatar.png",
+      "public_path": "/identity/20261224/gcsda-icon-square.png",
+      "usage": "favicon",
+      "width": 1080,
+      "height": 1080,
+      "format": "image/png",
+      "color_mode": "RGB",
+      "sha256": "1b0022750f20d7b49c850eea52541bfeccc6577fe660f0f642908aeab4b7e76a",
+      "size_bytes": 607700,
+      "source_preserved_byte_for_byte": true
+    }
+  ]
 }

@@ -59,9 +59,15 @@
   }
 }
 
+#root .g4 #site-footer .footer-identity {
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px clamp(32px, 5vw, 64px);
+}
+
 #root .g4 #site-footer .gcsda-footer-logo {
   display: block;
-  width: min(360px, 100%);
+  width: min(300px, 100%);
   max-width: 100%;
   min-height: 0;
   padding: 0;
@@ -76,4 +82,18 @@
   filter: none;
   transform: none;
   opacity: 1;
+}
+
+@media (max-width: 900px) {
+  #root .g4 #site-footer .footer-identity {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 720px) {
+  #root .g4 #site-footer .gcsda-footer-logo {
+    width: min(280px, 100%);
+  }
 }
