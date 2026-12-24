@@ -11,3 +11,6 @@ export const GCSDA_FOOTER_LOGO_HEIGHT = 1208;
 export const GCSDA_ICON_SRC = "/identity/20261224/gcsda-icon-square.png";
 export const GCSDA_NAME_EN = "Association for Sustainable Development Strategy of Enterprises in Greater China";
 export const GCSDA_LOGO_ALT = `GCSDA｜中華企業策略永續發展學會｜${GCSDA_NAME_EN}`;
+// Footer: emblem and wordmark from the stacked signature, placed separately.
+export const GCSDA_FOOTER_MARK_SRC = "/identity/20261224/gcsda-footer-mark.png";
+export const GCSDA_FOOTER_WORDMARK_SRC = "/identity/20261224/gcsda-footer-wordmark.png";

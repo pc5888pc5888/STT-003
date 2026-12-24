@@ -129,7 +129,7 @@ export function GCSDAEnglishShell({
     <InstitutionalFooter
       name="GCSDA｜中華企業策略永續發展學會"
       homeHref="/en"
-      description="GCSDA is an independent professional association. Its membership, bylaws, board governance, institutional records and responsibilities remain under GCSDA's own formal procedures."
+      statement={{ lines: ["A common language ", "for strategy, governance ", "and sustainability."], cta: { href: "/en/membership", label: "Apply for Membership" } }}
       navigationLabel="Footer navigation"
       utilitiesLabel="Site information"
       languageLabel="Languages"

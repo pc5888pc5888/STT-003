@@ -59,41 +59,22 @@
   }
 }
 
-#root .g4 #site-footer .footer-identity {
-  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
-  align-items: center;
-  gap: 24px clamp(32px, 5vw, 64px);
-}
-
-#root .g4 #site-footer .gcsda-footer-logo {
-  display: block;
-  width: min(300px, 100%);
-  max-width: 100%;
-  min-height: 0;
-  padding: 0;
-}
-
-#root .g4 #site-footer .gcsda-footer-logo img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: left center;
-  filter: none;
-  transform: none;
-  opacity: 1;
-}
-
-@media (max-width: 900px) {
-  #root .g4 #site-footer .footer-identity {
-    grid-template-columns: minmax(0, 1fr);
-    align-items: start;
-    gap: 16px;
-  }
-}
-
-@media (max-width: 720px) {
-  #root .g4 #site-footer .gcsda-footer-logo {
-    width: min(280px, 100%);
-  }
+/* Footer signature: centred seal, positioning statement, action, then the wordmark.
+   Deliberately unlike the header lockup. */
+#root .g4 #site-footer .footer-statement { display:flex; flex-direction:column; align-items:center; text-align:center; padding:0 0 44px; border-bottom:1px solid #D7B27F; }
+#root .g4 #site-footer .footer-seal { display:flex; align-items:center; gap:28px; width:100%; }
+#root .g4 #site-footer .footer-seal::before, #root .g4 #site-footer .footer-seal::after { content:""; flex:1; height:1px; background:#D7B27F; }
+#root .g4 #site-footer .footer-seal img { height:66px; width:auto; display:block; }
+#root .g4 #site-footer .footer-headline { margin:28px 0 0; padding:0; max-width:none; color:#0B2345!important; font:600 clamp(24px,2.9vw,36px)/1.55 "Noto Serif TC","Noto Serif JP","Noto Serif KR",Georgia,serif; letter-spacing:.06em; text-align:center; text-wrap:balance; word-break:keep-all; overflow-wrap:anywhere; }
+#root .g4 #site-footer .footer-headline span { display:inline-block; }
+#root .g4 #site-footer .footer-sub { margin:8px 0 0; padding:0; max-width:none; color:#965632!important; font:italic 400 clamp(15px,1.5vw,19px)/1.5 "Noto Serif TC",Georgia,serif; text-align:center; }
+#root .g4 #site-footer .footer-cta { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-width:240px; min-height:50px; margin-top:26px; padding:10px 30px; border:1px solid #965632; border-radius:999px; background:transparent; color:#0B2345; font-size:15px; font-weight:700; letter-spacing:.08em; text-align:center; text-decoration:none; }
+#root .g4 #site-footer .footer-cta:is(:hover,:focus-visible) { background:#965632; color:#fff; }
+#root .g4 #site-footer .footer-sign { display:block; width:min(350px,100%); margin:34px auto 0; line-height:0; padding-bottom:12px; }
+#root .g4 #site-footer .footer-sign img { display:block; width:100%; height:auto; }
+@media (max-width:720px) {
+  #root .g4 #site-footer .footer-statement { padding-bottom:30px; }
+  #root .g4 #site-footer .footer-seal img { height:56px; }
+  #root .g4 #site-footer .footer-headline { letter-spacing:.02em; }
+  #root .g4 #site-footer .footer-sign { width:min(290px,100%); margin-top:28px; }
 }
