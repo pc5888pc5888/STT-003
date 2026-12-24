@@ -6,6 +6,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import GovernedHero from "./components/GovernedHero";
 import { applyGcsdaMetadata } from "./gcsdaMetadata";
+import { GCSDA_LOGO_ALT, GCSDA_LOGO_WIDTH, GCSDA_LOGO_HEIGHT } from "./gcsdaLogo";
 
 const EN_NAV = [
   ["About", "/en/about"],
@@ -102,7 +103,7 @@ export function GCSDAEnglishShell({
     <header className="g4-head">
       <div className="g4-wrap g4-headin">
         <Link className="g4-brand" to="/en" aria-label="GCSDA English home">
-          <img src={logoSrc} alt="GCSDA｜中華企業策略永續發展學會"/>
+          <img src={logoSrc} alt={GCSDA_LOGO_ALT} width={GCSDA_LOGO_WIDTH} height={GCSDA_LOGO_HEIGHT} decoding="sync" fetchPriority="high"/>
         </Link>
         <nav className="g4-nav" aria-label="Primary navigation">
           {EN_NAV.map(([label,path])=><NavLink key={path} className={({isActive})=>isActive?"active":""} to={path}>{label}</NavLink>)}
@@ -127,6 +128,7 @@ export function GCSDAEnglishShell({
 
     <InstitutionalFooter
       name="GCSDA｜中華企業策略永續發展學會"
+      homeHref="/en"
       description="GCSDA is an independent professional association. Its membership, bylaws, board governance, institutional records and responsibilities remain under GCSDA's own formal procedures."
       navigationLabel="Footer navigation"
       utilitiesLabel="Site information"

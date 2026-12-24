@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { defineConfig, loadEnv } from "vite";
 import { GCSDA_LANGUAGE_PAIRS, GCSDA_META, verifiedGcsdaOrigin } from "./src/gcsdaMetadata";
+import { GCSDA_LOGO_SRC } from "./src/gcsdaLogo";
 const esc=(v:string)=>v.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
 export default defineConfig(({mode})=>{
  const env=loadEnv(mode,process.cwd(),""),origin=verifiedGcsdaOrigin(env.VITE_GCSDA_SITE_ORIGIN);
@@ -21,7 +22,7 @@ export default defineConfig(({mode})=>{
     `<link rel="alternate" hreflang="en" href="${origin+pair.en}" />`,
     `<link rel="alternate" hreflang="x-default" href="${origin+pair.zh}" />`
    );
-   if(origin){tags.push(`<link rel="canonical" href="${origin+route}" />`,`<meta property="og:url" content="${origin+route}" />`,`<meta property="og:image" content="${origin+(isFounder?"/visual-approved/portraits-20261222/gcsda-founder-hands-in-pockets-original.webp":"/images/gcsda-logo.png")}" />`,`<meta property="og:image:alt" content="${isFounder?"創會理事長莊鈞翔博士":"中華企業策略永續發展學會 GCSDA 標誌"}" />`,`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Organization","name":"中華企業策略永續發展學會","alternateName":"GCSDA","url":origin,"logo":origin+"/images/gcsda-logo.png","inLanguage":language})}</script>`);if(isFounder)tags.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","name":"莊鈞翔博士","alternateName":"Chuang Chun-Hsiang, Ph.D.","url":origin+"/founder-chairman","image":origin+"/visual-approved/portraits-20261222/gcsda-founder-hands-in-pockets-original.webp","jobTitle":language==="en"?"Founding Chairman":"創會理事長","affiliation":{"@type":"Organization","name":"中華企業策略永續發展學會","alternateName":"GCSDA","url":origin}})}</script>`);}
+   if(origin){tags.push(`<link rel="canonical" href="${origin+route}" />`,`<meta property="og:url" content="${origin+route}" />`,`<meta property="og:image" content="${origin+(isFounder?"/visual-approved/portraits-20261222/gcsda-founder-hands-in-pockets-original.webp":GCSDA_LOGO_SRC)}" />`,`<meta property="og:image:alt" content="${isFounder?"創會理事長莊鈞翔博士":"中華企業策略永續發展學會 GCSDA 標誌"}" />`,`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Organization","name":"中華企業策略永續發展學會","alternateName":"GCSDA","url":origin,"logo":origin+GCSDA_LOGO_SRC,"inLanguage":language})}</script>`);if(isFounder)tags.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","name":"莊鈞翔博士","alternateName":"Chuang Chun-Hsiang, Ph.D.","url":origin+"/founder-chairman","image":origin+"/visual-approved/portraits-20261222/gcsda-founder-hands-in-pockets-original.webp","jobTitle":language==="en"?"Founding Chairman":"創會理事長","affiliation":{"@type":"Organization","name":"中華企業策略永續發展學會","alternateName":"GCSDA","url":origin}})}</script>`);}
    html=html.replace("</head>",tags.join("\n")+"\n</head>");fs.writeFileSync(path.join(root,fileForRoute(route)),html);
   }
   fs.writeFileSync(path.join(root,"sitemap.xml"),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+(origin?Object.keys(GCSDA_META).map(route=>`<url><loc>${origin+route}</loc></url>`).join(""):"")+"</urlset>");

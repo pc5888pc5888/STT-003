@@ -1,0 +1,79 @@
+/* Owner-supplied GCSDA identity, 2026-12-24.
+   The header frame matches STT at each breakpoint; source artwork stays intact. */
+#root .g4 {
+  --gcsda-header-gold: #A06231;
+  --gcsda-header-ink: #0C2436;
+}
+
+#root .g4 .g4-head .g4-brand {
+  width: min(288px, 100%) !important;
+  max-width: 288px !important;
+  min-width: 0 !important;
+  height: 72px !important;
+  flex: 0 1 288px !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+
+#root .g4 .g4-head .g4-brand img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: left center !important;
+  filter: none !important;
+  transform: none !important;
+  opacity: 1 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  mix-blend-mode: normal !important;
+}
+
+@media (min-width: 1121px) {
+  #root .g4 .g4-head .g4-headin {
+    grid-template-columns: 288px minmax(0, 1fr) auto auto !important;
+  }
+}
+
+@media (max-width: 1120px) {
+  #root .g4 .g4-head .g4-brand {
+    width: min(260px, 100%) !important;
+    max-width: 260px !important;
+    height: 64px !important;
+    flex-basis: 260px !important;
+  }
+}
+
+@media (max-width: 720px) {
+  #root .g4 .g4-head .g4-brand {
+    width: min(236px, 100%) !important;
+    max-width: 236px !important;
+    height: 58px !important;
+    flex-basis: 236px !important;
+  }
+}
+
+#root .g4 #site-footer .gcsda-footer-logo {
+  display: block;
+  width: min(360px, 100%);
+  max-width: 100%;
+  min-height: 0;
+  padding: 0;
+}
+
+#root .g4 #site-footer .gcsda-footer-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: left center;
+  filter: none;
+  transform: none;
+  opacity: 1;
+}

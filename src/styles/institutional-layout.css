@@ -175,7 +175,7 @@
   #root :is(.stt-g1-final,.g4-final) h2 { font-size:24px!important; }
 }
 
-/* Remove only the original logo's white paper during rendering; keep its artwork. */
+/* Preserve transparent source artwork in both brand containers. */
 #root :is(.stt-g0-brand,.g4-brand) {
   background:transparent!important;
   box-shadow:none!important;
@@ -185,10 +185,6 @@
   mix-blend-mode:normal;
   object-fit:contain!important;
   filter:none!important;
-}
-/* STT is already transparent; only the GCSDA original includes white paper. */
-#root .g4-brand img {
-  filter:url('/brand-paper-filter.svg#remove-white-paper')!important;
 }
 
 /* Full-width publication headings must exclude the scrollbar gutter. */

@@ -25,19 +25,11 @@ import { gcsdaCharterChapters, gcsdaHistoricalEvents } from "./data/gcsdaOfficia
 import "./styles/gcsda-official-records.css";
 import "./styles/gcsda-accessibility.css";
 import "./styles/gcsda-founder-editorial.css";
-import gcsdaLogo0 from "./gcsda-logo-parts/part0";
-import gcsdaLogo1 from "./gcsda-logo-parts/part1";
-import gcsdaLogo2 from "./gcsda-logo-parts/part2";
-import gcsdaLogo3 from "./gcsda-logo-parts/part3";
-import gcsdaLogo4 from "./gcsda-logo-parts/part4";
-import gcsdaLogo5 from "./gcsda-logo-parts/part5";
+import { GCSDA_LOGO_SRC, GCSDA_LOGO_ALT, GCSDA_LOGO_WIDTH, GCSDA_LOGO_HEIGHT } from "./gcsdaLogo";
 
 const STT_URL = "https://stt-003.vercel.app/";
 const LINE_URL = "https://line.me/R/ti/p/%40387nbnjs";
 const GCSDA_LINE_QR_SRC = "/line/gcsda-line-qr.svg";
-const GCSDA_HEADER_LOGO_DATA =
-  "data:image/webp;base64," +
-  gcsdaLogo0 + gcsdaLogo1 + gcsdaLogo2 + gcsdaLogo3 + gcsdaLogo4 + gcsdaLogo5;
 const GCSDA_COUNCIL_PHOTO_SRC = "/images/gcsda-council-owner-efddb81d49e4.png";
 
 const TITLE_BREAK_MARKS = ["，", "；", "：", "！", "？", "｜", ",", ";", ":", "!", "?", "|"] as const;
@@ -269,7 +261,7 @@ function Shell({children}:{children:ReactNode}){
     document.addEventListener("keydown",key);
     return()=>{document.removeEventListener("keydown",key);document.body.style.overflow=oldOverflow;if(main)main.inert=false;};
   },[open]);
-  return <div className="g4"><a className="site-skip-link" href="#main-content">跳至主要內容</a><header className="g4-head"><div className="g4-wrap g4-headin"><Link className="g4-brand" to="/" aria-label="GCSDA｜中華企業策略永續發展學會 首頁"><img src={GCSDA_HEADER_LOGO_DATA} alt="GCSDA｜中華企業策略永續發展學會" /></Link><nav className="g4-nav" aria-label="主要導覽">{navItems.map(([l,p])=><NavLink key={p} className={({isActive})=>isActive?"active":""} to={p}>{l}</NavLink>)}</nav><Link className="g4-join g4-head-cta" to="/membership">會員與入會</Link><Link className="g4-lang-top" to={englishPath} hrefLang="en" lang="en" aria-label="Switch to English">EN</Link><button className="g4-menu" onClick={()=>setOpen(true)} aria-label="開啟選單" aria-expanded={open} aria-controls="gcsda-mobile-menu"><Menu/></button></div></header>{open&&<div className="g4-drawer" onClick={()=>setOpen(false)}><div id="gcsda-mobile-menu" role="dialog" aria-modal="true" aria-label="網站導覽" className="g4-drawerpanel" onClick={e=>e.stopPropagation()}><button className="g4-close" onClick={()=>setOpen(false)} aria-label="關閉選單"><X/></button>{navItems.map(([l,p])=><Link key={p} to={p} onClick={()=>setOpen(false)}>{l}</Link>)}<Link to={englishPath} hrefLang="en" lang="en" onClick={()=>setOpen(false)}>English</Link><a href={LINE_URL} target="_blank" rel="noopener noreferrer" onClick={()=>setOpen(false)}>GCSDA LINE 官方帳號 ↗</a><a className="g4-drawer-stt" href={STT_URL} target="_blank" rel="noreferrer" onClick={()=>setOpen(false)}>STT Governance ↗</a></div></div>}<main id="main-content" tabIndex={-1}>{children}</main><InstitutionalFooter
+  return <div className="g4"><a className="site-skip-link" href="#main-content">跳至主要內容</a><header className="g4-head"><div className="g4-wrap g4-headin"><Link className="g4-brand" to="/" aria-label="GCSDA｜中華企業策略永續發展學會 首頁"><img src={GCSDA_LOGO_SRC} alt={GCSDA_LOGO_ALT} width={GCSDA_LOGO_WIDTH} height={GCSDA_LOGO_HEIGHT} decoding="sync" fetchPriority="high" /></Link><nav className="g4-nav" aria-label="主要導覽">{navItems.map(([l,p])=><NavLink key={p} className={({isActive})=>isActive?"active":""} to={p}>{l}</NavLink>)}</nav><Link className="g4-join g4-head-cta" to="/membership">會員與入會</Link><Link className="g4-lang-top" to={englishPath} hrefLang="en" lang="en" aria-label="Switch to English">EN</Link><button className="g4-menu" onClick={()=>setOpen(true)} aria-label="開啟選單" aria-expanded={open} aria-controls="gcsda-mobile-menu"><Menu/></button></div></header>{open&&<div className="g4-drawer" onClick={()=>setOpen(false)}><div id="gcsda-mobile-menu" role="dialog" aria-modal="true" aria-label="網站導覽" className="g4-drawerpanel" onClick={e=>e.stopPropagation()}><button className="g4-close" onClick={()=>setOpen(false)} aria-label="關閉選單"><X/></button>{navItems.map(([l,p])=><Link key={p} to={p} onClick={()=>setOpen(false)}>{l}</Link>)}<Link to={englishPath} hrefLang="en" lang="en" onClick={()=>setOpen(false)}>English</Link><a href={LINE_URL} target="_blank" rel="noopener noreferrer" onClick={()=>setOpen(false)}>GCSDA LINE 官方帳號 ↗</a><a className="g4-drawer-stt" href={STT_URL} target="_blank" rel="noreferrer" onClick={()=>setOpen(false)}>STT Governance ↗</a></div></div>}<main id="main-content" tabIndex={-1}>{children}</main><InstitutionalFooter
       name="GCSDA｜中華企業策略永續發展學會"
       description="依法成立之全國性專業社團，以公司治理法遵、企業策略、風險控管、跨界交流與永續發展為核心，逐步累積正式組織與治理知識。"
       navigationLabel="頁尾導覽"
@@ -696,7 +688,7 @@ function GCSDAFrame(){
   return <>
     <Styles/>
     {isEnglish
-      ? <GCSDAEnglishShell logoSrc={GCSDA_HEADER_LOGO_DATA} lineUrl={LINE_URL} sttUrl={STT_URL}><AppRoutes/></GCSDAEnglishShell>
+      ? <GCSDAEnglishShell logoSrc={GCSDA_LOGO_SRC} lineUrl={LINE_URL} sttUrl={STT_URL}><AppRoutes/></GCSDAEnglishShell>
       : <Shell><AppRoutes/></Shell>}
   </>;
 }

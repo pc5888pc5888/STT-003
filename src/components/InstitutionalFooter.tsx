@@ -1,9 +1,11 @@
 import { useSyncExternalStore, type ReactNode } from "react";
 import { Globe } from "lucide-react";
+import { GCSDA_LOGO_SRC, GCSDA_LOGO_ALT, GCSDA_LOGO_WIDTH, GCSDA_LOGO_HEIGHT } from "../gcsdaLogo";
 
 type Group = { title: string; links: ReactNode };
 type FooterProps = {
   name: string;
+  homeHref?: string;
   description: string;
   groups: Group[];
   utilities?: ReactNode;
@@ -28,7 +30,9 @@ export default function InstitutionalFooter(props: FooterProps) {
     <footer id="site-footer" className="institutional-footer">
       <div className="footer-wrap">
         <div className="footer-identity">
-          <strong>{props.name}</strong>
+          <a className="gcsda-footer-logo" href={props.homeHref ?? "/"} aria-label={props.name}>
+            <img src={GCSDA_LOGO_SRC} alt={GCSDA_LOGO_ALT} width={GCSDA_LOGO_WIDTH} height={GCSDA_LOGO_HEIGHT} loading="lazy" decoding="async" />
+          </a>
           <p>{props.description}</p>
         </div>
         <nav className="footer-directory" aria-label={props.navigationLabel}>
