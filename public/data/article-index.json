@@ -6151,5 +6151,365 @@
     "textHash": "60d1fa5c067c19a33541d4ef14e2f8452453f9d1121f0b542ba5fb5ee31ca087",
     "sourceHtmlHash": "2c5d68e6fcd66052fe8aa141a2ba106bb7f63cb32741e342dd1869db6777df10",
     "bodyImageCount": 0
+  },
+  {
+    "id": "legal-column-20261225-01",
+    "title": "國家靠「以法治國」，中小企業靠「以治立企」",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "台灣超過百分之九十八的企業屬於非公開發行企業，這些企業在草創初期往往依賴創辦人的個人威望、合夥人之間的兄弟情誼與口頭默契運作。面對規模擴大與外部變局帶來的治理挑戰，中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，缺乏制度邊界的人情關係極易在龐大利益面前迅速瓦解。本文借鏡明代古訓《增廣賢文》對世態與商業規律的洞察，從公司法理與經營實務出發，釐清守法底線與公司治理的本質差異，並分別針對有限公司、一般非公開發行股份有限公司與閉鎖性股份有限公司三種不同法律載體，提出建立第一套可運作決策制度的具體路徑與法源界線。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000046",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000046",
+    "cover": {
+      "src": "/article-images/ab77c6d071ea56ef.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "國家靠「以法治國」，中小企業靠「以治立企」"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "ffee991c69cb9055d1b9f88d9ceb22449d0b643370a18410c8b95005d745fe74",
+    "sourceHtmlHash": "08da3ae716c594e0af694cb9903e97e04661846d60bef5d6c101806a56ff44f1",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-02",
+    "title": "信任不能替代制度邊界：從「人情似紙」看核心人員離職與人才延攬防線",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "在非公開發行企業的日常運作中，創辦人往往基於師徒情誼與長期信任，將核心製程、客戶底價與研發參數交由資深幹部掌握，卻忽略了權限分級與離職風險控管。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士強調，當核心人員決定離職甚至轉投競爭對手時，企業最常犯的錯誤不是沒有簽署保密條款，而是在離職前後的關鍵時刻未能及時停用權限、採取違法偷窺手段導致證據失去效力，或是誤以為單憑紙本合約就能阻擋技術外流。本文從我國《營業秘密法》、《勞動基準法施行細則》及《刑法》實務出發，深入剖析離職攻防的法律要件、合法數位鑑識邊界與證據保全程序，同時為延攬同業人才的企業提供防禦法人連坐刑責的實戰指引。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000047",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000047",
+    "cover": {
+      "src": "/article-images/78d69a4dd096effa.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "信任不能替代制度邊界：從「人情似紙」看核心人員離職與人才延攬防線"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "6687d5e53566e6c802a13b1f31ef7e76a6bd4e4f44f27600db2bfcc724c7696f",
+    "sourceHtmlHash": "ffa53b79800f8ed36e8a373d3dac73cea1d7a00e1f43c8805a30a652ccdd7edf",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-03",
+    "title": "均分股權下的治理困局：以「契約秩序」化解合夥人的進退博弈",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "台灣中小企業與新創公司在草創初期，兩位創辦人基於兄弟情誼與對等信任，極常採用各持百分之五十股權的均分結構，卻未事先約定一方不再投入營運時的退場與買斷機制。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，一旦企業進入獲利期或面臨轉型抉擇，缺乏退場出口的均分股權便會演變為鎖死公司命脈的治理僵局，甚至引發銀行緊縮授信與團隊流失的連鎖危機。本文針對兩名創辦人各持半數股權、一方淡出經營且無外部第三人願意承接的實務困境，從我國《公司法》不同公司型態的強制規範出發，深度解析股權僵局估值公式、買賣選擇權設計、承購資金籌措路徑，以及閉鎖性章程在管理股東進退上的法定邊界。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000048",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000048",
+    "cover": {
+      "src": "/article-images/546471c662622608.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "均分股權下的治理困局：以「契約秩序」化解合夥人的進退博弈"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "9c2f202cc2d8c2df8486eb0bd15d877f4e4b70ae7d312c0f0a2dd725e35b2e45",
+    "sourceHtmlHash": "5362d33e84c6092037961912de29875bf23f307a66867dcd823363ce5fc05fd5",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-04",
+    "title": "技術升級不等於解僱正當性：人工智慧轉型浪潮下的勞動法遵紅線",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "隨著生成式人工智慧與自動化軟體快速滲透企業日常營運，許多非公開發行企業主直覺認為，只要引進新工具提升了作業效率，便能順理成章地以業務性質變更為由精簡人力。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，在最新的司法裁判與主管機關指引架構下，技術升級絕不等同於企業取得合法資遣的正當性，即便業務性質變更在形式上成立，雇主依然必須通過安置義務與解僱最後手段性的嚴格檢驗。本文從我國《人工智慧基本法》、勞動部《雇主運用人工智慧之勞動權益保障指引》的法律性質出發，深度解析人工智慧導入後的資遣審查標準、演算法招募與考核的就業歧視舉證責任，以及員工離職後個人資料保存期限的合法判斷邊界。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000049",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000049",
+    "cover": {
+      "src": "/article-images/70412d7233ad6acd.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "技術升級不等於解僱正當性：人工智慧轉型浪潮下的勞動法遵紅線"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "8963c91eadc702c9f62d6e26d2555f1682fc9af38cb908c19199a60cb93c2c58",
+    "sourceHtmlHash": "299e21a46a45e48947a67022e91cd72127ebe6a6f1cf0c420dc56278a0fe6799",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-05",
+    "title": "合規壓力的供應鏈傳導：中小企業面對大廠採購條款的風險分配與談判",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "台灣絕大多數的製造業與零組件供應商雖然並非金管會強制編製永續報告書或《氣候變遷因應法》直接徵收碳費的對象，卻因為身處國際買家與台灣科技大廠的供應鏈體系之中，直接承受了合規壓力向下傳導的衝擊。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，在最新的採購主合約與供應商行為準則中，大廠往往透過契約條款將碳排數據盤查、資安事件連帶賠償及第三方驗證費用全數轉嫁給中小企業，若經營者仍憑過去的人情交情隨意簽約，極可能面臨吞噬數年淨利的違約求償與訂單終止危機。本文從我國《氣候變遷因應法》、修正後《資通安全管理法》及《民法》契約法理出發，精準區隔直接法定義務與採購契約約定義務，並為中小企業提出碳數據責任、賠償上限設定、稽核費用分攤與漸進式改善機制的合約談判實務解方。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000050",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000050",
+    "cover": {
+      "src": "/article-images/0228d103396b81be.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "合規壓力的供應鏈傳導：中小企業面對大廠採購條款的風險分配與談判"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "64926d686c17b8772f53baa258dc7ce8fa1286aefb7334bd26d09de54375aef2",
+    "sourceHtmlHash": "1229f4bc6258858aaf76cbfdb32fccb9cc57d922471ca9f4b36bb61a340112b1",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-06",
+    "title": "跨越資本市場的信任門檻：募資盡職調查瑕疵的分類補正與責任劃分",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "許多具備優秀技術與市場潛力的非公開發行企業，在引入策略性投資人或創業投資機構時，往往並非敗在產品競爭力不足，而是在投資方啟動盡職調查後，暴露出早期創業遺留的帳務混同、親友股權代持與職務發明權利歸屬不清等歷史瑕疵。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，在資本市場的嚴格審視下，企業在繁華賽道中之所以面臨無人問津的邊緣化困局，往往源於缺乏結構化的瑕疵清理與責任劃分機制。本文從我國《公司法》無票面金額股與特別股制度、《專利法》及《商標法》智慧財產歸屬規範，以及《商業會計法》與《稅捐稽徵法》界線出發，深入解析盡職調查瑕疵的分類補正路徑、交割前責任分配與投資協議揭露清單的設計實務。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000051",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000051",
+    "cover": {
+      "src": "/article-images/131eaba57ca68d97.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "跨越資本市場的信任門檻：募資盡職調查瑕疵的分類補正與責任劃分"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "c5e9f979082cec43f2cbb433f19fc19fc75c83808c8382fd5cfb266037272b3a",
+    "sourceHtmlHash": "590d47276b12193830c2ab54b83a9afb1e6989af6de150a4b3ebb2c1ea9cb432",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-07",
+    "title": "繁華背後的契約算計：當「富在深山」迎來外部資本的對賭與控制權考驗",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "台灣各地工業區裡有許多深耕利基市場的傳統製造廠與中小型加工廠，在熬過草創艱辛、技術穩定且帳上累積起三五千萬元營運盈餘後，往往吸引區域型投資人、中小型創投與同業合作夥伴主動登門洽談入股或合資。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，在「富在深山有遠親」的順境時刻，中小企業主最容易因為缺乏資本運作經驗，而忽略投資協議書中隱藏的業績對賭條款、反稀釋機制與特別股否決權陷阱，甚至在未經嚴謹董事會與股東會程序下倉促簽約出資。本文從我國《公司法》、《企業併購法》及《民法》契約法理出發，深度拆解外部資本條款的觸發條件、履約義務主體與價格計算機制，並為中小企業主建立創辦人個人履約能力壓力測試與反週期節制防線。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000052",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000052",
+    "cover": {
+      "src": "/article-images/fa5e34232d2821fc.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "繁華背後的契約算計：當「富在深山」迎來外部資本的對賭與控制權考驗"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "9dc26ebd859410082222004b7f957f79451b48ae73ddc0d0e880c619cdb16a63",
+    "sourceHtmlHash": "5ffdd24ca5ac38477317102b196080c9f3a295600d4dbf4792cd550f6f08014c",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-08",
+    "title": "跨國設廠的責任邊界：製造業出海的技術隔離與母公司保證風險控管",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "隨著全球供應鏈重組趨勢加速，許多台灣資本額數百萬元至數千萬元的中小型製造廠與傳統加工業，跟隨大客戶的訂單要求赴海外設廠或建立營運據點，卻常誤以為只要在當地設立一家有限責任子公司，便能將海外經營風險與台灣母公司完全隔離。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，在跨國商業實務中，母公司連帶保證、實質控制穿透、產品責任追索以及國際出口管制連坐效力，往往會讓海外子公司的法律與財務風暴直接燒回台灣母公司本體。本文從我國《貿易法》、《個人資料保護法》及國際貿易域外管制規範出發，深入剖析中小型製造業出海在跨境技術授權、出口管制成分連結、當地雇用合規與母公司保證條款上的風險傳導邊界，並提出務實的風險隔離與減損實務架構。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000053",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000053",
+    "cover": {
+      "src": "/article-images/d390851f9f5a9e99.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "跨國設廠的責任邊界：製造業出海的技術隔離與母公司保證風險控管"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "fd8be8a5b627bfcc5d268c8dd4145d6bfca7763750ed7476d82ccbe823386a7f",
+    "sourceHtmlHash": "3e905515a4cab93808234b76d1ac6b76f4546358b47c857d9c15e4c91355c38d",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-09",
+    "title": "別讓交情侵蝕營運現金流：連續性商業交易的動態授信與債權保全紀律",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "在非公開發行企業的日常商業往來中，業務團隊往往為了維繫與老客戶的交情或衝刺帳面營收，在缺乏剛性信用額度審查的情況下不斷放寬應收帳款天期，導致企業陷入「賺了帳面利潤、賠了營運現金流」的財務困境。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，在連續性商業供貨交易裡，一旦長期往來客戶財務惡化或突然倒閉，人情交情在資金斷鏈面前往往薄如紙張，企業唯有透過制度化的動態授信分級、合法的逾期停供抗辯以及事前擔保物權配置，方能守住現金流底線。本文從我國《民法》同時履行抗辯權與最高限額抵押權、《動產擔保交易法》動產抵押與附條件買賣之法理區分、《票據法》本票裁定及《民事訴訟法》假扣押要件出發，建構連續性商業交易的債權防禦與緊急應變實務架構。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000054",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000054",
+    "cover": {
+      "src": "/article-images/cb3275a0d2680c71.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "別讓交情侵蝕營運現金流：連續性商業交易的動態授信與債權保全紀律"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "c1f8a6b259b4e60ec0d1885e08f691c6853902c4598a4dcc992c862eef54b62c",
+    "sourceHtmlHash": "2788a589ff6e185f155a1f0843367d74bc62da5b994fc8989e1f3268c5b8f9fd",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-10",
+    "title": "從價格競爭走向結構共生：跨企業共同研發聯盟的權利分配與競爭法紅線",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "在技術迭代加速與供應鏈高度整合的時代，非公開發行企業若僅憑單打獨鬥進行低價搶單，極易在同質化紅海中耗盡利潤。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，許多中堅製造業與科技企業開始嘗試與上下游夥伴或同業組成共同研發聯盟，試圖用技術共研打破價格殺戮，卻常因為事前未釐清背景與前景智慧財產權的歸屬界線、一方中途退出後的使用權結算機制，以及忽略《公平交易法》聯合行為的合規門檻，導致合作破局甚至招致主管機關重罰。本文從我國《專利法》共有權利限制、《公平交易法》聯合行為例外許可規範及《公司法》獎酬激勵制度出發，深入剖析跨企業共同研發協議的核心權利分配架構、退出結算設計及反壟斷合規邊界。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000055",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000055",
+    "cover": {
+      "src": "/article-images/50ac0300012724d4.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "從價格競爭走向結構共生：跨企業共同研發聯盟的權利分配與競爭法紅線"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "4fc505dddf8b6275b38ee4601d88948bd0cbcce752d22b3dec3ceb5ab885e439",
+    "sourceHtmlHash": "79cc0c2a884061683054ac2306a5b44ae315820c72d6fd109ed7098aab10f00e",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-11",
+    "title": "跨越世代交替的治理斷點：創辦人身後的股權承接、資金籌措與繼承權協調",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "在台灣無數中小型製造業與家族商號的世代交棒過程中，創辦人往往只關注生前如何分配股份或設立閉鎖性公司，卻忽略了當創辦人驟逝那一刻，股權過戶空窗期、表決權銜接以及參與經營與未參與經營繼承人之間的財產權益衝突。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，即便中小企業在章程中設計了繼承限制條款，若沒有預先規劃指定承購人的買回資金來源，或者誤以為公司可以直接動用營運資金買回身故股東股份，這套傳承架構在執行時依然會陷入癱瘓。本文從我國《公司法》閉鎖性規定與公司買回自己股份限制、《信託法》股權信託機制，以及《民法》第 1223 條特留分修正過渡規定與第 1225 條扣減權出發，深度解析中小企業創辦人身後的股權承接程序、買回資金籌措及跨世代權益協調實務。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000056",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000056",
+    "cover": {
+      "src": "/article-images/dc6d094a0ce790b2.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "跨越世代交替的治理斷點：創辦人身後的股權承接、資金籌措與繼承權協調"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "98cbb6888c4db0ba74c45bdecbc1f5a31ee55d7672f1271d2d9d08e551c24d7c",
+    "sourceHtmlHash": "e600a8f88bd091fbacfc307cdd17a60cb36fd21805f0b07047cc5d0be6d511d4",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20261225-12",
+    "title": "看透世態之後的優雅離席：創辦人自我去中心化與退場後的真實權限移交",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/25",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "在台灣無數資本額數百萬元至數千萬元的中小型製造廠與家族商號裡，許多第一代創辦人雖然在口頭上宣布交棒，甚至已經辦理完畢董事長變更登記，但公司的大小印鑑、網路銀行大額匯款憑證以及資深幹部任免權，依然牢牢握在創辦人手中。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士指出，這種名退實不退的半套交棒模式，不僅會讓接班的二代子女或專業經理人陷入有責無權的治理癱瘓，更會讓退居幕後的創辦人因為實質指揮業務，而繼續背負我國《公司法》第 8 條第 3 項實質董事的民事與刑事法律責任。本文從我國《公司法》董事會職權分工、經理人委任邊界與實質董事責任規範出發，深入拆解中小企業創辦人退場後的五大真實權限移交工程，協助家族企業完成從靠一個人偉大到靠一套制度長青的終極蛻變。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000057",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000057",
+    "cover": {
+      "src": "/article-images/5f17b4476aeca324.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "看透世態之後的優雅離席：創辦人自我去中心化與退場後的真實權限移交"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-25",
+    "publicationEdition": "legal-column-20261225",
+    "textHash": "7812222fb22406e9245b0bd135c7357a5a5d66d4ce111c3108d1a967df5396e7",
+    "sourceHtmlHash": "7e7d4777165314a611d140752c6f6a9702df1143cfb176fb9ab1469fb7d9a872",
+    "bodyImageCount": 11
   }
 ]

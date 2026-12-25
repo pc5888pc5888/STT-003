@@ -26,7 +26,7 @@
 /* The approved source uses a 24px anchor offset; account for the STT fixed header. */
 #root .stt-article-body[data-article-id^="financial-governance-"] :is(h2,h3,h4,h5)[id]{scroll-margin-top:calc(var(--stt-header-height,76px) + 24px)}
 /* Supplied legal edition headings remain visible beneath the fixed navigation. */
-#root .stt-article-body[data-publication-edition="legal-insights-20261221"] #stt-legal-v2 :is(h2,h3,h4,h5)[id]{scroll-margin-top:calc(var(--stt-header-height,76px) + 24px)}
+#root .stt-article-body[data-publication-edition="legal-insights-20261221"] #stt-legal-v2 :is(h2,h3,h4,h5)[id], #root .stt-article-body[data-publication-edition="legal-column-20261225"] #stt-legal-v2 :is(h2,h3,h4,h5)[id] {scroll-margin-top:calc(var(--stt-header-height,76px) + 24px)}
 .stt-article-body h2{font-size:1.5em;font-weight:700;margin:1.5em 0 .8em}
 .stt-article-body h3{font-size:1.25em;font-weight:600;margin:1.4em 0 .7em}
 .stt-article-body ul{list-style:disc;padding-left:1.5em}.stt-article-body ol{list-style:decimal;padding-left:1.5em}

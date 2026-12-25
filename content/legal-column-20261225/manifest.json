@@ -1,0 +1,306 @@
+{
+  "edition": "legal-column-20261225",
+  "date": "2026/12/25",
+  "articles": [
+    {
+      "n": 1,
+      "id": "legal-column-20261225-01",
+      "path": "/columns/articles/000046",
+      "sourceFile": "source/01.html",
+      "sourceSha256": "08da3ae716c594e0af694cb9903e97e04661846d60bef5d6c101806a56ff44f1",
+      "title": "國家靠「以法治國」，中小企業靠「以治立企」",
+      "subtitle": "重讀《增廣賢文》的治理智慧：不同公司型態如何建立第一套可運作的決策制度",
+      "cover": {
+        "src": "/article-images/ab77c6d071ea56ef.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "國家靠「以法治國」，中小企業靠「以治立企」"
+      },
+      "coverAsset": {
+        "path": "/article-images/ab77c6d071ea56ef.jpg",
+        "sha256": "ab77c6d071ea56ef6637c483366fa55179bffaeb044d44b6162fa027837a39ad",
+        "bytes": 405589,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/ab77c6d071ea56ef.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 2,
+      "id": "legal-column-20261225-02",
+      "path": "/columns/articles/000047",
+      "sourceFile": "source/02.html",
+      "sourceSha256": "ffa53b79800f8ed36e8a373d3dac73cea1d7a00e1f43c8805a30a652ccdd7edf",
+      "title": "信任不能替代制度邊界：從「人情似紙」看核心人員離職與人才延攬防線",
+      "subtitle": "營業秘密合理保密措施、合法數位鑑識、競業補償與新雇主連坐抗辯之實務解析",
+      "cover": {
+        "src": "/article-images/78d69a4dd096effa.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "信任不能替代制度邊界：從「人情似紙」看核心人員離職與人才延攬防線"
+      },
+      "coverAsset": {
+        "path": "/article-images/78d69a4dd096effa.jpg",
+        "sha256": "78d69a4dd096effae892ec8cc2956cc676c978d80fc2a8bec114c26cd09526ef",
+        "bytes": 409865,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/78d69a4dd096effa.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 3,
+      "id": "legal-column-20261225-03",
+      "path": "/columns/articles/000048",
+      "sourceFile": "source/03.html",
+      "sourceSha256": "5362d33e84c6092037961912de29875bf23f307a66867dcd823363ce5fc05fd5",
+      "title": "均分股權下的治理困局：以「契約秩序」化解合夥人的進退博弈",
+      "subtitle": "非公開發行公司股權僵局估值、買賣選擇權、履約資金與閉鎖性章程之設計邊界",
+      "cover": {
+        "src": "/article-images/546471c662622608.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "均分股權下的治理困局：以「契約秩序」化解合夥人的進退博弈"
+      },
+      "coverAsset": {
+        "path": "/article-images/546471c662622608.jpg",
+        "sha256": "546471c6626226080498c88ddaeeebffdca50a570913b3a90481f8fded555871",
+        "bytes": 363833,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/546471c662622608.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 4,
+      "id": "legal-column-20261225-04",
+      "path": "/columns/articles/000049",
+      "sourceFile": "source/04.html",
+      "sourceSha256": "299e21a46a45e48947a67022e91cd72127ebe6a6f1cf0c420dc56278a0fe6799",
+      "title": "技術升級不等於解僱正當性：人工智慧轉型浪潮下的勞動法遵紅線",
+      "subtitle": "勞動部最新人工智慧勞權指引性質辨析、安置義務審查與人事演算法監督實務",
+      "cover": {
+        "src": "/article-images/70412d7233ad6acd.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "技術升級不等於解僱正當性：人工智慧轉型浪潮下的勞動法遵紅線"
+      },
+      "coverAsset": {
+        "path": "/article-images/70412d7233ad6acd.jpg",
+        "sha256": "70412d7233ad6acd4deb06343c5e8f2a8d1315357c6aced010f447214c5e8efc",
+        "bytes": 364101,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/70412d7233ad6acd.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 5,
+      "id": "legal-column-20261225-05",
+      "path": "/columns/articles/000050",
+      "sourceFile": "source/05.html",
+      "sourceSha256": "1229f4bc6258858aaf76cbfdb32fccb9cc57d922471ca9f4b36bb61a340112b1",
+      "title": "合規壓力的供應鏈傳導：中小企業面對大廠採購條款的風險分配與談判",
+      "subtitle": "碳盤查數據義務、資安事故連帶賠償上限、第三方稽核費用與契約終止權之攻防",
+      "cover": {
+        "src": "/article-images/0228d103396b81be.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "合規壓力的供應鏈傳導：中小企業面對大廠採購條款的風險分配與談判"
+      },
+      "coverAsset": {
+        "path": "/article-images/0228d103396b81be.jpg",
+        "sha256": "0228d103396b81be61ece57092b42a636b2ffba8d8dfb8bf54bea0307fcc3431",
+        "bytes": 461368,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/0228d103396b81be.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 6,
+      "id": "legal-column-20261225-06",
+      "path": "/columns/articles/000051",
+      "sourceFile": "source/06.html",
+      "sourceSha256": "590d47276b12193830c2ab54b83a9afb1e6989af6de150a4b3ebb2c1ea9cb432",
+      "title": "跨越資本市場的信任門檻：募資盡職調查瑕疵的分類補正與責任劃分",
+      "subtitle": "財務帳務混同清理、職務發明權利歸屬、無票面金額股運用與交易揭露清單設計",
+      "cover": {
+        "src": "/article-images/131eaba57ca68d97.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "跨越資本市場的信任門檻：募資盡職調查瑕疵的分類補正與責任劃分"
+      },
+      "coverAsset": {
+        "path": "/article-images/131eaba57ca68d97.jpg",
+        "sha256": "131eaba57ca68d9792016949ec8c6d53764d4a1390866f9a534865f3dffc08d2",
+        "bytes": 451337,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/131eaba57ca68d97.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 7,
+      "id": "legal-column-20261225-07",
+      "path": "/columns/articles/000052",
+      "sourceFile": "source/07.html",
+      "sourceSha256": "5ffdd24ca5ac38477317102b196080c9f3a295600d4dbf4792cd550f6f08014c",
+      "title": "繁華背後的契約算計：當「富在深山」迎來外部資本的對賭與控制權考驗",
+      "subtitle": "估值調整條款觸發條件、反稀釋機制、董事會程序合規與創辦人履約能力壓力測試",
+      "cover": {
+        "src": "/article-images/fa5e34232d2821fc.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "繁華背後的契約算計：當「富在深山」迎來外部資本的對賭與控制權考驗"
+      },
+      "coverAsset": {
+        "path": "/article-images/fa5e34232d2821fc.jpg",
+        "sha256": "fa5e34232d2821fc5dcc814c2a38e707e4869d81488d5074e93b60f36ded921a",
+        "bytes": 434556,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/fa5e34232d2821fc.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 8,
+      "id": "legal-column-20261225-08",
+      "path": "/columns/articles/000053",
+      "sourceFile": "source/08.html",
+      "sourceSha256": "3e905515a4cab93808234b76d1ac6b76f4546358b47c857d9c15e4c91355c38d",
+      "title": "跨國設廠的責任邊界：製造業出海的技術隔離與母公司保證風險控管",
+      "subtitle": "跨境技術授權架構、國際出口管制連結、當地雇用合規與風險傳導防火牆之建構",
+      "cover": {
+        "src": "/article-images/d390851f9f5a9e99.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "跨國設廠的責任邊界：製造業出海的技術隔離與母公司保證風險控管"
+      },
+      "coverAsset": {
+        "path": "/article-images/d390851f9f5a9e99.jpg",
+        "sha256": "d390851f9f5a9e99e97315c2501d44960a7d40b27fb05c9b83e2cd1d1d210086",
+        "bytes": 462867,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/d390851f9f5a9e99.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 9,
+      "id": "legal-column-20261225-09",
+      "path": "/columns/articles/000054",
+      "sourceFile": "source/09.html",
+      "sourceSha256": "2788a589ff6e185f155a1f0843367d74bc62da5b994fc8989e1f3268c5b8f9fd",
+      "title": "別讓交情侵蝕營運現金流：連續性商業交易的動態授信與債權保全紀律",
+      "subtitle": "應收帳款逾期停供抗辯、最高限額抵押權、動產附條件買賣與緊急保全程序實務",
+      "cover": {
+        "src": "/article-images/cb3275a0d2680c71.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "別讓交情侵蝕營運現金流：連續性商業交易的動態授信與債權保全紀律"
+      },
+      "coverAsset": {
+        "path": "/article-images/cb3275a0d2680c71.jpg",
+        "sha256": "cb3275a0d2680c7158d74f3bb2b4215b29347c153e2d69406d916ba49d4def6b",
+        "bytes": 356825,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/cb3275a0d2680c71.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 10,
+      "id": "legal-column-20261225-10",
+      "path": "/columns/articles/000055",
+      "sourceFile": "source/10.html",
+      "sourceSha256": "79cc0c2a884061683054ac2306a5b44ae315820c72d6fd109ed7098aab10f00e",
+      "title": "從價格競爭走向結構共生：跨企業共同研發聯盟的權利分配與競爭法紅線",
+      "subtitle": "背景與前景智慧財產權歸屬、合作退出後使用權結算及聯合行為例外許可之審查",
+      "cover": {
+        "src": "/article-images/50ac0300012724d4.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "從價格競爭走向結構共生：跨企業共同研發聯盟的權利分配與競爭法紅線"
+      },
+      "coverAsset": {
+        "path": "/article-images/50ac0300012724d4.jpg",
+        "sha256": "50ac0300012724d49ee404881bbc3d90d212f660d93b163f460768bb427ece47",
+        "bytes": 482253,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/50ac0300012724d4.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 11,
+      "id": "legal-column-20261225-11",
+      "path": "/columns/articles/000056",
+      "sourceFile": "source/11.html",
+      "sourceSha256": "e600a8f88bd091fbacfc307cdd17a60cb36fd21805f0b07047cc5d0be6d511d4",
+      "title": "跨越世代交替的治理斷點：創辦人身後的股權承接、資金籌措與繼承權協調",
+      "subtitle": "閉鎖性公司繼承限制實務、指定承購人資金規劃、股權信託與特留分新舊法過渡應對",
+      "cover": {
+        "src": "/article-images/dc6d094a0ce790b2.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "跨越世代交替的治理斷點：創辦人身後的股權承接、資金籌措與繼承權協調"
+      },
+      "coverAsset": {
+        "path": "/article-images/dc6d094a0ce790b2.jpg",
+        "sha256": "dc6d094a0ce790b2d4f71e39e1e8695266e0ca068c0e065d09c463bca8e23705",
+        "bytes": 404125,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/dc6d094a0ce790b2.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 12,
+      "id": "legal-column-20261225-12",
+      "path": "/columns/articles/000057",
+      "sourceFile": "source/12.html",
+      "sourceSha256": "7e7d4777165314a611d140752c6f6a9702df1143cfb176fb9ab1469fb7d9a872",
+      "title": "看透世態之後的優雅離席：創辦人自我去中心化與退場後的真實權限移交",
+      "subtitle": "印鑑保管、銀行動撥授權、經理人任免邊界、資訊取得權與實質董事責任之制度劃分",
+      "cover": {
+        "src": "/article-images/5f17b4476aeca324.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "看透世態之後的優雅離席：創辦人自我去中心化與退場後的真實權限移交"
+      },
+      "coverAsset": {
+        "path": "/article-images/5f17b4476aeca324.jpg",
+        "sha256": "5f17b4476aeca32422c35fecac6ade0fd91345d9e1e5735be24dc4f6bca9ad7d",
+        "bytes": 344223,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/5f17b4476aeca324.jpg",
+        "publicationEdition": "legal-column-20261225",
+        "originalUpload": true
+      }
+    }
+  ]
+}

@@ -12,7 +12,7 @@ export function ArticleContent({ article: source }: { article: ArticleDocument }
   const article = articleReadingView(source);
   const intro = article.intro!;
   const artwork = article.columnArtwork || COLUMN_ARTWORK[article.series as keyof typeof COLUMN_ARTWORK];
-  const isCurrentLegalEdition = article.publicationEdition === 'legal-insights-20261221';
+  const isCurrentLegalEdition = article.publicationEdition === 'legal-insights-20261221' || article.publicationEdition === 'legal-column-20261225';
   const series = SERIES.find(item => item.key === article.series);
   const isSttPublication = article.sourceRelation === 'stt';
   const related = ARTICLE_INDEX.filter(item => item.series === article.series && item.id !== article.id).slice(0, 3);
