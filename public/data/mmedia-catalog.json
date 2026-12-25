@@ -14,7 +14,7 @@
     "verification": "All seven source fields exactly match the uploaded 212-record snapshot after restoring its original whitespace."
   },
   "schemaVersion": "2.0",
-  "syncedAt": "2026-12-24T18:55:02.881310+00:00",
+  "syncedAt": "2026-12-25T06:23:18.499875+00:00",
   "sync": {
     "method": "public-author-index-and-more",
     "complete": true,
