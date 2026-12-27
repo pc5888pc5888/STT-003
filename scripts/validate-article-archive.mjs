@@ -3,6 +3,7 @@ import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { EDITION, PACKAGE_PATH, preparePublication, imageDimensions } from './import-legal-insights-20261221.mjs';
 import { EDITION as COLUMN_EDITION, prepare as prepareColumn } from './import-legal-column-20261225.mjs';
+import { EDITION as COLUMN_EDITION_1228, prepare as prepareColumn1228 } from './import-legal-column-20261228.mjs';
 
 const sha256 = data => crypto.createHash('sha256').update(data).digest('hex');
 const gitBlobSha = data => crypto.createHash('sha1').update(Buffer.from(`blob ${data.length}\0`)).update(data).digest('hex');
@@ -44,10 +45,11 @@ assert.equal(preservedById.size, 279);
 
 const allArticles = JSON.parse(fs.readFileSync('public/data/article-index.json', 'utf8'));
 const allAssets = JSON.parse(fs.readFileSync('public/data/article-assets.json', 'utf8'));
-// The 2026-12-25 column edition is verified separately below; the checks that
+const COLUMN_EDITIONS = [COLUMN_EDITION, COLUMN_EDITION_1228];
+// The 2026-12-25 and 2026-12-28 column editions are verified separately below; the checks that
 // follow keep guarding every earlier article and image exactly as before.
-const articles = allArticles.filter(x => x.publicationEdition !== COLUMN_EDITION);
-const assets = allAssets.filter(x => x.publicationEdition !== COLUMN_EDITION);
+const articles = allArticles.filter(x => !COLUMN_EDITIONS.includes(x.publicationEdition));
+const assets = allAssets.filter(x => !COLUMN_EDITIONS.includes(x.publicationEdition));
 const legacy = JSON.parse(fs.readFileSync('public/data/mmedia-catalog.json', 'utf8'));
 const nativeImport = JSON.parse(fs.readFileSync('content/financial-governance-20261122/manifest.json', 'utf8'));
 assert.equal(nativeImport.length, 9);
@@ -98,7 +100,7 @@ for (const asset of assets) {
   assert.equal(data.length, asset.bytes);
   assert.equal(crypto.createHash('sha256').update(data).digest('hex'), asset.sha256);
 }
-const files = fs.readdirSync('public/data/articles').filter(x => x.endsWith('.json') && !x.startsWith(COLUMN_EDITION));
+const files = fs.readdirSync('public/data/articles').filter(x => x.endsWith('.json') && !COLUMN_EDITIONS.some(edition => x.startsWith(edition)));
 assert.equal(files.length, articles.length);
 for (const entry of articles) {
   const filename = `public/data/articles/${entry.id}.json`;
@@ -171,20 +173,22 @@ for (const entry of articles) {
 assert.ok(legacy.articles.some(x => x.id === 'mmedia-cee607'), 'Preserve legacy exception');
 console.log('Article archive: 315 documents (270 external + 9 financial + 36 current-source), 394 exact original-image records and hashes, 279 untouched documents/index entries, source provenance, safe markup, reading rules, IDs and legacy preservation PASS');
 
-const column = prepareColumn();
-assert.equal(column.results.length, 12);
-assert.equal(allArticles.length, articles.length + 12);
+const columns = [[prepareColumn(), 12], [prepareColumn1228(), 36]];
+assert.equal(allArticles.length, articles.length + 48);
 assert.equal(new Set(allArticles.map(x => x.path)).size, allArticles.length);
-assert.equal(allAssets.length, assets.length + 12);
-for (const { coverAsset } of column.manifest.articles) {
-  assert.deepEqual(allAssets.find(x => x.path === coverAsset.path), coverAsset);
-  const data = fs.readFileSync('public' + coverAsset.path);
-  assert.equal(data.length, coverAsset.bytes);
-  assert.equal(sha256(data), coverAsset.sha256);
+assert.equal(allAssets.length, assets.length + 48);
+for (const [column, count] of columns) {
+  assert.equal(column.results.length, count);
+  for (const { coverAsset } of column.manifest.articles) {
+    assert.deepEqual(allAssets.find(x => x.path === coverAsset.path), coverAsset);
+    const data = fs.readFileSync('public' + coverAsset.path);
+    assert.equal(data.length, coverAsset.bytes);
+    assert.equal(sha256(data), coverAsset.sha256);
+  }
+  for (const { entry, document, rule } of column.results) {
+    assert.deepEqual(allArticles.find(x => x.id === entry.id), entry);
+    assert.deepEqual(JSON.parse(fs.readFileSync(`public/data/articles/${entry.id}.json`, 'utf8')), document);
+    assert.deepEqual(readingRules[entry.id], rule);
+  }
+  console.log(`Legal column ${column.manifest.edition}: ${count} documents, covers and reading rules PASS`);
 }
-for (const { entry, document, rule } of column.results) {
-  assert.deepEqual(allArticles.find(x => x.id === entry.id), entry);
-  assert.deepEqual(JSON.parse(fs.readFileSync(`public/data/articles/${entry.id}.json`, 'utf8')), document);
-  assert.deepEqual(readingRules[entry.id], rule);
-}
-console.log('Legal column 20261225: 12 documents, covers and reading rules PASS');

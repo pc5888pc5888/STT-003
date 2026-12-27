@@ -1,0 +1,906 @@
+{
+  "edition": "legal-column-20261228",
+  "date": "2026/12/28",
+  "articles": [
+    {
+      "n": 1,
+      "id": "legal-column-20261228-01",
+      "path": "/columns/articles/000058",
+      "sourceFile": "source/01.html",
+      "sourceSha256": "3cf476b9460ee5b6f618e0225d667c98f45737cc85dca2efcaa355e18eb11704",
+      "title": "訂規則的人和做東西的人：晶片與AI重排規則後，台灣企業的位置與守備",
+      "subtitle": "營收帳與規則帳雙重盤點、授權條款防線、跨境出口管制傳導與報價開模前合規關卡",
+      "cover": {
+        "src": "/article-images/21b141e21e7afb48.png",
+        "width": 1344,
+        "height": 756,
+        "alt": "訂規則的人和做東西的人：晶片與AI重排規則後，台灣企業的位置與守備"
+      },
+      "coverAsset": {
+        "path": "/article-images/21b141e21e7afb48.png",
+        "sha256": "21b141e21e7afb48b013c4bbfc114fdf35970e51c423350b875fba01820b2601",
+        "bytes": 1225100,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/21b141e21e7afb48.png",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 2,
+      "id": "legal-column-20261228-02",
+      "path": "/columns/articles/000059",
+      "sourceFile": "source/02.html",
+      "sourceSha256": "3ead1bc15454a950fea3e98e16d2d103ae0974d77d935e5b677a575532a6141c",
+      "title": "貼進對話框的那一刻：企業使用生成式AI的營業秘密、個資與智財風險邊界",
+      "subtitle": "營業秘密合理保密・個人資料跨境傳輸・著作權保護邊界・分級准入使用規範",
+      "cover": {
+        "src": "/article-images/0b8161440501051e.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "貼進對話框的那一刻：企業使用生成式AI的營業秘密、個資與智財風險邊界"
+      },
+      "coverAsset": {
+        "path": "/article-images/0b8161440501051e.jpg",
+        "sha256": "0b8161440501051e2b654475ce36ef86cf1b5d4263a1fbabf44a4c2ac20594d7",
+        "bytes": 713117,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/0b8161440501051e.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 3,
+      "id": "legal-column-20261228-03",
+      "path": "/columns/articles/000060",
+      "sourceFile": "source/03.html",
+      "sourceSha256": "cf63ed329d19fbac4e5401b4b5c748ec88017bf3271221293188643fd325434a",
+      "title": "客戶要你保證貨不會流到某些地方：出口管制、最終用途聲明與供應鏈合規分擔",
+      "subtitle": "跨境出口管制規範・絕對結果擔保風險・最終用途聲明書・供應鏈合理查核義務",
+      "cover": {
+        "src": "/article-images/09c3fb2a5f04951f.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "客戶要你保證貨不會流到某些地方：出口管制、最終用途聲明與供應鏈合規分擔"
+      },
+      "coverAsset": {
+        "path": "/article-images/09c3fb2a5f04951f.jpg",
+        "sha256": "09c3fb2a5f04951f635a851389994d3e4c82d89bba4e838dcb4630fcf9427d28",
+        "bytes": 781739,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/09c3fb2a5f04951f.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 4,
+      "id": "legal-column-20261228-04",
+      "path": "/columns/articles/000061",
+      "sourceFile": "source/04.html",
+      "sourceSha256": "cf02f9071b8d44191845de9e4e8087f2f0d8938ab0e2fd61b11633b443f4e318",
+      "title": "接班時，技術和智財在誰名下：過戶、授權與公司法第223條的簽約代表",
+      "subtitle": "專利商標讓與登記・專屬授權契約安排・公司法第223條代表・家族傳承稅務評估",
+      "cover": {
+        "src": "/article-images/ef4fbab9c711b067.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "接班時，技術和智財在誰名下：過戶、授權與公司法第223條的簽約代表"
+      },
+      "coverAsset": {
+        "path": "/article-images/ef4fbab9c711b067.jpg",
+        "sha256": "ef4fbab9c711b0670b2442435a25b7d0a65bc33d25375f0a6433972aef0ad2b2",
+        "bytes": 719032,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/ef4fbab9c711b067.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 5,
+      "id": "legal-column-20261228-05",
+      "path": "/columns/articles/000062",
+      "sourceFile": "source/05.html",
+      "sourceSha256": "841dc13565fd34a6bae79b0828833b1c0afdb8e3eb5a1c7eaeaa3b441ab0b982",
+      "title": "簽了承攬契約，真的不是員工嗎：釋字第740號的判斷方法與往回追溯的金額",
+      "subtitle": "勞僱從屬性認定・釋字第740號・業務風險負擔・工資勞退追溯",
+      "cover": {
+        "src": "/article-images/4aa983646bc6cab2.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "簽了承攬契約，真的不是員工嗎：釋字第740號的判斷方法與往回追溯的金額"
+      },
+      "coverAsset": {
+        "path": "/article-images/4aa983646bc6cab2.jpg",
+        "sha256": "4aa983646bc6cab284020e4bdc9f38fdf087f8d7bff6d9d733e4bb7aef87fe2e",
+        "bytes": 714815,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/4aa983646bc6cab2.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 6,
+      "id": "legal-column-20261228-06",
+      "path": "/columns/articles/000063",
+      "sourceFile": "source/06.html",
+      "sourceSha256": "22970cd24d0fce7337687eac7996be5450259f5ff32358b4a2cd3beae480945b",
+      "title": "授權條款改版那一天：依賴他人架構時的契約盤點與續約談判",
+      "subtitle": "默示同意界線・轉換時間評估・可談緩衝條件・書面權利保留",
+      "cover": {
+        "src": "/article-images/3d5490233a7252cc.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "授權條款改版那一天：依賴他人架構時的契約盤點與續約談判"
+      },
+      "coverAsset": {
+        "path": "/article-images/3d5490233a7252cc.jpg",
+        "sha256": "3d5490233a7252cc8342c4336e28527916b7f46a674920ee2a90d84f08a08298",
+        "bytes": 794705,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/3d5490233a7252cc.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 7,
+      "id": "legal-column-20261228-07",
+      "path": "/columns/articles/000064",
+      "sourceFile": "source/07.html",
+      "sourceSha256": "f9877c0c86f8dac44cdd3dc6ce14c66d0e2066bdb6e0b7300f9685f7f021a76b",
+      "title": "這份文件是AI寫的，要不要告訴客戶：生成式AI交付成果的告知與瑕疵責任",
+      "subtitle": "承攬委任界線・交付告知時機・人工覆核留痕・著作權歸屬約定",
+      "cover": {
+        "src": "/article-images/c6fd5cf867854b12.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "這份文件是AI寫的，要不要告訴客戶：生成式AI交付成果的告知與瑕疵責任"
+      },
+      "coverAsset": {
+        "path": "/article-images/c6fd5cf867854b12.jpg",
+        "sha256": "c6fd5cf867854b12ed943bbce776ed704bf48e06cdab5fdabf4710470a41f95b",
+        "bytes": 755074,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/c6fd5cf867854b12.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 8,
+      "id": "legal-column-20261228-08",
+      "path": "/columns/articles/000065",
+      "sourceFile": "source/08.html",
+      "sourceSha256": "9a64da901ba1c691b2ed80be6674c4ed5f77cd09dc2269ac4fd8e5c535acc550",
+      "title": "老闆的聲音叫你匯款：深偽詐騙下的付款授權與損失分擔",
+      "subtitle": "深偽語音詐騙・多管道回撥驗證・表見代理界線・黃金一小時止付",
+      "cover": {
+        "src": "/article-images/1da7faac2648fb24.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "老闆的聲音叫你匯款：深偽詐騙下的付款授權與損失分擔"
+      },
+      "coverAsset": {
+        "path": "/article-images/1da7faac2648fb24.jpg",
+        "sha256": "1da7faac2648fb248bc71d17cbce662beb1b08782e9196623615d0691b6a5887",
+        "bytes": 726655,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/1da7faac2648fb24.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 9,
+      "id": "legal-column-20261228-09",
+      "path": "/columns/articles/000066",
+      "sourceFile": "source/09.html",
+      "sourceSha256": "eccb7ae2129734dca17b1ef4c32abda58d10751a99bb1087e688a85374863cbf",
+      "title": "供應商出事、客戶停線：斷料時對上游怎麼追、對下游怎麼交代",
+      "subtitle": "上下游契約剪刀差・不可抗力界線・有限產能比例分配・背對背責任對齊",
+      "cover": {
+        "src": "/article-images/4039525263897160.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "供應商出事、客戶停線：斷料時對上游怎麼追、對下游怎麼交代"
+      },
+      "coverAsset": {
+        "path": "/article-images/4039525263897160.jpg",
+        "sha256": "403952526389716078d2d4359983ef55c2f60d0a8ff1e403289d2b8404f546dd",
+        "bytes": 791876,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/4039525263897160.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 10,
+      "id": "legal-column-20261228-10",
+      "path": "/columns/articles/000067",
+      "sourceFile": "source/10.html",
+      "sourceSha256": "5900ef8a30d2e45839c3765a03369b53a48f3dc607a7a1bff8df67ad8e779af7",
+      "title": "試用期該簽哪一種約：定期契約限制下的試用制度設計",
+      "subtitle": "定期契約限制・不定期契約試用・客觀考核留痕・資遣預告程序",
+      "cover": {
+        "src": "/article-images/f7fcf6e1e0c40c4c.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "試用期該簽哪一種約：定期契約限制下的試用制度設計"
+      },
+      "coverAsset": {
+        "path": "/article-images/f7fcf6e1e0c40c4c.jpg",
+        "sha256": "f7fcf6e1e0c40c4c56f41c201c9d1f74eb37ac6c86f6256a4803bed6ccd947fc",
+        "bytes": 663571,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/f7fcf6e1e0c40c4c.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 11,
+      "id": "legal-column-20261228-11",
+      "path": "/columns/articles/000068",
+      "sourceFile": "source/11.html",
+      "sourceSha256": "999b444fe3bada1386c5c4bb3b9e1c00162349a84e1a9cb9ae5c05c3ca9932ea",
+      "title": "接下公司，也接下哪些保證：經營權交接時的連帶保證清點",
+      "subtitle": "連帶保證盤點・最高限額抵押・銀行換保同意・交割風險隔離",
+      "cover": {
+        "src": "/article-images/eb80a9d5c2d4e5e9.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "接下公司，也接下哪些保證：經營權交接時的連帶保證清點"
+      },
+      "coverAsset": {
+        "path": "/article-images/eb80a9d5c2d4e5e9.jpg",
+        "sha256": "eb80a9d5c2d4e5e99247b1b4d55912924a2bbfe7af3327c1f49dd71e5f7868b1",
+        "bytes": 671522,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/eb80a9d5c2d4e5e9.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 12,
+      "id": "legal-column-20261228-12",
+      "path": "/columns/articles/000069",
+      "sourceFile": "source/12.html",
+      "sourceSha256": "f0c78944860556e60d6ea52d3e88e8bfbc2dd861eb5815a484385095e4c043e7",
+      "title": "換得掉嗎：AI服務改版、停用與解約的退場設計",
+      "subtitle": "單方改版漲價・資料可攜權保障・書面銷毀證明・年度退場演練",
+      "cover": {
+        "src": "/article-images/94ec3c7f618735b8.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "換得掉嗎：AI服務改版、停用與解約的退場設計"
+      },
+      "coverAsset": {
+        "path": "/article-images/94ec3c7f618735b8.jpg",
+        "sha256": "94ec3c7f618735b874561a2e15a339412d60c38771cf4a9ede0ae73ea6ee366e",
+        "bytes": 772162,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/94ec3c7f618735b8.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 13,
+      "id": "legal-column-20261228-13",
+      "path": "/columns/articles/000070",
+      "sourceFile": "source/13.html",
+      "sourceSha256": "f5e15849eb638ff373dbaa92344f61323526c02c7bc7d2d3475be515b5749821",
+      "title": "自己研發的，真的是自己的嗎：員工、外包與產學合作的成果歸屬",
+      "subtitle": "職務創作歸屬・委外智財讓與・產學學校用印・政府補助與利益迴避",
+      "cover": {
+        "src": "/article-images/95eec10ace47eb6d.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "自己研發的，真的是自己的嗎：員工、外包與產學合作的成果歸屬"
+      },
+      "coverAsset": {
+        "path": "/article-images/95eec10ace47eb6d.jpg",
+        "sha256": "95eec10ace47eb6dd891fb98dade6b1ab19234634a7ab826a5d80a94528aeaab",
+        "bytes": 763866,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/95eec10ace47eb6d.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 14,
+      "id": "legal-column-20261228-14",
+      "path": "/columns/articles/000071",
+      "sourceFile": "source/14.html",
+      "sourceSha256": "e80d5b1045486493f995b6050d1c064aef14cd0134f5a2e11648feeecf029fd2",
+      "title": "大客戶說停就停：單方解約時，供應商要守住的四筆結算費用",
+      "subtitle": "任意終止補償・已完工與在製品・不可取消專用料・未攤提模具結算",
+      "cover": {
+        "src": "/article-images/645c2a04ca098aed.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "大客戶說停就停：單方解約時，供應商要守住的四筆結算費用"
+      },
+      "coverAsset": {
+        "path": "/article-images/645c2a04ca098aed.jpg",
+        "sha256": "645c2a04ca098aed34b6a63a732fb9f8424888678bfc5a101deb8ecd14bff23b",
+        "bytes": 775229,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/645c2a04ca098aed.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 15,
+      "id": "legal-column-20261228-15",
+      "path": "/columns/articles/000072",
+      "sourceFile": "source/15.html",
+      "sourceSha256": "d6f4242b478e83f429462302dd3ce1bbbe884e13931d6f2506cd33bfc0ded467",
+      "title": "AI省下來的時間是誰的：AI導入後工作量、考核與獎酬的調整",
+      "subtitle": "調動五原則・工作規則核備・考核人工覆核・效率獎酬分享",
+      "cover": {
+        "src": "/article-images/ecae70e1dfa00ea7.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "AI省下來的時間是誰的：AI導入後工作量、考核與獎酬的調整"
+      },
+      "coverAsset": {
+        "path": "/article-images/ecae70e1dfa00ea7.jpg",
+        "sha256": "ecae70e1dfa00ea73f98225e6acd783a1a6fd62b1c8d0a86b2b6acf41aa9d389",
+        "bytes": 737353,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/ecae70e1dfa00ea7.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 16,
+      "id": "legal-column-20261228-16",
+      "path": "/columns/articles/000073",
+      "sourceFile": "source/16.html",
+      "sourceSha256": "892310dc6f19437156b3e5b1d0f4a6de319200c7e5f5ebe9789a837a21867057",
+      "title": "借款契約裡平常沒人看的那幾條：利率與景氣反轉時的加速到期與預警管理",
+      "subtitle": "加速到期條款・交叉違約風險・財務承諾指標・控制權變動同意",
+      "cover": {
+        "src": "/article-images/ea88275e9db637c8.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "借款契約裡平常沒人看的那幾條：利率與景氣反轉時的加速到期與預警管理"
+      },
+      "coverAsset": {
+        "path": "/article-images/ea88275e9db637c8.jpg",
+        "sha256": "ea88275e9db637c8bdd548b0c0ee5eb9c795afb8b59d9a0b6171972374f1fd9d",
+        "bytes": 736875,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/ea88275e9db637c8.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 17,
+      "id": "legal-column-20261228-17",
+      "path": "/columns/articles/000074",
+      "sourceFile": "source/17.html",
+      "sourceSha256": "684e1585154d759e870d1a56d434584a9fc2c06552f5e565fe3f736b91dbd6c3",
+      "title": "AI出錯，誰賠得起：供應商責任上限與保險缺口",
+      "subtitle": "供應商責任上限・上下游責任不對稱・純粹經濟損失・人工覆核與熔斷",
+      "cover": {
+        "src": "/article-images/011756e684c282f0.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "AI出錯，誰賠得起：供應商責任上限與保險缺口"
+      },
+      "coverAsset": {
+        "path": "/article-images/011756e684c282f0.jpg",
+        "sha256": "011756e684c282f0b2a881d6a28c0103fb0855b4b5b95e98ccddad73994d13fa",
+        "bytes": 756897,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/011756e684c282f0.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 18,
+      "id": "legal-column-20261228-18",
+      "path": "/columns/articles/000075",
+      "sourceFile": "source/18.html",
+      "sourceSha256": "af5f29491fd36d2eab883417431e4ba194c785139b2154849a0c2c9ba4f5d61e",
+      "title": "交棒那幾年，誰能推翻誰：兩代同堂經營期的決定權安排",
+      "subtitle": "實質董事責任・分層核決權限表・異議書面備忘錄・三年階梯式遞移",
+      "cover": {
+        "src": "/article-images/a9826c05456907b8.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "交棒那幾年，誰能推翻誰：兩代同堂經營期的決定權安排"
+      },
+      "coverAsset": {
+        "path": "/article-images/a9826c05456907b8.jpg",
+        "sha256": "a9826c05456907b87303905a64ccc5382b329d578e72041dd6be5c9bd48f914d",
+        "bytes": 655224,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/a9826c05456907b8.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 19,
+      "id": "legal-column-20261228-19",
+      "path": "/columns/articles/000076",
+      "sourceFile": "source/19.html",
+      "sourceSha256": "aa7541416994df5f29883e28511c29e0c48b0f7b545d5b10018a4ef12de34014",
+      "title": "報價單上的那個幣別：匯率劇烈波動下的長約條款設計",
+      "subtitle": "計價與給付幣別・外幣之債規定・匯率區間分擔・重議程序與避險授權",
+      "cover": {
+        "src": "/article-images/3615118719577bde.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "報價單上的那個幣別：匯率劇烈波動下的長約條款設計"
+      },
+      "coverAsset": {
+        "path": "/article-images/3615118719577bde.jpg",
+        "sha256": "3615118719577bdedfbe7662c99333a4fdbfaf108b699a5a5d8cd7b08be16249",
+        "bytes": 705941,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/3615118719577bde.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 20,
+      "id": "legal-column-20261228-20",
+      "path": "/columns/articles/000077",
+      "sourceFile": "source/20.html",
+      "sourceSha256": "3ec6f3b0282061bcf536932403ba9dd6413fefab90cf86135b8ed88693b441b3",
+      "title": "公司多給的退休金：優於法令給付的承諾、錯誤與返還",
+      "subtitle": "最低勞動保障・不當得利與善意受領・恩惠承諾算錯區分・新舊分段過渡協商",
+      "cover": {
+        "src": "/article-images/ad215d583243c42d.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "公司多給的退休金：優於法令給付的承諾、錯誤與返還"
+      },
+      "coverAsset": {
+        "path": "/article-images/ad215d583243c42d.jpg",
+        "sha256": "ad215d583243c42d2f937fdeb4454ee1e153f1cf3d06244595c1ff2fa56360bf",
+        "bytes": 701870,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/ad215d583243c42d.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 21,
+      "id": "legal-column-20261228-21",
+      "path": "/columns/articles/000078",
+      "sourceFile": "source/21.html",
+      "sourceSha256": "3c5665b9dfc1e9ec3de85820908444b048faa304144e67e58304ca8100452edc",
+      "title": "好點子一講出去就變別人的：從概念發想到技術商品化的智財佈局",
+      "subtitle": "思想表達二分・專利絕對新穎性・專利營業秘密分流・三層揭露過濾",
+      "cover": {
+        "src": "/article-images/d4048819ce74604d.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "好點子一講出去就變別人的：從概念發想到技術商品化的智財佈局"
+      },
+      "coverAsset": {
+        "path": "/article-images/d4048819ce74604d.jpg",
+        "sha256": "d4048819ce74604d4b2635ff3bf675dbd5eee06009ae1e055eb68ddd612d73d9",
+        "bytes": 669009,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/d4048819ce74604d.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 22,
+      "id": "legal-column-20261228-22",
+      "path": "/columns/articles/000079",
+      "sourceFile": "source/22.html",
+      "sourceSha256": "8e4beeeb4ea8cb90097f21c7153dade4cc99e037cc2b8d078bba08934638acb2",
+      "title": "先別急著說自己是AI公司：AI能力宣稱的廣告與募資責任",
+      "subtitle": "廣告真實義務・不實表示罰鍰・募資聲明保證・技術事實核對",
+      "cover": {
+        "src": "/article-images/c17a088d5cd23440.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "先別急著說自己是AI公司：AI能力宣稱的廣告與募資責任"
+      },
+      "coverAsset": {
+        "path": "/article-images/c17a088d5cd23440.jpg",
+        "sha256": "c17a088d5cd234405c8962152090e52b9c37e42582998f02435958bd5a1c308b",
+        "bytes": 750459,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/c17a088d5cd23440.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 23,
+      "id": "legal-column-20261228-23",
+      "path": "/columns/articles/000080",
+      "sourceFile": "source/23.html",
+      "sourceSha256": "aa1c7adfa45fcc4d0cb2207fa6fd6dcfd422bf4aa7b27fa674a0fce27bdcd868",
+      "title": "客戶說要用穩定幣付款：虛擬資產服務法上路前後的收款判斷",
+      "subtitle": "虛擬資產服務法・代物清償條款・法人合規入帳・鏈上資金來源篩檢",
+      "cover": {
+        "src": "/article-images/ebee58545c4adf85.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "客戶說要用穩定幣付款：虛擬資產服務法上路前後的收款判斷"
+      },
+      "coverAsset": {
+        "path": "/article-images/ebee58545c4adf85.jpg",
+        "sha256": "ebee58545c4adf85033d6a695bf6172d3ff39b7c86d02306f01668c0736fff36",
+        "bytes": 707694,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/ebee58545c4adf85.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 24,
+      "id": "legal-column-20261228-24",
+      "path": "/columns/articles/000081",
+      "sourceFile": "source/24.html",
+      "sourceSha256": "373a4a38e0b148c82d75c7486587e81925534d22e44e2fa2d7c4396db006b95a",
+      "title": "今天的供應商，明天的對手：供應關係中的資訊使用限制與退出安排",
+      "subtitle": "目的限定使用・衍生成果歸屬・禁止繞道搶單・黑盒設計與退出清算",
+      "cover": {
+        "src": "/article-images/3f0796e3d71cf3ea.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "今天的供應商，明天的對手：供應關係中的資訊使用限制與退出安排"
+      },
+      "coverAsset": {
+        "path": "/article-images/3f0796e3d71cf3ea.jpg",
+        "sha256": "3f0796e3d71cf3ea8bf40170e0b854b0341dacb5e32593132efa0f0e340fd16d",
+        "bytes": 723765,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/3f0796e3d71cf3ea.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 25,
+      "id": "legal-column-20261228-25",
+      "path": "/columns/articles/000082",
+      "sourceFile": "source/25.html",
+      "sourceSha256": "94d2ec28f5db01e3c201b39a7e4125ea3a618ec7b61a5094281372c4c4e2282c",
+      "title": "是借支，還是預付薪水：工資全額給付原則下的款項抵扣",
+      "subtitle": "工資全額給付・消費借貸與預付・扣款書面合意・生活必需費用底線",
+      "cover": {
+        "src": "/article-images/fbbca99a9a2dcd2d.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "是借支，還是預付薪水：工資全額給付原則下的款項抵扣"
+      },
+      "coverAsset": {
+        "path": "/article-images/fbbca99a9a2dcd2d.jpg",
+        "sha256": "fbbca99a9a2dcd2d11c0cf55e44c42f90b8f0bbcf758460ef72940455d453a64",
+        "bytes": 731211,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/fbbca99a9a2dcd2d.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 26,
+      "id": "legal-column-20261228-26",
+      "path": "/columns/articles/000083",
+      "sourceFile": "source/26.html",
+      "sourceSha256": "19828436cf87eaf40eeb052d9c020c31f05cc5a9b37cb425e58044272f06b12b",
+      "title": "代理人下的單，算公司答應了嗎：代理人AI對外表意的歸屬與信賴保護",
+      "subtitle": "電子意思表示歸屬・電子簽章法效力・錯誤撤銷限制・表見外觀與人工門檻",
+      "cover": {
+        "src": "/article-images/5be9c95afa1d2908.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "代理人下的單，算公司答應了嗎：代理人AI對外表意的歸屬與信賴保護"
+      },
+      "coverAsset": {
+        "path": "/article-images/5be9c95afa1d2908.jpg",
+        "sha256": "5be9c95afa1d2908079d83d311335127583737caa27bcacb93b48f207ad57697",
+        "bytes": 733245,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/5be9c95afa1d2908.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 27,
+      "id": "legal-column-20261228-27",
+      "path": "/columns/articles/000084",
+      "sourceFile": "source/27.html",
+      "sourceSha256": "b6319ab0e9184162102c076bb2e6f15e605128e932498a22f25be7a78c7ecb09",
+      "title": "明年分你股份：股份獎酬承諾的兌現工具",
+      "subtitle": "口頭合意拘束力・公司組織與工具選擇・分年既得機制・離職強制買回條款",
+      "cover": {
+        "src": "/article-images/073303c51a39c68e.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "明年分你股份：股份獎酬承諾的兌現工具"
+      },
+      "coverAsset": {
+        "path": "/article-images/073303c51a39c68e.jpg",
+        "sha256": "073303c51a39c68e0667375c74857f40f4a6698316c7cd1080ca092fc80ea98f",
+        "bytes": 760931,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/073303c51a39c68e.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 28,
+      "id": "legal-column-20261228-28",
+      "path": "/columns/articles/000085",
+      "sourceFile": "source/28.html",
+      "sourceSha256": "7dcd434a37bc1386da2d2cf151c547f2dd00d4f37994864323606d68fe5a8e21",
+      "title": "大客戶要你只跟他那一邊做生意：排他要求的範圍、對價與解除條件",
+      "subtitle": "限制競爭審查・四維度範圍限縮・最低保證採購量・自動解除逃生門",
+      "cover": {
+        "src": "/article-images/35e88eb8a7f2f963.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "大客戶要你只跟他那一邊做生意：排他要求的範圍、對價與解除條件"
+      },
+      "coverAsset": {
+        "path": "/article-images/35e88eb8a7f2f963.jpg",
+        "sha256": "35e88eb8a7f2f9630f6deb731b485457b7e2970b9a5a203bc4dd00540563edab",
+        "bytes": 650141,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/35e88eb8a7f2f963.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 29,
+      "id": "legal-column-20261228-29",
+      "path": "/columns/articles/000086",
+      "sourceFile": "source/29.html",
+      "sourceSha256": "738906f6d7191e3cc16ff508bad36da6c42c045f32c69622063c894b270ccc6f",
+      "title": "薪資單拆成很多格：津貼與獎金，哪些算工資",
+      "subtitle": "勞務對價與經常性・工資舉證推定・加班費與勞退追溯・獎金發放條件設計",
+      "cover": {
+        "src": "/article-images/2254bb8f05f5fba5.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "薪資單拆成很多格：津貼與獎金，哪些算工資"
+      },
+      "coverAsset": {
+        "path": "/article-images/2254bb8f05f5fba5.jpg",
+        "sha256": "2254bb8f05f5fba5b52228188ff6d4bade23abfcabac1f0f019d76f7b25f613e",
+        "bytes": 601311,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/2254bb8f05f5fba5.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 30,
+      "id": "legal-column-20261228-30",
+      "path": "/columns/articles/000087",
+      "sourceFile": "source/30.html",
+      "sourceSha256": "36ea1a6247046ccc1cef160c8ef777447ce21180884a67593baf1720b7dde651",
+      "title": "給代理人一張權限表：哪些事交給 AI、交到什麼程度",
+      "subtitle": "核心保留事項清單・金額對象行為分級・核定主管權責劃分・緊急停用熔斷機制",
+      "cover": {
+        "src": "/article-images/ce0fb79397d28d1b.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "給代理人一張權限表：哪些事交給 AI、交到什麼程度"
+      },
+      "coverAsset": {
+        "path": "/article-images/ce0fb79397d28d1b.jpg",
+        "sha256": "ce0fb79397d28d1b7e44f656cb121f1be2fb386f77180197075184aa5c8888a6",
+        "bytes": 693363,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/ce0fb79397d28d1b.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 31,
+      "id": "legal-column-20261228-31",
+      "path": "/columns/articles/000088",
+      "sourceFile": "source/31.html",
+      "sourceSha256": "7b9f8f3fb2fe2120fc41703d7286fc9f4608b1bb179ca76504c9546a839d58af",
+      "title": "有人想投資或併購你：投資併購意向書與分階段揭露",
+      "subtitle": "意向書拘束力界定・締約過失與保密防線・獨家協商期限代價・洋蔥式三階段揭露",
+      "cover": {
+        "src": "/article-images/a998bb6b5e8ef566.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "有人想投資或併購你：投資併購意向書與分階段揭露"
+      },
+      "coverAsset": {
+        "path": "/article-images/a998bb6b5e8ef566.jpg",
+        "sha256": "a998bb6b5e8ef5668ea2facaebd83f264fd33102bad55fd98c51b396c78d3127",
+        "bytes": 734775,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/a998bb6b5e8ef566.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 32,
+      "id": "legal-column-20261228-32",
+      "path": "/columns/articles/000089",
+      "sourceFile": "source/32.html",
+      "sourceSha256": "de29fc3414b309ce72c0af4717565a35ab45afa5d24665ffd26ab073e5507560",
+      "title": "寄出警告函之前，收到警告函之後：專利權利檢索與警告函應對",
+      "subtitle": "自由營運專利檢索・收到警告函緊急保全・請求項全要件比對・公平法發函正當程序",
+      "cover": {
+        "src": "/article-images/0739c3c729f0ff6a.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "寄出警告函之前，收到警告函之後：專利權利檢索與警告函應對"
+      },
+      "coverAsset": {
+        "path": "/article-images/0739c3c729f0ff6a.jpg",
+        "sha256": "0739c3c729f0ff6aaa15e86cc9dacb87645190476a20e773d5b6cdc55a9a0194",
+        "bytes": 835565,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/0739c3c729f0ff6a.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 33,
+      "id": "legal-column-20261228-33",
+      "path": "/columns/articles/000090",
+      "sourceFile": "source/33.html",
+      "sourceSha256": "9c03c8778637bfd1520ffe94c13011d6c55161b454acd2da83803372751b30de",
+      "title": "關稅一改，這筆差額誰付：關稅與貿易措施變動的價格分擔條款",
+      "subtitle": "國際貿易條件歸屬・稅率基準含未稅界定・階梯緩衝分擔公式・產地證明與重議退場",
+      "cover": {
+        "src": "/article-images/cb0e7637962234bf.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "關稅一改，這筆差額誰付：關稅與貿易措施變動的價格分擔條款"
+      },
+      "coverAsset": {
+        "path": "/article-images/cb0e7637962234bf.jpg",
+        "sha256": "cb0e7637962234bf6bb942943c55ca0740593c4cf40dbd417561d8b28b48fa11",
+        "bytes": 901622,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/cb0e7637962234bf.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 34,
+      "id": "legal-column-20261228-34",
+      "path": "/columns/articles/000091",
+      "sourceFile": "source/34.html",
+      "sourceSha256": "c51cbe483f558e7d2d49a428461702a34b3b73d6094d236c837e4e2dfdbf087c",
+      "title": "資料外洩的那一晚：個資與營業秘密事故的最初處置",
+      "subtitle": "戰時單一指揮架構・斷網映像數位鑑識・個資秘密分流通報・刑事追訴與根因改善",
+      "cover": {
+        "src": "/article-images/cc5ccfdce07a393e.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "資料外洩的那一晚：個資與營業秘密事故的最初處置"
+      },
+      "coverAsset": {
+        "path": "/article-images/cc5ccfdce07a393e.jpg",
+        "sha256": "cc5ccfdce07a393e5ca8003be156a16b2b16a28098a70c32635c96db9746f4d8",
+        "bytes": 895372,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/cc5ccfdce07a393e.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 35,
+      "id": "legal-column-20261228-35",
+      "path": "/columns/articles/000092",
+      "sourceFile": "source/35.html",
+      "sourceSha256": "1a84ae10d4b9b97f373793d41db5e783a9a2b17943661f0a3c852e2e2957fc15",
+      "title": "目標是人給的，做法是它選的：代理人AI事故的歸責與舉證",
+      "subtitle": "三方責任邊界劃分・善良管理注意義務・舉證責任轉換風險・四欄位決定紀錄鏈",
+      "cover": {
+        "src": "/article-images/30fb053d26b556ce.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "目標是人給的，做法是它選的：代理人AI事故的歸責與舉證"
+      },
+      "coverAsset": {
+        "path": "/article-images/30fb053d26b556ce.jpg",
+        "sha256": "30fb053d26b556ce0100a20e5a6dc563e7eb6766e5187b61e0893fd45054d165",
+        "bytes": 972208,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/30fb053d26b556ce.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 36,
+      "id": "legal-column-20261228-36",
+      "path": "/columns/articles/000093",
+      "sourceFile": "source/36.html",
+      "sourceSha256": "fe1f2564c59183736c8bb22b02259b99560020b16387ba091dd9db9b199fc28b",
+      "title": "董事會上的那一張反對票：董事異議、紀錄與責任界線",
+      "subtitle": "掛名董事連帶責任・異議載明議事錄要件・漏載更正存證聲明・重大損害通報監察人",
+      "cover": {
+        "src": "/article-images/b196b2a67d56a1d3.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "董事會上的那一張反對票：董事異議、紀錄與責任界線"
+      },
+      "coverAsset": {
+        "path": "/article-images/b196b2a67d56a1d3.jpg",
+        "sha256": "b196b2a67d56a1d370bdf54a2475ca1d6c6f5077a5bc72998382d23d6e957063",
+        "bytes": 925716,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/b196b2a67d56a1d3.jpg",
+        "publicationEdition": "legal-column-20261228",
+        "originalUpload": true
+      }
+    }
+  ]
+}
