@@ -105,6 +105,10 @@ export default function FounderProfileContent20261222() {
 
     <ProfileSection id="profile-publications" title="研究與出版" kicker="RESEARCH & PUBLICATIONS">
       <p>莊博士的研究與出版主軸，長期圍繞企業接班、家族價值、公司治理、法遵導入、專業服務永續、AI Governance，以及「內在法遵」所延伸的人類判斷與決策主權。</p>
+      <p id="profile-orcid" style={{ scrollMarginTop: "8rem" }}>
+        <strong>ORCID｜研究者識別與著作紀錄</strong><br />
+        <a href="https://orcid.org/0009-0005-0147-8545" target="_blank" rel="me noopener noreferrer" aria-label="開啟莊鈞翔博士的 ORCID 公開研究紀錄（另開分頁）" style={{ display: "inline-block", padding: "0.5rem 0", overflowWrap: "anywhere" }}>https://orcid.org/0009-0005-0147-8545<span aria-hidden="true"> ↗</span></a>
+      </p>
       <div className="stt-eric-publication-list">{AUTHOR_PROFILE.publications.map(title => <div className="stt-eric-publication-row" key={title}><b>PUBLICATION</b><div>{title}</div></div>)}</div>
       <Link to="/insights">進入研究與出版 →</Link>
       <p><Link to="/columns/legal">閱讀莊博士法律專欄 →</Link></p>
