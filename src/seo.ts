@@ -4,6 +4,7 @@ import AUTHOR_PROFILE from "./data/authorProfile.json";
 import FOUNDER_FACTS from "./data/founderProfileFacts20261222.json";
 import { RETAINED_META } from "./data/retainedRouteMetadata";
 import { BOOKS } from "./data/contentRegistry";
+import { publicationCanonicalPath } from "./data/publicationPagination";
 export const STT_CANONICAL_ORIGIN = "https://stt-003.vercel.app";
 
 export type MetaRecord = {
@@ -440,10 +441,10 @@ function addSchema(data: unknown) {
   document.head.appendChild(node);
 }
 
-export function applyGovernedMetadata(pathname: string) {
+export function applyGovernedMetadata(pathname: string, search = "") {
   const normalized = pathname !== "/" ? pathname.replace(/\/$/, "") : "/";
   const formal = FORMAL_META[normalized];
-  const canonical = `${STT_CANONICAL_ORIGIN}${normalized === "/" ? "/" : normalized}`;
+  const canonical = `${STT_CANONICAL_ORIGIN}${publicationCanonicalPath(normalized, search)}`;
   const language = formal?.language ?? (normalized === "/en" || normalized.startsWith("/en/") ? "en" : normalized === "/ja" || normalized.startsWith("/ja/") ? "ja" : normalized === "/ko" || normalized.startsWith("/ko/") ? "ko" : "zh-Hant-TW");
   const isEnglish = language === "en";
   const isJapanese = language === "ja";

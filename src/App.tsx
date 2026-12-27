@@ -95,7 +95,7 @@ export function PublicShell({ children }: ShellProps) {
     return () => cancelAnimationFrame(frame);
   }, [location.pathname, location.hash]);
 
-  useEffect(() => { applyGovernedMetadata(location.pathname); }, [location.pathname]);
+  useEffect(() => { applyGovernedMetadata(location.pathname, location.search); }, [location.pathname, location.search]);
 
   useEffect(() => {
     if (!menuOpen) return;

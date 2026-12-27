@@ -1,10 +1,11 @@
 import PublicProfileLinks from "../components/PublicProfileLinks";
-import { useMemo, useRef } from "react";
+import { useMemo, useRef, type MouseEvent } from "react";
 import { Link, NavLink, Navigate, useLocation, useParams, useSearchParams } from "react-router-dom";
 import UnifiedTitleHero from "../components/UnifiedTitleHero";
 import ContentTypeHero from "../components/ContentTypeHero";
 import NotFound from "../components/NotFound";
 import { BOOKS, SERIES, THEMES, WORKS, classifyTheme, isoDate, normalized, seriesHref, sourceLabel } from "../data/contentRegistry";
+import { PUBLICATION_PAGE_SIZE } from "../data/publicationPagination";
 import "../styles/publication-library.css";
 
 export function PublicationNavigation() {
@@ -197,6 +198,7 @@ export function BookDetailPage() {
 }
 
 export function PublishedWorksPage({ series: fixedSeries }: { series?: string }) {
+  const location = useLocation();
   const [params, setParams] = useSearchParams();
   const listRef = useRef<HTMLElement>(null);
   const seriesKey = fixedSeries || params.get("series") || "";
@@ -214,7 +216,7 @@ export function PublishedWorksPage({ series: fixedSeries }: { series?: string })
     return WORKS.filter(work => (!year || work.date.startsWith(year)) && (!seriesKey || work.series === seriesKey) && (!themeKey || classifyTheme(work) === themeKey) && (!source || work.sources.some(item => item.publisher === source)) && (!needle || normalized(`${work.title} ${work.excerpt} ${work.author} ${work.category}`).includes(needle)))
       .sort((a, b) => (order === "oldest" ? 1 : -1) * ((isoDate(a.date) || "").localeCompare(isoDate(b.date) || "") || a.id.localeCompare(b.id)));
   }, [seriesKey, themeKey, source, query, order, year]);
-  const pageSize = 12, pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
+  const pageSize = PUBLICATION_PAGE_SIZE, pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
   const requested = Number(params.get("page") || 1);
   const page = Math.min(pageCount, Math.max(1, Number.isFinite(requested) ? Math.floor(requested) : 1));
   const visible = filtered.slice((page - 1) * pageSize, page * pageSize);
@@ -227,6 +229,17 @@ export function PublishedWorksPage({ series: fixedSeries }: { series?: string })
     if (scroll) requestAnimationFrame(() => listRef.current?.scrollIntoView({ block: "start", behavior: "auto" }));
   }
   function clearFilters() { setParams({}); }
+  function pageHref(number: number) {
+    const next = new URLSearchParams(params);
+    if (number === 1) next.delete("page"); else next.set("page", String(number));
+    const search = next.toString();
+    return location.pathname + (search ? `?${search}` : "");
+  }
+  function scrollToResults(event: MouseEvent<HTMLAnchorElement>) {
+    if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+      requestAnimationFrame(() => listRef.current?.scrollIntoView({ block: "start", behavior: "auto" }));
+    }
+  }
   return <div className="stt-library">
     {!fixedSeries && !seriesKey ? <ContentTypeHero
       id="columns-title"
@@ -259,7 +272,11 @@ export function PublishedWorksPage({ series: fixedSeries }: { series?: string })
         <div className="stt-work-sources">{work.sources.map(item => <div key={item.url}><span>{sourceLabel(item)}</span><a href={item.url} target="_blank" rel="noopener noreferrer">閱讀原文<span aria-hidden="true"> ↗</span><span className="stt-library-sr-only"> · {item.publisher}（另開分頁）</span></a></div>)}</div>
       </article>)}
       {visible.length === 0 && <div className="stt-library-empty"><h2>目前沒有符合條件的作品。</h2><p>調整關鍵字或清除篩選，即可重新瀏覽本區內容。</p><button type="button" onClick={clearFilters}>重新瀏覽</button></div>}
-      {pageCount > 1 && <nav className="stt-library-pagination" aria-label="作品分頁"><button type="button" disabled={page <= 1} onClick={() => update("page", String(page - 1), true)}>上一頁</button>{pages.map((n, i) => <span key={n}>{i > 0 && n - pages[i - 1] > 1 && <span aria-hidden="true">…</span>}<button type="button" aria-label={`第 ${n} 頁`} aria-current={n === page ? "page" : undefined} onClick={() => update("page", String(n), true)}>{n}</button></span>)}<button type="button" disabled={page >= pageCount} onClick={() => update("page", String(page + 1), true)}>下一頁</button></nav>}
+      {pageCount > 1 && <nav className="stt-library-pagination" aria-label="作品分頁">
+        {page > 1 ? <Link to={pageHref(page - 1)} rel="prev" onClick={scrollToResults}>上一頁</Link> : <button type="button" disabled>上一頁</button>}
+        {pages.map((n, i) => <span key={n}>{i > 0 && n - pages[i - 1] > 1 && <span aria-hidden="true">…</span>}<Link to={pageHref(n)} aria-label={`第 ${n} 頁`} aria-current={n === page ? "page" : undefined} onClick={scrollToResults}>{n}</Link></span>)}
+        {page < pageCount ? <Link to={pageHref(page + 1)} rel="next" onClick={scrollToResults}>下一頁</Link> : <button type="button" disabled>下一頁</button>}
+      </nav>}
     </section>
     <aside className="stt-library-note"><p>此處收錄作者的公開作品與原刊來源。已完成全文收錄者可直接在 STT 閱讀；外部第三方媒體仍維持獨立機構與責任邊界。</p>{fixedSeries === "legal" && <Link to="/professional-boundary">專業服務與資訊邊界 →</Link>}</aside>
     <div className="stt-library-ending"><Link to="/insights">← 返回研究與出版總覽</Link><Link to="/books">電子書與出版 →</Link></div>

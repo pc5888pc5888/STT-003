@@ -174,19 +174,227 @@
     },
     {
       "source": "/columns",
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "^0*(?<page>[2-9]|[1-9][0-9]+)$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "q"
+        },
+        {
+          "type": "query",
+          "key": "theme"
+        },
+        {
+          "type": "query",
+          "key": "source"
+        },
+        {
+          "type": "query",
+          "key": "year"
+        },
+        {
+          "type": "query",
+          "key": "series"
+        },
+        {
+          "type": "query",
+          "key": "order"
+        }
+      ],
+      "destination": "/seo-columns-page-:page.html"
+    },
+    {
+      "source": "/columns",
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "^0*1$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "q"
+        },
+        {
+          "type": "query",
+          "key": "theme"
+        },
+        {
+          "type": "query",
+          "key": "source"
+        },
+        {
+          "type": "query",
+          "key": "year"
+        },
+        {
+          "type": "query",
+          "key": "series"
+        },
+        {
+          "type": "query",
+          "key": "order"
+        }
+      ],
       "destination": "/seo-columns.html"
     },
     {
-      "source": "/columns/legal",
-      "destination": "/seo-columns-legal.html"
+      "source": "/columns",
+      "missing": [
+        {
+          "type": "query",
+          "key": "q"
+        },
+        {
+          "type": "query",
+          "key": "theme"
+        },
+        {
+          "type": "query",
+          "key": "source"
+        },
+        {
+          "type": "query",
+          "key": "year"
+        },
+        {
+          "type": "query",
+          "key": "series"
+        },
+        {
+          "type": "query",
+          "key": "order"
+        },
+        {
+          "type": "query",
+          "key": "page"
+        }
+      ],
+      "destination": "/seo-columns.html"
     },
     {
-      "source": "/columns/humanistic",
-      "destination": "/seo-columns-humanistic.html"
+      "source": "/columns",
+      "destination": "/seo-columns-client.html"
     },
     {
-      "source": "/columns/news",
-      "destination": "/seo-columns-news.html"
+      "source": "/columns/:series(legal|humanistic|news)",
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "^0*(?<page>[2-9]|[1-9][0-9]+)$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "q"
+        },
+        {
+          "type": "query",
+          "key": "theme"
+        },
+        {
+          "type": "query",
+          "key": "source"
+        },
+        {
+          "type": "query",
+          "key": "year"
+        },
+        {
+          "type": "query",
+          "key": "series"
+        },
+        {
+          "type": "query",
+          "key": "order"
+        }
+      ],
+      "destination": "/seo-columns-:series-page-:page.html"
+    },
+    {
+      "source": "/columns/:series(legal|humanistic|news)",
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "^0*1$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "q"
+        },
+        {
+          "type": "query",
+          "key": "theme"
+        },
+        {
+          "type": "query",
+          "key": "source"
+        },
+        {
+          "type": "query",
+          "key": "year"
+        },
+        {
+          "type": "query",
+          "key": "series"
+        },
+        {
+          "type": "query",
+          "key": "order"
+        }
+      ],
+      "destination": "/seo-columns-:series.html"
+    },
+    {
+      "source": "/columns/:series(legal|humanistic|news)",
+      "missing": [
+        {
+          "type": "query",
+          "key": "q"
+        },
+        {
+          "type": "query",
+          "key": "theme"
+        },
+        {
+          "type": "query",
+          "key": "source"
+        },
+        {
+          "type": "query",
+          "key": "year"
+        },
+        {
+          "type": "query",
+          "key": "series"
+        },
+        {
+          "type": "query",
+          "key": "order"
+        },
+        {
+          "type": "query",
+          "key": "page"
+        }
+      ],
+      "destination": "/seo-columns-:series.html"
+    },
+    {
+      "source": "/columns/:series(legal|humanistic|news)",
+      "destination": "/seo-columns-:series-client.html"
     },
     {
       "source": "/problems",
@@ -714,7 +922,9 @@
   "functions": {
     "api/translate.ts": {
       "includeFiles": "dist/translation-source.json",
-      "regions": ["cle1"],
+      "regions": [
+        "cle1"
+      ],
       "maxDuration": 120
     }
   }
