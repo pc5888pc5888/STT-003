@@ -3118,5 +3118,15 @@
     "sourceUrl": "https://stt-003.vercel.app/article-images/b196b2a67d56a1d3.jpg",
     "publicationEdition": "legal-column-20261228",
     "originalUpload": true
+  },
+  {
+    "path": "/article-images/6dc4da3a08884447.png",
+    "sha256": "6dc4da3a088844474fecaa5c206e5a4c5e35675fca3211782a60ccb1affaf92a",
+    "bytes": 1678772,
+    "width": 808,
+    "height": 1583,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/6dc4da3a08884447.png",
+    "publicationEdition": "legal-column-20261228",
+    "role": "author portrait"
   }
 ]

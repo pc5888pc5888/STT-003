@@ -176,10 +176,10 @@ console.log('Article archive: 315 documents (270 external + 9 financial + 36 cur
 const columns = [[prepareColumn(), 12], [prepareColumn1228(), 36]];
 assert.equal(allArticles.length, articles.length + 48);
 assert.equal(new Set(allArticles.map(x => x.path)).size, allArticles.length);
-assert.equal(allAssets.length, assets.length + 48);
+assert.equal(allAssets.length, assets.length + 49);
 for (const [column, count] of columns) {
   assert.equal(column.results.length, count);
-  for (const { coverAsset } of column.manifest.articles) {
+  for (const coverAsset of [...(column.manifest.sharedAssets || []), ...column.manifest.articles.map(x => x.coverAsset)]) {
     assert.deepEqual(allAssets.find(x => x.path === coverAsset.path), coverAsset);
     const data = fs.readFileSync('public' + coverAsset.path);
     assert.equal(data.length, coverAsset.bytes);

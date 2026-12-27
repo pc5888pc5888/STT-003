@@ -20,7 +20,7 @@ export function prepare() {
   const fixed = read('content/legal-insights-20261221/manifest.json').articles[35];
   const local = new Map(fixed.sourceImages.map(item => [item.sourceUrl, item.path]));
   // The 20261221 assets are registered at build time, so read their manifest too.
-  const assetByPath = new Map([...assets, ...read('content/legal-insights-20261221/manifest.json').assets].map(item => [item.path, item]));
+  const assetByPath = new Map([...assets, ...read('content/legal-insights-20261221/manifest.json').assets, ...manifest.sharedAssets].map(item => [item.path, item]));
   const results = manifest.articles.map(item => {
     const raw = fs.readFileSync(path.join(ROOT, item.sourceFile));
     assert.equal(sha256(raw), item.sourceSha256, item.id + ' source hash');
@@ -73,9 +73,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const index = read('public/data/article-index.json');
   const assets = read('public/data/article-assets.json');
   const rules = read('src/data/articleReadingRules.json');
-  for (const item of manifest.articles) {
-    const at = assets.findIndex(a => a.path === item.coverAsset.path);
-    if (at < 0) assets.push(item.coverAsset); else assert.equal(assets[at].sha256, item.coverAsset.sha256);
+  for (const asset of [...manifest.sharedAssets, ...manifest.articles.map(item => item.coverAsset)]) {
+    const at = assets.findIndex(a => a.path === asset.path);
+    if (at < 0) assets.push(asset); else assert.equal(assets[at].sha256, asset.sha256);
   }
   for (const { entry, document, rule } of results) {
     assert.ok(!index.some(x => x.path === entry.path && x.id !== entry.id), 'URL occupied: ' + entry.path);

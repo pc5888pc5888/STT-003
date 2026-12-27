@@ -1,13 +1,25 @@
 {
   "edition": "legal-column-20261228",
   "date": "2026/12/28",
+  "sharedAssets": [
+    {
+      "path": "/article-images/6dc4da3a08884447.png",
+      "sha256": "6dc4da3a088844474fecaa5c206e5a4c5e35675fca3211782a60ccb1affaf92a",
+      "bytes": 1678772,
+      "width": 808,
+      "height": 1583,
+      "sourceUrl": "https://stt-003.vercel.app/article-images/6dc4da3a08884447.png",
+      "publicationEdition": "legal-column-20261228",
+      "role": "author portrait"
+    }
+  ],
   "articles": [
     {
       "n": 1,
       "id": "legal-column-20261228-01",
       "path": "/columns/articles/000058",
       "sourceFile": "source/01.html",
-      "sourceSha256": "3cf476b9460ee5b6f618e0225d667c98f45737cc85dca2efcaa355e18eb11704",
+      "sourceSha256": "3cd700fe2560353ab0ab2495376c4f6c7bfeacde2e170879a5a8b7d778601a69",
       "title": "訂規則的人和做東西的人：晶片與AI重排規則後，台灣企業的位置與守備",
       "subtitle": "營收帳與規則帳雙重盤點、授權條款防線、跨境出口管制傳導與報價開模前合規關卡",
       "cover": {
@@ -32,7 +44,7 @@
       "id": "legal-column-20261228-02",
       "path": "/columns/articles/000059",
       "sourceFile": "source/02.html",
-      "sourceSha256": "3ead1bc15454a950fea3e98e16d2d103ae0974d77d935e5b677a575532a6141c",
+      "sourceSha256": "898ea988eabb9de0456f2088597b35055f809f5ac07aa042ca26c8c4e0e09997",
       "title": "貼進對話框的那一刻：企業使用生成式AI的營業秘密、個資與智財風險邊界",
       "subtitle": "營業秘密合理保密・個人資料跨境傳輸・著作權保護邊界・分級准入使用規範",
       "cover": {
@@ -57,7 +69,7 @@
       "id": "legal-column-20261228-03",
       "path": "/columns/articles/000060",
       "sourceFile": "source/03.html",
-      "sourceSha256": "cf63ed329d19fbac4e5401b4b5c748ec88017bf3271221293188643fd325434a",
+      "sourceSha256": "f355fc792706209695f7eacdb9dd01a39aee2cd55a4b1b1405a7668e1099f777",
       "title": "客戶要你保證貨不會流到某些地方：出口管制、最終用途聲明與供應鏈合規分擔",
       "subtitle": "跨境出口管制規範・絕對結果擔保風險・最終用途聲明書・供應鏈合理查核義務",
       "cover": {
@@ -82,7 +94,7 @@
       "id": "legal-column-20261228-04",
       "path": "/columns/articles/000061",
       "sourceFile": "source/04.html",
-      "sourceSha256": "cf02f9071b8d44191845de9e4e8087f2f0d8938ab0e2fd61b11633b443f4e318",
+      "sourceSha256": "6c3ea20432ce2457d65eac6dec9689e0c2745c010e9b52cbbbc4d84d7cd501e9",
       "title": "接班時，技術和智財在誰名下：過戶、授權與公司法第223條的簽約代表",
       "subtitle": "專利商標讓與登記・專屬授權契約安排・公司法第223條代表・家族傳承稅務評估",
       "cover": {
@@ -107,7 +119,7 @@
       "id": "legal-column-20261228-05",
       "path": "/columns/articles/000062",
       "sourceFile": "source/05.html",
-      "sourceSha256": "841dc13565fd34a6bae79b0828833b1c0afdb8e3eb5a1c7eaeaa3b441ab0b982",
+      "sourceSha256": "636b36539eb991471110ab2c03ddd72b7a0ff9ad24cc886b62dc44f58f83cd60",
       "title": "簽了承攬契約，真的不是員工嗎：釋字第740號的判斷方法與往回追溯的金額",
       "subtitle": "勞僱從屬性認定・釋字第740號・業務風險負擔・工資勞退追溯",
       "cover": {
@@ -132,7 +144,7 @@
       "id": "legal-column-20261228-06",
       "path": "/columns/articles/000063",
       "sourceFile": "source/06.html",
-      "sourceSha256": "22970cd24d0fce7337687eac7996be5450259f5ff32358b4a2cd3beae480945b",
+      "sourceSha256": "96b6e8751dbf7f7813ee2753ca8da3066093595a8d24c080a15e5889535e0568",
       "title": "授權條款改版那一天：依賴他人架構時的契約盤點與續約談判",
       "subtitle": "默示同意界線・轉換時間評估・可談緩衝條件・書面權利保留",
       "cover": {
@@ -157,7 +169,7 @@
       "id": "legal-column-20261228-07",
       "path": "/columns/articles/000064",
       "sourceFile": "source/07.html",
-      "sourceSha256": "f9877c0c86f8dac44cdd3dc6ce14c66d0e2066bdb6e0b7300f9685f7f021a76b",
+      "sourceSha256": "11752bd8e3fa857dc405a1ce61e835340df53c2aa287bc6587e9f25732319733",
       "title": "這份文件是AI寫的，要不要告訴客戶：生成式AI交付成果的告知與瑕疵責任",
       "subtitle": "承攬委任界線・交付告知時機・人工覆核留痕・著作權歸屬約定",
       "cover": {
@@ -182,7 +194,7 @@
       "id": "legal-column-20261228-08",
       "path": "/columns/articles/000065",
       "sourceFile": "source/08.html",
-      "sourceSha256": "9a64da901ba1c691b2ed80be6674c4ed5f77cd09dc2269ac4fd8e5c535acc550",
+      "sourceSha256": "8a657fe660f2cc61cd64e0e7fedec7c3b27aff6217e2730159187d7309af1135",
       "title": "老闆的聲音叫你匯款：深偽詐騙下的付款授權與損失分擔",
       "subtitle": "深偽語音詐騙・多管道回撥驗證・表見代理界線・黃金一小時止付",
       "cover": {
@@ -207,7 +219,7 @@
       "id": "legal-column-20261228-09",
       "path": "/columns/articles/000066",
       "sourceFile": "source/09.html",
-      "sourceSha256": "eccb7ae2129734dca17b1ef4c32abda58d10751a99bb1087e688a85374863cbf",
+      "sourceSha256": "ce5796697942ae023b64e4dc72d1c756f88725e596de558b956cb1cc5b14ed67",
       "title": "供應商出事、客戶停線：斷料時對上游怎麼追、對下游怎麼交代",
       "subtitle": "上下游契約剪刀差・不可抗力界線・有限產能比例分配・背對背責任對齊",
       "cover": {
@@ -232,7 +244,7 @@
       "id": "legal-column-20261228-10",
       "path": "/columns/articles/000067",
       "sourceFile": "source/10.html",
-      "sourceSha256": "5900ef8a30d2e45839c3765a03369b53a48f3dc607a7a1bff8df67ad8e779af7",
+      "sourceSha256": "7f45c4d3347c27ca0045b17e856e1c80df01e935dca0a9da7ef92508bcbb7176",
       "title": "試用期該簽哪一種約：定期契約限制下的試用制度設計",
       "subtitle": "定期契約限制・不定期契約試用・客觀考核留痕・資遣預告程序",
       "cover": {
@@ -257,7 +269,7 @@
       "id": "legal-column-20261228-11",
       "path": "/columns/articles/000068",
       "sourceFile": "source/11.html",
-      "sourceSha256": "999b444fe3bada1386c5c4bb3b9e1c00162349a84e1a9cb9ae5c05c3ca9932ea",
+      "sourceSha256": "083b547b03c06d108c157c80ce265d4353c9cc1c56f8d3d27e924246ceb91f3f",
       "title": "接下公司，也接下哪些保證：經營權交接時的連帶保證清點",
       "subtitle": "連帶保證盤點・最高限額抵押・銀行換保同意・交割風險隔離",
       "cover": {
@@ -282,7 +294,7 @@
       "id": "legal-column-20261228-12",
       "path": "/columns/articles/000069",
       "sourceFile": "source/12.html",
-      "sourceSha256": "f0c78944860556e60d6ea52d3e88e8bfbc2dd861eb5815a484385095e4c043e7",
+      "sourceSha256": "fc67c4779e0e31410297576e607a69854994a0f2d49aecebffe451733ce6ca7e",
       "title": "換得掉嗎：AI服務改版、停用與解約的退場設計",
       "subtitle": "單方改版漲價・資料可攜權保障・書面銷毀證明・年度退場演練",
       "cover": {
@@ -307,7 +319,7 @@
       "id": "legal-column-20261228-13",
       "path": "/columns/articles/000070",
       "sourceFile": "source/13.html",
-      "sourceSha256": "f5e15849eb638ff373dbaa92344f61323526c02c7bc7d2d3475be515b5749821",
+      "sourceSha256": "4fcc518db6f57ff08d255a4459447ab7a3eb53626483863e12e3bfcfcf957ffb",
       "title": "自己研發的，真的是自己的嗎：員工、外包與產學合作的成果歸屬",
       "subtitle": "職務創作歸屬・委外智財讓與・產學學校用印・政府補助與利益迴避",
       "cover": {
@@ -332,7 +344,7 @@
       "id": "legal-column-20261228-14",
       "path": "/columns/articles/000071",
       "sourceFile": "source/14.html",
-      "sourceSha256": "e80d5b1045486493f995b6050d1c064aef14cd0134f5a2e11648feeecf029fd2",
+      "sourceSha256": "126676b846be6d9464072f1b054ca3b3b6280fc055cf208eb81f8c364e7b0088",
       "title": "大客戶說停就停：單方解約時，供應商要守住的四筆結算費用",
       "subtitle": "任意終止補償・已完工與在製品・不可取消專用料・未攤提模具結算",
       "cover": {
@@ -357,7 +369,7 @@
       "id": "legal-column-20261228-15",
       "path": "/columns/articles/000072",
       "sourceFile": "source/15.html",
-      "sourceSha256": "d6f4242b478e83f429462302dd3ce1bbbe884e13931d6f2506cd33bfc0ded467",
+      "sourceSha256": "a5cb45ed2a6ab87f5f10008bed8fa1bd2fc2bddc33c83247e8f04f54d2ff417d",
       "title": "AI省下來的時間是誰的：AI導入後工作量、考核與獎酬的調整",
       "subtitle": "調動五原則・工作規則核備・考核人工覆核・效率獎酬分享",
       "cover": {
@@ -382,7 +394,7 @@
       "id": "legal-column-20261228-16",
       "path": "/columns/articles/000073",
       "sourceFile": "source/16.html",
-      "sourceSha256": "892310dc6f19437156b3e5b1d0f4a6de319200c7e5f5ebe9789a837a21867057",
+      "sourceSha256": "c82e3fee4022455e554fc3edde269ae7a88596e2bebdc37a1fbbe72b5910dd3f",
       "title": "借款契約裡平常沒人看的那幾條：利率與景氣反轉時的加速到期與預警管理",
       "subtitle": "加速到期條款・交叉違約風險・財務承諾指標・控制權變動同意",
       "cover": {
@@ -407,7 +419,7 @@
       "id": "legal-column-20261228-17",
       "path": "/columns/articles/000074",
       "sourceFile": "source/17.html",
-      "sourceSha256": "684e1585154d759e870d1a56d434584a9fc2c06552f5e565fe3f736b91dbd6c3",
+      "sourceSha256": "d20c935e38ead124921654d43ce357bac9d51d941993cc100044cbef79b8894a",
       "title": "AI出錯，誰賠得起：供應商責任上限與保險缺口",
       "subtitle": "供應商責任上限・上下游責任不對稱・純粹經濟損失・人工覆核與熔斷",
       "cover": {
@@ -432,7 +444,7 @@
       "id": "legal-column-20261228-18",
       "path": "/columns/articles/000075",
       "sourceFile": "source/18.html",
-      "sourceSha256": "af5f29491fd36d2eab883417431e4ba194c785139b2154849a0c2c9ba4f5d61e",
+      "sourceSha256": "dfa293e366d57a2b9825625fa2beb70e1f6d40e048a78546dda10cb22f77419f",
       "title": "交棒那幾年，誰能推翻誰：兩代同堂經營期的決定權安排",
       "subtitle": "實質董事責任・分層核決權限表・異議書面備忘錄・三年階梯式遞移",
       "cover": {
@@ -457,7 +469,7 @@
       "id": "legal-column-20261228-19",
       "path": "/columns/articles/000076",
       "sourceFile": "source/19.html",
-      "sourceSha256": "aa7541416994df5f29883e28511c29e0c48b0f7b545d5b10018a4ef12de34014",
+      "sourceSha256": "78ff37778ce88ccf8c9b2c4717a05eb7c29a05ea43d84564b9dca8b00ac04632",
       "title": "報價單上的那個幣別：匯率劇烈波動下的長約條款設計",
       "subtitle": "計價與給付幣別・外幣之債規定・匯率區間分擔・重議程序與避險授權",
       "cover": {
@@ -482,7 +494,7 @@
       "id": "legal-column-20261228-20",
       "path": "/columns/articles/000077",
       "sourceFile": "source/20.html",
-      "sourceSha256": "3ec6f3b0282061bcf536932403ba9dd6413fefab90cf86135b8ed88693b441b3",
+      "sourceSha256": "9b79a5aa687efafc9cb8d10054090412c3a436f13e4c0c5d967eba9b89aa40ff",
       "title": "公司多給的退休金：優於法令給付的承諾、錯誤與返還",
       "subtitle": "最低勞動保障・不當得利與善意受領・恩惠承諾算錯區分・新舊分段過渡協商",
       "cover": {
@@ -507,7 +519,7 @@
       "id": "legal-column-20261228-21",
       "path": "/columns/articles/000078",
       "sourceFile": "source/21.html",
-      "sourceSha256": "3c5665b9dfc1e9ec3de85820908444b048faa304144e67e58304ca8100452edc",
+      "sourceSha256": "55aa78756588ff854344683497edd549e0eb4f3a40e343a2106cc7cbc485aa5f",
       "title": "好點子一講出去就變別人的：從概念發想到技術商品化的智財佈局",
       "subtitle": "思想表達二分・專利絕對新穎性・專利營業秘密分流・三層揭露過濾",
       "cover": {
@@ -532,7 +544,7 @@
       "id": "legal-column-20261228-22",
       "path": "/columns/articles/000079",
       "sourceFile": "source/22.html",
-      "sourceSha256": "8e4beeeb4ea8cb90097f21c7153dade4cc99e037cc2b8d078bba08934638acb2",
+      "sourceSha256": "51a5227161cc58e6fea5d9b2c04e73a4b1c431405e60330da4c2f32b9d6b2528",
       "title": "先別急著說自己是AI公司：AI能力宣稱的廣告與募資責任",
       "subtitle": "廣告真實義務・不實表示罰鍰・募資聲明保證・技術事實核對",
       "cover": {
@@ -557,7 +569,7 @@
       "id": "legal-column-20261228-23",
       "path": "/columns/articles/000080",
       "sourceFile": "source/23.html",
-      "sourceSha256": "aa1c7adfa45fcc4d0cb2207fa6fd6dcfd422bf4aa7b27fa674a0fce27bdcd868",
+      "sourceSha256": "0ebafd1bf8570c06d597573a2441864ff61b847743cd762c3bf824c86eb58fbf",
       "title": "客戶說要用穩定幣付款：虛擬資產服務法上路前後的收款判斷",
       "subtitle": "虛擬資產服務法・代物清償條款・法人合規入帳・鏈上資金來源篩檢",
       "cover": {
@@ -582,7 +594,7 @@
       "id": "legal-column-20261228-24",
       "path": "/columns/articles/000081",
       "sourceFile": "source/24.html",
-      "sourceSha256": "373a4a38e0b148c82d75c7486587e81925534d22e44e2fa2d7c4396db006b95a",
+      "sourceSha256": "a9272e76b33982a42b1ecb739fae63ff08b58f059f0044ecc0e321af1b728470",
       "title": "今天的供應商，明天的對手：供應關係中的資訊使用限制與退出安排",
       "subtitle": "目的限定使用・衍生成果歸屬・禁止繞道搶單・黑盒設計與退出清算",
       "cover": {
@@ -607,7 +619,7 @@
       "id": "legal-column-20261228-25",
       "path": "/columns/articles/000082",
       "sourceFile": "source/25.html",
-      "sourceSha256": "94d2ec28f5db01e3c201b39a7e4125ea3a618ec7b61a5094281372c4c4e2282c",
+      "sourceSha256": "52fb9deb7a3d4b65f2bff7811ed5c315419a2a786c73993739f6e886c41b31aa",
       "title": "是借支，還是預付薪水：工資全額給付原則下的款項抵扣",
       "subtitle": "工資全額給付・消費借貸與預付・扣款書面合意・生活必需費用底線",
       "cover": {
@@ -632,7 +644,7 @@
       "id": "legal-column-20261228-26",
       "path": "/columns/articles/000083",
       "sourceFile": "source/26.html",
-      "sourceSha256": "19828436cf87eaf40eeb052d9c020c31f05cc5a9b37cb425e58044272f06b12b",
+      "sourceSha256": "3def8957af63ab2f238e940457c4435caf8f2b8ecbfd100b45738be629ce2e3c",
       "title": "代理人下的單，算公司答應了嗎：代理人AI對外表意的歸屬與信賴保護",
       "subtitle": "電子意思表示歸屬・電子簽章法效力・錯誤撤銷限制・表見外觀與人工門檻",
       "cover": {
@@ -657,7 +669,7 @@
       "id": "legal-column-20261228-27",
       "path": "/columns/articles/000084",
       "sourceFile": "source/27.html",
-      "sourceSha256": "b6319ab0e9184162102c076bb2e6f15e605128e932498a22f25be7a78c7ecb09",
+      "sourceSha256": "338c607ba72095cd72650883dc73d8f8bd6f097e6aefaed4445089f315467f4c",
       "title": "明年分你股份：股份獎酬承諾的兌現工具",
       "subtitle": "口頭合意拘束力・公司組織與工具選擇・分年既得機制・離職強制買回條款",
       "cover": {
@@ -682,7 +694,7 @@
       "id": "legal-column-20261228-28",
       "path": "/columns/articles/000085",
       "sourceFile": "source/28.html",
-      "sourceSha256": "7dcd434a37bc1386da2d2cf151c547f2dd00d4f37994864323606d68fe5a8e21",
+      "sourceSha256": "742f8c80c6d96dda6af550b1152aa24fcdea4009294da7d668ab5b99950ea5a5",
       "title": "大客戶要你只跟他那一邊做生意：排他要求的範圍、對價與解除條件",
       "subtitle": "限制競爭審查・四維度範圍限縮・最低保證採購量・自動解除逃生門",
       "cover": {
@@ -707,7 +719,7 @@
       "id": "legal-column-20261228-29",
       "path": "/columns/articles/000086",
       "sourceFile": "source/29.html",
-      "sourceSha256": "738906f6d7191e3cc16ff508bad36da6c42c045f32c69622063c894b270ccc6f",
+      "sourceSha256": "a95defd97d681e14d10d6fcd31598b1acdf0575f8842b7ac9ebdda1e70c83ab9",
       "title": "薪資單拆成很多格：津貼與獎金，哪些算工資",
       "subtitle": "勞務對價與經常性・工資舉證推定・加班費與勞退追溯・獎金發放條件設計",
       "cover": {
@@ -732,7 +744,7 @@
       "id": "legal-column-20261228-30",
       "path": "/columns/articles/000087",
       "sourceFile": "source/30.html",
-      "sourceSha256": "36ea1a6247046ccc1cef160c8ef777447ce21180884a67593baf1720b7dde651",
+      "sourceSha256": "0f5050956f081a4f3defcd292f48d0d2bed6adabfb9f651a0762372c04b4ebdd",
       "title": "給代理人一張權限表：哪些事交給 AI、交到什麼程度",
       "subtitle": "核心保留事項清單・金額對象行為分級・核定主管權責劃分・緊急停用熔斷機制",
       "cover": {
@@ -757,7 +769,7 @@
       "id": "legal-column-20261228-31",
       "path": "/columns/articles/000088",
       "sourceFile": "source/31.html",
-      "sourceSha256": "7b9f8f3fb2fe2120fc41703d7286fc9f4608b1bb179ca76504c9546a839d58af",
+      "sourceSha256": "2332e042afe1ca10ceb255dcaabcebbcbb89f93eced59b8ee285a4cef29da681",
       "title": "有人想投資或併購你：投資併購意向書與分階段揭露",
       "subtitle": "意向書拘束力界定・締約過失與保密防線・獨家協商期限代價・洋蔥式三階段揭露",
       "cover": {
@@ -782,7 +794,7 @@
       "id": "legal-column-20261228-32",
       "path": "/columns/articles/000089",
       "sourceFile": "source/32.html",
-      "sourceSha256": "de29fc3414b309ce72c0af4717565a35ab45afa5d24665ffd26ab073e5507560",
+      "sourceSha256": "8c16eaa0876e7943e4d3d6cffb140d283b71a6fa84b70bd5d5815ac4e4d9e717",
       "title": "寄出警告函之前，收到警告函之後：專利權利檢索與警告函應對",
       "subtitle": "自由營運專利檢索・收到警告函緊急保全・請求項全要件比對・公平法發函正當程序",
       "cover": {
@@ -807,7 +819,7 @@
       "id": "legal-column-20261228-33",
       "path": "/columns/articles/000090",
       "sourceFile": "source/33.html",
-      "sourceSha256": "9c03c8778637bfd1520ffe94c13011d6c55161b454acd2da83803372751b30de",
+      "sourceSha256": "98d6498fdbdd55a4fae210e4f2abd9705a351dfa44e15fa26884978ac1a2f1f4",
       "title": "關稅一改，這筆差額誰付：關稅與貿易措施變動的價格分擔條款",
       "subtitle": "國際貿易條件歸屬・稅率基準含未稅界定・階梯緩衝分擔公式・產地證明與重議退場",
       "cover": {
@@ -832,7 +844,7 @@
       "id": "legal-column-20261228-34",
       "path": "/columns/articles/000091",
       "sourceFile": "source/34.html",
-      "sourceSha256": "c51cbe483f558e7d2d49a428461702a34b3b73d6094d236c837e4e2dfdbf087c",
+      "sourceSha256": "00b4d709e1efe7ddaf4b06e5d8955c2fcb528b29ed7404201ce922532b11bc08",
       "title": "資料外洩的那一晚：個資與營業秘密事故的最初處置",
       "subtitle": "戰時單一指揮架構・斷網映像數位鑑識・個資秘密分流通報・刑事追訴與根因改善",
       "cover": {
@@ -857,7 +869,7 @@
       "id": "legal-column-20261228-35",
       "path": "/columns/articles/000092",
       "sourceFile": "source/35.html",
-      "sourceSha256": "1a84ae10d4b9b97f373793d41db5e783a9a2b17943661f0a3c852e2e2957fc15",
+      "sourceSha256": "57d326d3ba64b3b64d2551a6c77e57a6a4101c87d684371576aaee65d03cbdca",
       "title": "目標是人給的，做法是它選的：代理人AI事故的歸責與舉證",
       "subtitle": "三方責任邊界劃分・善良管理注意義務・舉證責任轉換風險・四欄位決定紀錄鏈",
       "cover": {
@@ -882,7 +894,7 @@
       "id": "legal-column-20261228-36",
       "path": "/columns/articles/000093",
       "sourceFile": "source/36.html",
-      "sourceSha256": "fe1f2564c59183736c8bb22b02259b99560020b16387ba091dd9db9b199fc28b",
+      "sourceSha256": "40bc2d7ecc25aad111f1d2af8c3c8180d144274c8cc4c02c123c6121a8643750",
       "title": "董事會上的那一張反對票：董事異議、紀錄與責任界線",
       "subtitle": "掛名董事連帶責任・異議載明議事錄要件・漏載更正存證聲明・重大損害通報監察人",
       "cover": {
