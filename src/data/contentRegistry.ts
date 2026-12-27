@@ -165,7 +165,8 @@ export const SERIES: SeriesRecord[] = [
 
 const sourceName = (value: string) => value === "M傳媒" ? "M 傳媒" : value;
 export const WORKS: PublishedWork[] = [
-  ...legacy.articles.filter(article => !ARTICLE_INDEX.some(item => item.sourceRelation !== "stt" && `mmedia-${item.id}` === article.id)).map(article => ({
+  // Owner-requested removal (2026-12-27): keep retired cee607 out of public listings after source sync.
+  ...legacy.articles.filter(article => article.id !== "mmedia-cee607" && !ARTICLE_INDEX.some(item => item.sourceRelation !== "stt" && `mmedia-${item.id}` === article.id)).map(article => ({
     id: article.id, title: article.title, excerpt: article.excerpt, date: article.date, sourceUnavailable: article.id === "mmedia-cee607",
     author: article.author, category: article.category, series: article.series,
     sources: [{ publisher: sourceName(article.source || legacy.source.publisher), url: article.url, relation: "external" as const }],
