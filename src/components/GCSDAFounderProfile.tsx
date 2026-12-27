@@ -40,6 +40,10 @@ export function FounderProfessionalIntroduction({ locale }: { locale: ProfileLoc
           <p className="g4-lead">在學會脈絡中，他致力於讓企業實務、學術研究與跨域專業形成持續對話的共同體，將策略判讀、制度設計、永續與減碳管理，以及人工智慧素養帶入研究與交流。人工智慧協助研究、資料整理與流程協作，重大判讀與最終決策仍由具備權限與責任的人承擔。</p>
           <p className="g4-lead">學會重視知識累積、研究傳承與產學研交流，透過清楚的制度與責任分工，連結企業、專業與學術。創會理事長提出願景與方向，學會治理依正式制度運作；GCSDA 與 STT Governance 維持獨立的機構身分、品牌與責任邊界。</p>
         </>}
+        <p id="founder-orcid" className="g4-lead" style={{ scrollMarginTop: "8rem" }}>
+          <strong>{english ? "ORCID | Researcher identifier and publication record" : "ORCID｜研究者識別與著作紀錄"}</strong><br />
+          <a href="https://orcid.org/0009-0005-0147-8545" target="_blank" rel="me noopener noreferrer" aria-label={english ? "Open Dr. Chuang's public ORCID record (new tab)" : "開啟莊鈞翔博士的 ORCID 公開研究紀錄（另開分頁）"} style={{ display: "inline-block", padding: "0.5rem 0", overflowWrap: "anywhere", textDecoration: "underline", textUnderlineOffset: "0.2em" }}>https://orcid.org/0009-0005-0147-8545<span aria-hidden="true"> ↗</span></a>
+        </p>
       </div>
     </div>
   </section>;
