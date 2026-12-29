@@ -2760,316 +2760,6 @@
     "originalUpload": true
   },
   {
-    "path": "/article-images/21b141e21e7afb48.png",
-    "sha256": "21b141e21e7afb48b013c4bbfc114fdf35970e51c423350b875fba01820b2601",
-    "bytes": 1225100,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/21b141e21e7afb48.png",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/0b8161440501051e.jpg",
-    "sha256": "0b8161440501051e2b654475ce36ef86cf1b5d4263a1fbabf44a4c2ac20594d7",
-    "bytes": 713117,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/0b8161440501051e.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/09c3fb2a5f04951f.jpg",
-    "sha256": "09c3fb2a5f04951f635a851389994d3e4c82d89bba4e838dcb4630fcf9427d28",
-    "bytes": 781739,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/09c3fb2a5f04951f.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/ef4fbab9c711b067.jpg",
-    "sha256": "ef4fbab9c711b0670b2442435a25b7d0a65bc33d25375f0a6433972aef0ad2b2",
-    "bytes": 719032,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/ef4fbab9c711b067.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/4aa983646bc6cab2.jpg",
-    "sha256": "4aa983646bc6cab284020e4bdc9f38fdf087f8d7bff6d9d733e4bb7aef87fe2e",
-    "bytes": 714815,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/4aa983646bc6cab2.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/3d5490233a7252cc.jpg",
-    "sha256": "3d5490233a7252cc8342c4336e28527916b7f46a674920ee2a90d84f08a08298",
-    "bytes": 794705,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/3d5490233a7252cc.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/c6fd5cf867854b12.jpg",
-    "sha256": "c6fd5cf867854b12ed943bbce776ed704bf48e06cdab5fdabf4710470a41f95b",
-    "bytes": 755074,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/c6fd5cf867854b12.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/1da7faac2648fb24.jpg",
-    "sha256": "1da7faac2648fb248bc71d17cbce662beb1b08782e9196623615d0691b6a5887",
-    "bytes": 726655,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/1da7faac2648fb24.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/4039525263897160.jpg",
-    "sha256": "403952526389716078d2d4359983ef55c2f60d0a8ff1e403289d2b8404f546dd",
-    "bytes": 791876,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/4039525263897160.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/f7fcf6e1e0c40c4c.jpg",
-    "sha256": "f7fcf6e1e0c40c4c56f41c201c9d1f74eb37ac6c86f6256a4803bed6ccd947fc",
-    "bytes": 663571,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/f7fcf6e1e0c40c4c.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/eb80a9d5c2d4e5e9.jpg",
-    "sha256": "eb80a9d5c2d4e5e99247b1b4d55912924a2bbfe7af3327c1f49dd71e5f7868b1",
-    "bytes": 671522,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/eb80a9d5c2d4e5e9.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/94ec3c7f618735b8.jpg",
-    "sha256": "94ec3c7f618735b874561a2e15a339412d60c38771cf4a9ede0ae73ea6ee366e",
-    "bytes": 772162,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/94ec3c7f618735b8.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/95eec10ace47eb6d.jpg",
-    "sha256": "95eec10ace47eb6dd891fb98dade6b1ab19234634a7ab826a5d80a94528aeaab",
-    "bytes": 763866,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/95eec10ace47eb6d.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/645c2a04ca098aed.jpg",
-    "sha256": "645c2a04ca098aed34b6a63a732fb9f8424888678bfc5a101deb8ecd14bff23b",
-    "bytes": 775229,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/645c2a04ca098aed.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/ecae70e1dfa00ea7.jpg",
-    "sha256": "ecae70e1dfa00ea73f98225e6acd783a1a6fd62b1c8d0a86b2b6acf41aa9d389",
-    "bytes": 737353,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/ecae70e1dfa00ea7.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/ea88275e9db637c8.jpg",
-    "sha256": "ea88275e9db637c8bdd548b0c0ee5eb9c795afb8b59d9a0b6171972374f1fd9d",
-    "bytes": 736875,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/ea88275e9db637c8.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/011756e684c282f0.jpg",
-    "sha256": "011756e684c282f0b2a881d6a28c0103fb0855b4b5b95e98ccddad73994d13fa",
-    "bytes": 756897,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/011756e684c282f0.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/a9826c05456907b8.jpg",
-    "sha256": "a9826c05456907b87303905a64ccc5382b329d578e72041dd6be5c9bd48f914d",
-    "bytes": 655224,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/a9826c05456907b8.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/3615118719577bde.jpg",
-    "sha256": "3615118719577bdedfbe7662c99333a4fdbfaf108b699a5a5d8cd7b08be16249",
-    "bytes": 705941,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/3615118719577bde.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/ad215d583243c42d.jpg",
-    "sha256": "ad215d583243c42d2f937fdeb4454ee1e153f1cf3d06244595c1ff2fa56360bf",
-    "bytes": 701870,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/ad215d583243c42d.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/d4048819ce74604d.jpg",
-    "sha256": "d4048819ce74604d4b2635ff3bf675dbd5eee06009ae1e055eb68ddd612d73d9",
-    "bytes": 669009,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/d4048819ce74604d.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/c17a088d5cd23440.jpg",
-    "sha256": "c17a088d5cd234405c8962152090e52b9c37e42582998f02435958bd5a1c308b",
-    "bytes": 750459,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/c17a088d5cd23440.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/ebee58545c4adf85.jpg",
-    "sha256": "ebee58545c4adf85033d6a695bf6172d3ff39b7c86d02306f01668c0736fff36",
-    "bytes": 707694,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/ebee58545c4adf85.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/3f0796e3d71cf3ea.jpg",
-    "sha256": "3f0796e3d71cf3ea8bf40170e0b854b0341dacb5e32593132efa0f0e340fd16d",
-    "bytes": 723765,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/3f0796e3d71cf3ea.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/fbbca99a9a2dcd2d.jpg",
-    "sha256": "fbbca99a9a2dcd2d11c0cf55e44c42f90b8f0bbcf758460ef72940455d453a64",
-    "bytes": 731211,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/fbbca99a9a2dcd2d.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/5be9c95afa1d2908.jpg",
-    "sha256": "5be9c95afa1d2908079d83d311335127583737caa27bcacb93b48f207ad57697",
-    "bytes": 733245,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/5be9c95afa1d2908.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/073303c51a39c68e.jpg",
-    "sha256": "073303c51a39c68e0667375c74857f40f4a6698316c7cd1080ca092fc80ea98f",
-    "bytes": 760931,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/073303c51a39c68e.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/35e88eb8a7f2f963.jpg",
-    "sha256": "35e88eb8a7f2f9630f6deb731b485457b7e2970b9a5a203bc4dd00540563edab",
-    "bytes": 650141,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/35e88eb8a7f2f963.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/2254bb8f05f5fba5.jpg",
-    "sha256": "2254bb8f05f5fba5b52228188ff6d4bade23abfcabac1f0f019d76f7b25f613e",
-    "bytes": 601311,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/2254bb8f05f5fba5.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/ce0fb79397d28d1b.jpg",
-    "sha256": "ce0fb79397d28d1b7e44f656cb121f1be2fb386f77180197075184aa5c8888a6",
-    "bytes": 693363,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/ce0fb79397d28d1b.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
-    "path": "/article-images/a998bb6b5e8ef566.jpg",
-    "sha256": "a998bb6b5e8ef5668ea2facaebd83f264fd33102bad55fd98c51b396c78d3127",
-    "bytes": 734775,
-    "width": 1344,
-    "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/a998bb6b5e8ef566.jpg",
-    "publicationEdition": "legal-column-20261228",
-    "originalUpload": true
-  },
-  {
     "path": "/article-images/6dc4da3a08884447.png",
     "sha256": "6dc4da3a088844474fecaa5c206e5a4c5e35675fca3211782a60ccb1affaf92a",
     "bytes": 1678772,
@@ -3080,52 +2770,362 @@
     "role": "author portrait"
   },
   {
-    "path": "/article-images/e0d0b82439d8da3a.png",
-    "sha256": "e0d0b82439d8da3ae17758f451ba8fd1d07069b5358da01dd4b5b650e5adfc07",
-    "bytes": 1468246,
+    "path": "/article-images/0f117e828934a880.png",
+    "sha256": "0f117e828934a88027b409317cc2467ad957325f24e558078e62ea692ab679fe",
+    "bytes": 1372625,
     "width": 1344,
     "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/e0d0b82439d8da3a.png",
+    "sourceUrl": "https://stt-003.vercel.app/article-images/0f117e828934a880.png",
     "publicationEdition": "legal-column-20261228",
     "originalUpload": true
   },
   {
-    "path": "/article-images/8b91a9583f001fc3.png",
-    "sha256": "8b91a9583f001fc3ff271a0ee705bc00bdbfd14b8ad715f1563bf4580d91ef90",
-    "bytes": 1506422,
+    "path": "/article-images/e4182e247bfe63e1.png",
+    "sha256": "e4182e247bfe63e116aca1becc5baa759c784e73199c9851274b0278f026fe19",
+    "bytes": 1267188,
     "width": 1344,
     "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/8b91a9583f001fc3.png",
+    "sourceUrl": "https://stt-003.vercel.app/article-images/e4182e247bfe63e1.png",
     "publicationEdition": "legal-column-20261228",
     "originalUpload": true
   },
   {
-    "path": "/article-images/a2435fd8482cdf2d.png",
-    "sha256": "a2435fd8482cdf2d0aab6f7e9675b570adb11c604c438c597d6c8825709f4524",
-    "bytes": 1460149,
+    "path": "/article-images/7982ce566d9066ee.png",
+    "sha256": "7982ce566d9066ee627980907296c42f3296eabd5bdab6e227246cb932509717",
+    "bytes": 1418018,
     "width": 1344,
     "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/a2435fd8482cdf2d.png",
+    "sourceUrl": "https://stt-003.vercel.app/article-images/7982ce566d9066ee.png",
     "publicationEdition": "legal-column-20261228",
     "originalUpload": true
   },
   {
-    "path": "/article-images/c1909cfe697a9899.png",
-    "sha256": "c1909cfe697a98993bad0e5b8404078673d32116892827ff6dc75232df0108c2",
-    "bytes": 1574780,
+    "path": "/article-images/9262b9098a1f2945.png",
+    "sha256": "9262b9098a1f2945eed0aeadcfa3c0f8710b8381399cde24bf3912123c9aa247",
+    "bytes": 1286020,
     "width": 1344,
     "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/c1909cfe697a9899.png",
+    "sourceUrl": "https://stt-003.vercel.app/article-images/9262b9098a1f2945.png",
     "publicationEdition": "legal-column-20261228",
     "originalUpload": true
   },
   {
-    "path": "/article-images/49632226901df351.png",
-    "sha256": "49632226901df351d26e4fc81c16db3ee75174c100b223eb85de372883679ba1",
-    "bytes": 1393243,
+    "path": "/article-images/b46423786ea63aaf.png",
+    "sha256": "b46423786ea63aaf991b504bb87fabd7cd530a665d08b658736434e318edb797",
+    "bytes": 1299706,
     "width": 1344,
     "height": 756,
-    "sourceUrl": "https://stt-003.vercel.app/article-images/49632226901df351.png",
+    "sourceUrl": "https://stt-003.vercel.app/article-images/b46423786ea63aaf.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/0ed026871fef2729.png",
+    "sha256": "0ed026871fef27292ed3cbb8128343df3792b45de30cda9c35eb5ac9d6740887",
+    "bytes": 1434223,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/0ed026871fef2729.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/ad2832a496034472.png",
+    "sha256": "ad2832a496034472d268bfc32193c5a3d02f925d6e7f52ed5947a117ef4eaa55",
+    "bytes": 1399729,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/ad2832a496034472.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/12a41dae4d447f21.png",
+    "sha256": "12a41dae4d447f21bcf284943e07fee12503df18bff6923d4c953e0f79160a74",
+    "bytes": 1334410,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/12a41dae4d447f21.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/0988f3fafc2b535e.png",
+    "sha256": "0988f3fafc2b535e91986e98d64488b33490fce6ee95ff1f56acdfb0bc745b44",
+    "bytes": 1438306,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/0988f3fafc2b535e.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/dfcbfc5608e0f294.png",
+    "sha256": "dfcbfc5608e0f294166eae4acadf122fe90afb385cbae4574252a5334dea30ce",
+    "bytes": 1208664,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/dfcbfc5608e0f294.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/76a5a29d7a0658a5.png",
+    "sha256": "76a5a29d7a0658a56cddd5f3ff8b8850ca0c85dfbb75e552eb85233fd2c0d8ee",
+    "bytes": 1252651,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/76a5a29d7a0658a5.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/8dcf0ba86556f65f.png",
+    "sha256": "8dcf0ba86556f65f3b11727593af4e97333e68e0f5e9e56960d52719857806d4",
+    "bytes": 1437639,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/8dcf0ba86556f65f.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/d69ddb344960f2b2.png",
+    "sha256": "d69ddb344960f2b271c43187ccdfc52cbaa85ad52b13155f631c169c292f466f",
+    "bytes": 1358297,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/d69ddb344960f2b2.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/dae595fd09eff507.png",
+    "sha256": "dae595fd09eff5073533b0c3d0015c080bd3b3b04a3406659de48c6fb2a8ef68",
+    "bytes": 1397410,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/dae595fd09eff507.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/9000f91d0481faf4.png",
+    "sha256": "9000f91d0481faf40a256fe49e9e268e7b88e49db65f9553ca66f5bd37d65ab4",
+    "bytes": 1305230,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/9000f91d0481faf4.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/74d211aa52d66745.png",
+    "sha256": "74d211aa52d6674577635545bc7954da952a8d7a5cd9853c046f8dc77dbc8979",
+    "bytes": 1302176,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/74d211aa52d66745.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/76264641fdb4145d.png",
+    "sha256": "76264641fdb4145dd7cd73fd13f1d4b7f42ef0bc4d7e0e20667bae798c25871c",
+    "bytes": 1391930,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/76264641fdb4145d.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/87bf29b2d3772f2e.png",
+    "sha256": "87bf29b2d3772f2e2dc622e05865d2482f59b1d04321bced78367757565c71ab",
+    "bytes": 1199930,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/87bf29b2d3772f2e.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/d532b3f7227a1fc1.png",
+    "sha256": "d532b3f7227a1fc15c80651b33d692adff43ab1cf7d0c28b9e570daba7a1d6f1",
+    "bytes": 1293304,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/d532b3f7227a1fc1.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/bb238d4e81c2e484.png",
+    "sha256": "bb238d4e81c2e48419ae8e54edba58c44c32c7ea40e596f07ddc5667ebdd5f23",
+    "bytes": 1290777,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/bb238d4e81c2e484.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/72b51bf50cb9903b.png",
+    "sha256": "72b51bf50cb9903bd777b98b1e379a01b48eedc3a32667ad811e42eaf5998b91",
+    "bytes": 1239645,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/72b51bf50cb9903b.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/7fbff0e43af85d8b.png",
+    "sha256": "7fbff0e43af85d8bdc53d0b80d3ca041c992e07a15a51b6807f4e5ccce003add",
+    "bytes": 1391835,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/7fbff0e43af85d8b.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/6f64bee80fef1443.png",
+    "sha256": "6f64bee80fef1443037b14ba30a407e73e2a7daa2b6edc1d3793dfdaba772593",
+    "bytes": 1312094,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/6f64bee80fef1443.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/21df7c1ae55248e2.png",
+    "sha256": "21df7c1ae55248e27ef048a04599ddb13eac9ac6411000005919e855d02716a7",
+    "bytes": 1373141,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/21df7c1ae55248e2.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/2cc128ed6c4e8a75.png",
+    "sha256": "2cc128ed6c4e8a75ca2fedc5af54ed09aca1f460d5e8338fb0d2e53d236b9c4c",
+    "bytes": 1379966,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/2cc128ed6c4e8a75.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/5a6844b90d9e6dc3.png",
+    "sha256": "5a6844b90d9e6dc33bb442b9020b1e194c4ae0383f764f9fb5cd83a93cd98879",
+    "bytes": 1373980,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/5a6844b90d9e6dc3.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/e4fe9f19718e56ef.png",
+    "sha256": "e4fe9f19718e56ef56ac28af1e42b85bccd368129a181bd238c3895d38db01e6",
+    "bytes": 1422573,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/e4fe9f19718e56ef.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/556b6c46d6660b10.png",
+    "sha256": "556b6c46d6660b10a3b1c09a305a460fa55b4028c51f24dd2ca9e8d79b166b2f",
+    "bytes": 1225883,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/556b6c46d6660b10.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/295f2664ed75015d.png",
+    "sha256": "295f2664ed75015d246b0c899a01c8070e40bc9e853cb1b45e71713c91888fe5",
+    "bytes": 1084664,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/295f2664ed75015d.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/8f15b1c563bc9b8c.png",
+    "sha256": "8f15b1c563bc9b8c4eeea3edbeb7f5d76bf07a8909539939724435a56020931a",
+    "bytes": 1245141,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/8f15b1c563bc9b8c.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/7ca6c6e38b0aa8cf.png",
+    "sha256": "7ca6c6e38b0aa8cf1575f1ad758d4e1f585628e50795141775fb328d9907e7c0",
+    "bytes": 1232113,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/7ca6c6e38b0aa8cf.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/1ad4dcdd6cbf1a0e.png",
+    "sha256": "1ad4dcdd6cbf1a0ee70a7adcc4afeea987c65eda122fe2936e4efad8579eb78b",
+    "bytes": 1474544,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/1ad4dcdd6cbf1a0e.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/4f2c09ee2fcf0925.png",
+    "sha256": "4f2c09ee2fcf09253631972aba2ed5c68b18854e085e451c62d318d168b9c3ad",
+    "bytes": 1511509,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/4f2c09ee2fcf0925.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/2d6799d329fe2cee.png",
+    "sha256": "2d6799d329fe2cee29e1eb8852ab74d7fb1e357b5417eb4700d0660c4e7a2c03",
+    "bytes": 1466132,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/2d6799d329fe2cee.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/2e798a00fa3c2e43.png",
+    "sha256": "2e798a00fa3c2e430888b5e0da5e0aca7d4eacab5d1108d8e2076b95014de1a2",
+    "bytes": 1579512,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/2e798a00fa3c2e43.png",
+    "publicationEdition": "legal-column-20261228",
+    "originalUpload": true
+  },
+  {
+    "path": "/article-images/282f34c5205d0469.png",
+    "sha256": "282f34c5205d0469c958dab64e2562b667fd1309af2c6849104761e78229ee22",
+    "bytes": 1400678,
+    "width": 1344,
+    "height": 756,
+    "sourceUrl": "https://stt-003.vercel.app/article-images/282f34c5205d0469.png",
     "publicationEdition": "legal-column-20261228",
     "originalUpload": true
   }
