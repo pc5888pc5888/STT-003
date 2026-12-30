@@ -7591,5 +7591,125 @@
     "textHash": "c65af5032897658aae579614d6b650953ac3fc5753c35e7fd4ed3f99d79ba028",
     "sourceHtmlHash": "40bc2d7ecc25aad111f1d2af8c3c8180d144274c8cc4c02c123c6121a8643750",
     "bodyImageCount": 9
+  },
+  {
+    "id": "legal-column-20261230-01",
+    "title": "系統是外包的，責任是誰的：數位政務時代的分段委外治理與法遵重構",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/30",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "一套政府系統，介面由一家廠商開發、維護換過廠商、驗證程式由另外兩家分別開發與營運，檢測又委託他人，出事時究竟誰該負責？中華企業策略永續發展學會 創會理事長 莊鈞翔博士指出，二〇二六年十二月公布的 MyData 平台戶籍資料事件，考驗的不只是技術防護，也暴露出分段委外的責任稀釋與跨機關介面的授權邊界問題。本文從現行《資通安全管理法》、《政府採購法》與《民法》出發，說明合規驗收與實質防禦的落差、停權與求償的法定門檻，並提出五項委外治理方案。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000094",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000094",
+    "cover": {
+      "src": "/article-images/7ef62ba1beca4971.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "系統是外包的，責任是誰的：數位政務時代的分段委外治理與法遵重構"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-30",
+    "publicationEdition": "legal-column-20261230",
+    "textHash": "a57d0843e79878f4a39c706c23fbb0f65811760bd95f82f399158fe0fce4c6ab",
+    "sourceHtmlHash": "20c10e6a601632b5e591d007a7166d264b2ed56a1f60fcd0e174902c5ee57c7d",
+    "bodyImageCount": 9
+  },
+  {
+    "id": "legal-column-20261230-02",
+    "title": "境外跳板偷台灣戶籍，誰是真正買家：從靜態個資外洩到金融盜轉的犯罪變現鏈",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/30",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "美國並沒有戶籍謄本制度，那麼攻擊者借道境外 IP 取得台灣人的戶籍資料，究竟能賣給誰、又怎麼變成錢？中華企業策略永續發展學會 創會理事長 莊鈞翔博士指出，光有戶籍資料很難直接搬走存款，它真正的價值，是讓陌生人取得被害人的信任。本文拆解自然人憑證、換臉影像與約定轉帳三道防線，依現行《洗錢防制法》、《詐欺犯罪危害防制條例》與《個人資料保護法》，說明金融機構的加強驗證義務，並提出兼顧隱私的跨部會預警作法。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000095",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000095",
+    "cover": {
+      "src": "/article-images/a3965118dc04792d.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "境外跳板偷台灣戶籍，誰是真正買家：從靜態個資外洩到金融盜轉的犯罪變現鏈"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-30",
+    "publicationEdition": "legal-column-20261230",
+    "textHash": "d985f38f68a8380e6c2060439eda12de82e2f4a96d2d6fc8bfe19071322b4bbc",
+    "sourceHtmlHash": "74375ba384db774b594c9ab34b4f8a2c9baccfecb2fdfec5904bed9eb18dca97",
+    "bodyImageCount": 9
+  },
+  {
+    "id": "legal-column-20261230-03",
+    "title": "IP 會換，數位指紋與程式碼不會說謊：跨境低頻滲透攻擊的鑑識與刑事追訴",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/30",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "攻擊者可以更換連線位址，台灣的檢調是否就只能束手無策？中華企業策略永續發展學會 創會理事長 莊鈞翔博士指出，跨境低頻攻擊的偵辦，必須同時從內部程式碼版本與外部連線特徵兩條線切入，而且每一項線索都有證明力的限制。本文以 MyData 平台事件為背景，說明如何區分設計疏失與刻意後門、數位證據如何通過《刑事訴訟法》檢驗、台美刑事司法互助如何啟動，以及《刑法》妨害電腦使用罪章與《個人資料保護法》的管轄與刑責，並提出三項法制建議。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000096",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000096",
+    "cover": {
+      "src": "/article-images/201bf90f662f0ec8.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "IP 會換，數位指紋與程式碼不會說謊：跨境低頻滲透攻擊的鑑識與刑事追訴"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-30",
+    "publicationEdition": "legal-column-20261230",
+    "textHash": "f904aec94ab5c835a9399b976d85991c2159629d759be0a2708e234303057ddc",
+    "sourceHtmlHash": "1ba99133a45ebe78bb59edde9da273b4f6731b734b511367c992fa80071e0c83",
+    "bodyImageCount": 9
+  },
+  {
+    "id": "legal-column-20261230-04",
+    "title": "當終身個資不再秘密：戶籍資料外洩後，每個台灣人都該啟動的法律與金融防禦",
+    "author": "莊鈞翔博士",
+    "date": "2026/12/30",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "密碼外洩可以重設，出生年月日與父母姓名卻會跟著一個人一輩子。中華企業策略永續發展學會 創會理事長 莊鈞翔博士提醒，戶籍資料可能外流之後，最危險的不是資料本身，而是急著點開假查詢連結，或認為做什麼都沒有用。本文整理一套今天就能完成的做法，包括官方查詢方式、聯徵中心當事人註記、帳戶與門號設定、家庭回撥與暗語、遭冒用時的證據保存，並說明《個人資料保護法》第 28 條的賠償要件、二億元總額上限，以及國家賠償的書面請求與時效。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000097",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000097",
+    "cover": {
+      "src": "/article-images/7bc7bbc850816ca7.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "當終身個資不再秘密：戶籍資料外洩後，每個台灣人都該啟動的法律與金融防禦"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2026-12-30",
+    "publicationEdition": "legal-column-20261230",
+    "textHash": "fa9a4a66be22e13f959e8975b886f1ee2f2bec9eb52ad3a07f79fe2720ec8a68",
+    "sourceHtmlHash": "64f980e4eb5789b8375e5a06feacdd01b106beeed2fc124c24a8908e1a33e032",
+    "bodyImageCount": 9
   }
 ]

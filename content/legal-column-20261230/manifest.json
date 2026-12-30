@@ -1,0 +1,107 @@
+{
+  "edition": "legal-column-20261230",
+  "date": "2026/12/30",
+  "sharedAssets": [],
+  "articles": [
+    {
+      "n": 1,
+      "id": "legal-column-20261230-01",
+      "path": "/columns/articles/000094",
+      "sourceFile": "source/01.html",
+      "sourceSha256": "20c10e6a601632b5e591d007a7166d264b2ed56a1f60fcd0e174902c5ee57c7d",
+      "title": "系統是外包的，責任是誰的：數位政務時代的分段委外治理與法遵重構",
+      "subtitle": "跨部會 API 串接的權限邊界・合規驗收不等於實質安全・《政府採購法》與《資通安全管理法》的問責閉環",
+      "cover": {
+        "src": "/article-images/7ef62ba1beca4971.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "系統是外包的，責任是誰的：數位政務時代的分段委外治理與法遵重構"
+      },
+      "coverAsset": {
+        "path": "/article-images/7ef62ba1beca4971.jpg",
+        "sha256": "7ef62ba1beca4971dd2bd4d85b34c91a18777be584febcf05a75ff85ae208c83",
+        "bytes": 739764,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/7ef62ba1beca4971.jpg",
+        "publicationEdition": "legal-column-20261230",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 2,
+      "id": "legal-column-20261230-02",
+      "path": "/columns/articles/000095",
+      "sourceFile": "source/02.html",
+      "sourceSha256": "74375ba384db774b594c9ab34b4f8a2c9baccfecb2fdfec5904bed9eb18dca97",
+      "title": "境外跳板偷台灣戶籍，誰是真正買家：從靜態個資外洩到金融盜轉的犯罪變現鏈",
+      "subtitle": "戶籍資料的唯一性價值・自然人憑證與數位真人偽造的法理與技術界線・金融機構防詐驗證的聯防升級",
+      "cover": {
+        "src": "/article-images/a3965118dc04792d.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "境外跳板偷台灣戶籍，誰是真正買家：從靜態個資外洩到金融盜轉的犯罪變現鏈"
+      },
+      "coverAsset": {
+        "path": "/article-images/a3965118dc04792d.jpg",
+        "sha256": "a3965118dc04792dc3902127028fb8c6e25bacae6ef5a1bb96c234b2e4511059",
+        "bytes": 786112,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/a3965118dc04792d.jpg",
+        "publicationEdition": "legal-column-20261230",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 3,
+      "id": "legal-column-20261230-03",
+      "path": "/columns/articles/000096",
+      "sourceFile": "source/03.html",
+      "sourceSha256": "1ba99133a45ebe78bb59edde9da273b4f6731b734b511367c992fa80071e0c83",
+      "title": "IP 會換，數位指紋與程式碼不會說謊：跨境低頻滲透攻擊的鑑識與刑事追訴",
+      "subtitle": "Git 版本控制與內部後門鑑定・HTTP 與 TLS 數位指紋串聯・台美司法互助與雲端金流追查・《刑法》與《個人資料保護法》的域外適用",
+      "cover": {
+        "src": "/article-images/201bf90f662f0ec8.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "IP 會換，數位指紋與程式碼不會說謊：跨境低頻滲透攻擊的鑑識與刑事追訴"
+      },
+      "coverAsset": {
+        "path": "/article-images/201bf90f662f0ec8.jpg",
+        "sha256": "201bf90f662f0ec86bc41b2170ae38fd8ea40877771ba79ec154d8c4ff66d50b",
+        "bytes": 819848,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/201bf90f662f0ec8.jpg",
+        "publicationEdition": "legal-column-20261230",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 4,
+      "id": "legal-column-20261230-04",
+      "path": "/columns/articles/000097",
+      "sourceFile": "source/04.html",
+      "sourceSha256": "64f980e4eb5789b8375e5a06feacdd01b106beeed2fc124c24a8908e1a33e032",
+      "title": "當終身個資不再秘密：戶籍資料外洩後，每個台灣人都該啟動的法律與金融防禦",
+      "subtitle": "釣魚簡訊二次收割識別・聯徵中心當事人註記實務・家庭防詐驗證機制・《個人資料保護法》與《國家賠償法》的權利救濟路徑",
+      "cover": {
+        "src": "/article-images/7bc7bbc850816ca7.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "當終身個資不再秘密：戶籍資料外洩後，每個台灣人都該啟動的法律與金融防禦"
+      },
+      "coverAsset": {
+        "path": "/article-images/7bc7bbc850816ca7.jpg",
+        "sha256": "7bc7bbc850816ca742a330c0709bc8204513b7f5d83214855a3918be19a8afa0",
+        "bytes": 805033,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/7bc7bbc850816ca7.jpg",
+        "publicationEdition": "legal-column-20261230",
+        "originalUpload": true
+      }
+    }
+  ]
+}
