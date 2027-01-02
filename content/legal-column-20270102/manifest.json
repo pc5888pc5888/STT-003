@@ -233,7 +233,7 @@
       "id": "legal-column-20270102-10",
       "path": "/columns/articles/000107",
       "sourceFile": "source/10.html",
-      "sourceSha256": "7a859611fe0b96e3efb305981e11095dbbd62dc9b860bc62198f470b75c453a3",
+      "sourceSha256": "af19f9533c4d1e2c3b4ba787ca0c2f6bacbb5cd1a79b5094f5991205e6c6dfbc",
       "title": "退回來的那筆稅，還有五年的約束",
       "subtitle": "房地合一稅與土地增值稅重購退稅的要件差異、申請機關與列管義務",
       "cover": {
@@ -249,6 +249,56 @@
         "width": 2688,
         "height": 1512,
         "sourceUrl": "https://stt-003.vercel.app/article-images/d72c4816136e4b36.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 11,
+      "id": "legal-column-20270102-11",
+      "path": "/columns/articles/000108",
+      "sourceFile": "source/11.html",
+      "sourceSha256": "adf35a1f3fc0b078f0f82393670d2f2a25557413298718d97e45a002a2f3b1a5",
+      "title": "父母想給的是房子，孩子接到的是成本",
+      "subtitle": "二〇二七年免稅額調整後，贈與、買賣與繼承三條路的稅基、特留分與證據",
+      "cover": {
+        "src": "/article-images/2de69d9460faad6e.jpg",
+        "width": 2688,
+        "height": 1512,
+        "alt": "父母想給的是房子，孩子接到的是成本"
+      },
+      "coverAsset": {
+        "path": "/article-images/2de69d9460faad6e.jpg",
+        "sha256": "2de69d9460faad6e75124173aaaf39846743f9a8a201d38a1a15f56f90af18c1",
+        "bytes": 2626935,
+        "width": 2688,
+        "height": 1512,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/2de69d9460faad6e.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 12,
+      "id": "legal-column-20270102-12",
+      "path": "/columns/articles/000109",
+      "sourceFile": "source/12.html",
+      "sourceSha256": "1c9b099c299cbe9f305c44549ec669ef758374858c1001657502b05a4d498f99",
+      "title": "銀行開始做家族辦公室，家族還要自己決定什麼？",
+      "subtitle": "家族辦公室顧問業務規範、利益衝突揭露與家族決策權的保留",
+      "cover": {
+        "src": "/article-images/a8c28151a77511c0.jpg",
+        "width": 2688,
+        "height": 1512,
+        "alt": "銀行開始做家族辦公室，家族還要自己決定什麼？"
+      },
+      "coverAsset": {
+        "path": "/article-images/a8c28151a77511c0.jpg",
+        "sha256": "a8c28151a77511c0e80750d34f2305572e62c5e31e0968a9b9d4f4e04dcd7145",
+        "bytes": 2404583,
+        "width": 2688,
+        "height": 1512,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/a8c28151a77511c0.jpg",
         "publicationEdition": "legal-column-20270102",
         "originalUpload": true
       }

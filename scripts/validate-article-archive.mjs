@@ -175,10 +175,10 @@ for (const entry of articles) {
 assert.ok(legacy.articles.some(x => x.id === 'mmedia-cee607'), 'Preserve legacy exception');
 console.log('Article archive: 315 documents (270 external + 9 financial + 36 current-source), 394 exact original-image records and hashes, 279 untouched documents/index entries, source provenance, safe markup, reading rules, IDs and legacy preservation PASS');
 
-const columns = [[prepareColumn(), 12], [prepareColumn1228(), 36], [prepareColumn1230(), 4], [prepareColumn0102(), 13]];
-assert.equal(allArticles.length, articles.length + 65);
+const columns = [[prepareColumn(), 12], [prepareColumn1228(), 36], [prepareColumn1230(), 4], [prepareColumn0102(), 15]];
+assert.equal(allArticles.length, articles.length + 67);
 assert.equal(new Set(allArticles.map(x => x.path)).size, allArticles.length);
-assert.equal(allAssets.length, assets.length + 66);
+assert.equal(allAssets.length, assets.length + 68);
 for (const [column, count] of columns) {
   assert.equal(column.results.length, count);
   for (const coverAsset of [...(column.manifest.sharedAssets || []), ...column.manifest.articles.map(x => x.coverAsset)]) {

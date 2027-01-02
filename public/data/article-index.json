@@ -8008,8 +8008,8 @@
     },
     "collectedAt": "2027-01-02",
     "publicationEdition": "legal-column-20270102",
-    "textHash": "01bff601b377a1dd083ab6a882ebb2289f1ca40b800d6f3c82ec18c7b50c621f",
-    "sourceHtmlHash": "7a859611fe0b96e3efb305981e11095dbbd62dc9b860bc62198f470b75c453a3",
+    "textHash": "fbb5678dad7f356c94d07f43d06b51ba46d42b3cf859cfec0b80fccdd5a4629a",
+    "sourceHtmlHash": "af19f9533c4d1e2c3b4ba787ca0c2f6bacbb5cd1a79b5094f5991205e6c6dfbc",
     "bodyImageCount": 11
   },
   {
@@ -8100,6 +8100,66 @@
     "publicationEdition": "legal-column-20270102",
     "textHash": "12cdc8ccaa1221e4e289d05e6841c2dc64bad37375138f23fee24e2536bee0a9",
     "sourceHtmlHash": "3528cbe4ab899773b12c2fc8fa09f503799deb742a330a1c9a62d9c2bac7fd38",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-11",
+    "title": "父母想給的是房子，孩子接到的是成本",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "二〇二七年起，贈與稅與遺產稅的免稅額提高，許多家庭開始討論要不要趁早把房子過戶給孩子。本篇比較贈與、買賣與繼承三條路的計算結構，說明取得時間、附有負擔的贈與、兩年內贈與併入遺產，以及特留分的影響。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士提醒，稅只是其中一欄；父母給出去之後還能不能反悔、孩子接不接得住、手足知不知道理由，才是決定這間房子會不會變成心結的關鍵。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000108",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000108",
+    "cover": {
+      "src": "/article-images/2de69d9460faad6e.jpg",
+      "width": 2688,
+      "height": 1512,
+      "alt": "父母想給的是房子，孩子接到的是成本"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "b954e8439194f536294bbd89d851ccc2a6992f1250a5fd6e03b22f7749c627e4",
+    "sourceHtmlHash": "adf35a1f3fc0b078f0f82393670d2f2a25557413298718d97e45a002a2f3b1a5",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-12",
+    "title": "銀行開始做家族辦公室，家族還要自己決定什麼？",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "銀行辦理家族辦公室顧問業務的範圍，自115年10月起可以申請擴大到專區以外，家族多了一個專業幫手。本篇說明主管機關的規範准了什麼、要求了什麼，並拆解同一家銀行可能同時擔任顧問、受託人與貸款人的角色重疊。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士主張，專業可以外包，家族的目的、控制權、退出權、資訊與監督不能外包；文末提供委任前的十個問題，以及信託成立之後每年應該看到的文件。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000109",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000109",
+    "cover": {
+      "src": "/article-images/a8c28151a77511c0.jpg",
+      "width": 2688,
+      "height": 1512,
+      "alt": "銀行開始做家族辦公室，家族還要自己決定什麼？"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "f463f219fab09941401204006f1b7f49e7bd5ce0eda1a33e04753bb926a79881",
+    "sourceHtmlHash": "1c9b099c299cbe9f305c44549ec669ef758374858c1001657502b05a4d498f99",
     "bodyImageCount": 11
   }
 ]
