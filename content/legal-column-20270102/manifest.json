@@ -1,0 +1,332 @@
+{
+  "edition": "legal-column-20270102",
+  "date": "2027/01/02",
+  "sharedAssets": [],
+  "articles": [
+    {
+      "n": 1,
+      "id": "legal-column-20270102-01",
+      "path": "/columns/articles/000098",
+      "sourceFile": "source/01.html",
+      "sourceSha256": "36cb4e040fb41451ce9edcd254bcc9235380580a6b8d308b9f3f41f230b93a05",
+      "title": "換一家機構借錢，規則就不一樣了嗎？",
+      "subtitle": "銀行、壽險、農漁會信用部與信用合作社的房貸限額，以及它們共同適用的信用管制",
+      "cover": {
+        "src": "/article-images/a9f6d4f656d89e45.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "換一家機構借錢，規則就不一樣了嗎？"
+      },
+      "coverAsset": {
+        "path": "/article-images/a9f6d4f656d89e45.jpg",
+        "sha256": "a9f6d4f656d89e4574b878fc2964bb77a8854030e206b8ba4ec6372d0f1062b7",
+        "bytes": 799474,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/a9f6d4f656d89e45.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 2,
+      "id": "legal-column-20270102-02",
+      "path": "/columns/articles/000099",
+      "sourceFile": "source/02.html",
+      "sourceSha256": "83f59d60b14128377822fe33436252df7767e93715556c7f860df3fcd60c2a77",
+      "title": "同一間房子，為什麼會有三個價格？",
+      "subtitle": "買賣價、實價登錄與銀行鑑價各自的用途，以及鑑價不如預期時契約該怎麼接",
+      "cover": {
+        "src": "/article-images/202c56a5bdefe1dd.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "同一間房子，為什麼會有三個價格？"
+      },
+      "coverAsset": {
+        "path": "/article-images/202c56a5bdefe1dd.jpg",
+        "sha256": "202c56a5bdefe1dd6fc4613d12f3b0605db6de6b19e02c730ad550634c4e30a3",
+        "bytes": 791971,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/202c56a5bdefe1dd.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 3,
+      "id": "legal-column-20270102-03",
+      "path": "/columns/articles/000100",
+      "sourceFile": "source/03.html",
+      "sourceSha256": "909797ae33be2b9f070bf75ccf555d228f442732325d442b8ef838dba8958626",
+      "title": "借款申請書上，寫著「用途」的那一格",
+      "subtitle": "增貸與週轉金的用途約定、貸後查核，以及家人帳戶之間的資金往來",
+      "cover": {
+        "src": "/article-images/970c850ce36e5c93.jpg",
+        "width": 1344,
+        "height": 756,
+        "alt": "借款申請書上，寫著「用途」的那一格"
+      },
+      "coverAsset": {
+        "path": "/article-images/970c850ce36e5c93.jpg",
+        "sha256": "970c850ce36e5c93fad2bca1247ff7c0b184e9a3094e923a6fb620bcd187a466",
+        "bytes": 697005,
+        "width": 1344,
+        "height": 756,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/970c850ce36e5c93.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 4,
+      "id": "legal-column-20270102-04",
+      "path": "/columns/articles/000101",
+      "sourceFile": "source/04.html",
+      "sourceSha256": "6fb8d8cd49e2c13d0f1c190b0fe92c434798d8f4703d6e301f87deab171558c0",
+      "title": "簽下解約協議書之前，先把這一頁算清楚",
+      "subtitle": "預售屋買方的違約金上限、已繳價款、票據返還與和解條款逐項核對",
+      "cover": {
+        "src": "/article-images/4700c80061980d8b.jpg",
+        "width": 2720,
+        "height": 1530,
+        "alt": "簽下解約協議書之前，先把這一頁算清楚"
+      },
+      "coverAsset": {
+        "path": "/article-images/4700c80061980d8b.jpg",
+        "sha256": "4700c80061980d8b9c0bf8a83ff9a255d808734554fbb62022044c8ffe99ef27",
+        "bytes": 2385014,
+        "width": 2720,
+        "height": 1530,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/4700c80061980d8b.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 5,
+      "id": "legal-column-20270102-05",
+      "path": "/columns/articles/000102",
+      "sourceFile": "source/05.html",
+      "sourceSha256": "a4d2edcc780d1495e2fcd85345f02c2b512909440f32378ec442934ee5e38fb6",
+      "title": "這間房子能不能住，要看哪一張紙？",
+      "subtitle": "使用執照用途、都市計畫分區與細部計畫管制的三層查核",
+      "cover": {
+        "src": "/article-images/d6f9e196a1e49eb7.jpg",
+        "width": 2720,
+        "height": 1530,
+        "alt": "這間房子能不能住，要看哪一張紙？"
+      },
+      "coverAsset": {
+        "path": "/article-images/d6f9e196a1e49eb7.jpg",
+        "sha256": "d6f9e196a1e49eb73a09a25578210b2612e6cc36c209b9da5ce9a0f5b05f9701",
+        "bytes": 2542747,
+        "width": 2720,
+        "height": 1530,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/d6f9e196a1e49eb7.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 6,
+      "id": "legal-column-20270102-06",
+      "path": "/columns/articles/000103",
+      "sourceFile": "source/06.html",
+      "sourceSha256": "17785c33b9ed281ff6dbfdb18bb2c227fdf50fe6549018e21a947de0714d806f",
+      "title": "路還沒通，價格已經先走了",
+      "subtitle": "公共建設題材的銷售揭露、預售與成屋的風險差別，以及買方查證的方法",
+      "cover": {
+        "src": "/article-images/5dc27a4ce0ad8b95.jpg",
+        "width": 2720,
+        "height": 1530,
+        "alt": "路還沒通，價格已經先走了"
+      },
+      "coverAsset": {
+        "path": "/article-images/5dc27a4ce0ad8b95.jpg",
+        "sha256": "5dc27a4ce0ad8b9526c1f17b4e3819b116293f98cd4cb27c8574c0b2ae155f1b",
+        "bytes": 2619383,
+        "width": 2720,
+        "height": 1530,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/5dc27a4ce0ad8b95.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 7,
+      "id": "legal-column-20270102-07",
+      "path": "/columns/articles/000104",
+      "sourceFile": "source/07.html",
+      "sourceSha256": "a47fc1d51d5343a70f9d5689cf1932a4366d75777b23959ff03e6ff758713bad",
+      "title": "社區交到住戶手上的第一年",
+      "subtitle": "第一次區分所有權人會議、公共基金、共用部分點交與未售戶管理費",
+      "cover": {
+        "src": "/article-images/ba8708eb6b131370.jpg",
+        "width": 2688,
+        "height": 1512,
+        "alt": "社區交到住戶手上的第一年"
+      },
+      "coverAsset": {
+        "path": "/article-images/ba8708eb6b131370.jpg",
+        "sha256": "ba8708eb6b131370f27c5471977d074b2a07accec1478f414fe4b3a598860762",
+        "bytes": 2748857,
+        "width": 2688,
+        "height": 1512,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/ba8708eb6b131370.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 8,
+      "id": "legal-column-20270102-08",
+      "path": "/columns/articles/000105",
+      "sourceFile": "source/08.html",
+      "sourceSha256": "dfbada7705d37637053564af98e5ee560d3bc07cd0a91f0d34bccce8f10362d4",
+      "title": "草案還在審，老屋要不要先送件？",
+      "subtitle": "危老重建申請期限、行政院版修正草案（截至2027年1月2日）與屋主整合決策的風險安排",
+      "cover": {
+        "src": "/article-images/d11be52e44e7deb8.jpg",
+        "width": 2688,
+        "height": 1512,
+        "alt": "草案還在審，老屋要不要先送件？"
+      },
+      "coverAsset": {
+        "path": "/article-images/d11be52e44e7deb8.jpg",
+        "sha256": "d11be52e44e7deb833c40fd8d390ae0f77d0e927ce1031490866c5b70ec9e317",
+        "bytes": 2557778,
+        "width": 2688,
+        "height": 1512,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/d11be52e44e7deb8.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 9,
+      "id": "legal-column-20270102-09",
+      "path": "/columns/articles/000106",
+      "sourceFile": "source/09.html",
+      "sourceSha256": "8be5837ec103591432d41e0e81a9eff2c5685937208c2ff80490c2dd3158ea24",
+      "title": "公司買下老闆住的房子以後",
+      "subtitle": "私法人購屋許可、費用認列、折舊與出售課稅的十年帳",
+      "cover": {
+        "src": "/article-images/bbb8b5520839f8f3.jpg",
+        "width": 2688,
+        "height": 1512,
+        "alt": "公司買下老闆住的房子以後"
+      },
+      "coverAsset": {
+        "path": "/article-images/bbb8b5520839f8f3.jpg",
+        "sha256": "bbb8b5520839f8f3d3731ab2c82110c1370e0b9cdb91f6f39a73e4698933f9c8",
+        "bytes": 2572737,
+        "width": 2688,
+        "height": 1512,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/bbb8b5520839f8f3.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 10,
+      "id": "legal-column-20270102-10",
+      "path": "/columns/articles/000107",
+      "sourceFile": "source/10.html",
+      "sourceSha256": "7a859611fe0b96e3efb305981e11095dbbd62dc9b860bc62198f470b75c453a3",
+      "title": "退回來的那筆稅，還有五年的約束",
+      "subtitle": "房地合一稅與土地增值稅重購退稅的要件差異、申請機關與列管義務",
+      "cover": {
+        "src": "/article-images/d72c4816136e4b36.jpg",
+        "width": 2688,
+        "height": 1512,
+        "alt": "退回來的那筆稅，還有五年的約束"
+      },
+      "coverAsset": {
+        "path": "/article-images/d72c4816136e4b36.jpg",
+        "sha256": "d72c4816136e4b3624c832fe1699eb0951b91e83ab4f3231cb7d452729019912",
+        "bytes": 2622538,
+        "width": 2688,
+        "height": 1512,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/d72c4816136e4b36.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 13,
+      "id": "legal-column-20270102-13",
+      "path": "/columns/articles/000110",
+      "sourceFile": "source/13.html",
+      "sourceSha256": "29c040b21a4e184d5d1fd8318ab4e026c7aab8213dbd00d2f19793b00a2cdf3c",
+      "title": "地圖換了，土地的權利沒有消失",
+      "subtitle": "國土功能分區公告前後的使用管制、既有建物、補償規定與意見表達",
+      "cover": {
+        "src": "/article-images/deb24e4af0271fc8.jpg",
+        "width": 2688,
+        "height": 1512,
+        "alt": "地圖換了，土地的權利沒有消失"
+      },
+      "coverAsset": {
+        "path": "/article-images/deb24e4af0271fc8.jpg",
+        "sha256": "deb24e4af0271fc8b8f69f3388bdb00fbd968344483870fa97db8461869a39dd",
+        "bytes": 2494264,
+        "width": 2688,
+        "height": 1512,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/deb24e4af0271fc8.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    },
+    {
+      "n": 14,
+      "id": "legal-column-20270102-14",
+      "path": "/columns/articles/000111",
+      "sourceFile": "source/14.html",
+      "sourceSha256": "09508368d0802aa713716c12e816439ddd89f493932411dba2543d1c56bd8fd9",
+      "title": "二〇三二年以前，這間工廠要算的三筆帳",
+      "subtitle": "特定工廠用地計畫的面積分流、隔離綠帶、回饋金分期與遷廠比較",
+      "cover": {
+        "src": "/article-images/c52aafd0907e2529.jpg",
+        "width": 2688,
+        "height": 1512,
+        "alt": "二〇三二年以前，這間工廠要算的三筆帳"
+      },
+      "coverAsset": {
+        "path": "/article-images/c52aafd0907e2529.jpg",
+        "sha256": "c52aafd0907e25297936fdd6044bbe519d9d6d6c8b2beb545c3e0200274ffa1e",
+        "bytes": 1640107,
+        "width": 2688,
+        "height": 1512,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/c52aafd0907e2529.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": false
+      }
+    },
+    {
+      "n": 15,
+      "id": "legal-column-20270102-15",
+      "path": "/columns/articles/000112",
+      "sourceFile": "source/15.html",
+      "sourceSha256": "3528cbe4ab899773b12c2fc8fa09f503799deb742a330a1c9a62d9c2bac7fd38",
+      "title": "屋頂租出去二十年，誰替工廠留一扇改建的門？",
+      "subtitle": "屋頂光電租賃的結構責任、改建遷移與期滿處理，以及碳盤查需求的判別",
+      "cover": {
+        "src": "/article-images/e51131f10c0cc1e5.jpg",
+        "width": 2688,
+        "height": 1512,
+        "alt": "屋頂租出去二十年，誰替工廠留一扇改建的門？"
+      },
+      "coverAsset": {
+        "path": "/article-images/e51131f10c0cc1e5.jpg",
+        "sha256": "e51131f10c0cc1e575140eaf66345616045fdfa411e0f8044d0b807e36bd3312",
+        "bytes": 2644468,
+        "width": 2688,
+        "height": 1512,
+        "sourceUrl": "https://stt-003.vercel.app/article-images/e51131f10c0cc1e5.jpg",
+        "publicationEdition": "legal-column-20270102",
+        "originalUpload": true
+      }
+    }
+  ]
+}

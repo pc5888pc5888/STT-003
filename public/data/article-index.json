@@ -7711,5 +7711,395 @@
     "textHash": "fa9a4a66be22e13f959e8975b886f1ee2f2bec9eb52ad3a07f79fe2720ec8a68",
     "sourceHtmlHash": "64f980e4eb5789b8375e5a06feacdd01b106beeed2fc124c24a8908e1a33e032",
     "bodyImageCount": 9
+  },
+  {
+    "id": "legal-column-20270102-01",
+    "title": "換一家機構借錢，規則就不一樣了嗎？",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "親友常說，銀行貸不到，換保險公司、農會或信用合作社就好。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士在本篇把四類機構適用的法律逐條攤開，說明哪些規則會跟著機構改變，哪些規則換到哪裡都一樣。文中另補上三件常被略過的事：央行規定裡的繼承例外與過渡規定、保證人的保護規定，以及換機構所需要的時間與文件；讀者可以據此判斷，自己遇到的是額度問題、條件問題，還是契約問題。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000098",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000098",
+    "cover": {
+      "src": "/article-images/a9f6d4f656d89e45.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "換一家機構借錢，規則就不一樣了嗎？"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "0d1165d5b3e89332521390aa6ff8f7de708c7c0a21f21ce5826ed33e95587ae0",
+    "sourceHtmlHash": "36cb4e040fb41451ce9edcd254bcc9235380580a6b8d308b9f3f41f230b93a05",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-02",
+    "title": "同一間房子，為什麼會有三個價格？",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "同一間房子，契約寫一個數字，實價登錄是另一個數字，銀行鑑價又是第三個數字。本篇說明三個數字分別由誰製作、在哪個環節發生作用，並以一件虛構交易試算高價住宅門檻與貸款成數的先後關係。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士提出的核心主張是：鑑價不在買賣雙方的控制之內，因此必須在簽約之前，把鑑價不足與鑑價超標兩種結果都寫進契約，並且約定好條件如何成就、由誰通知、價款怎麼返還。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000099",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000099",
+    "cover": {
+      "src": "/article-images/202c56a5bdefe1dd.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "同一間房子，為什麼會有三個價格？"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "d73cdd151eae38fb70bcadde44a6f78d9f5ace183b8a225b94b02ddde822c4c1",
+    "sourceHtmlHash": "83f59d60b14128377822fe33436252df7767e93715556c7f860df3fcd60c2a77",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-03",
+    "title": "借款申請書上，寫著「用途」的那一格",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "增貸申請書上的用途欄只有一格，卻是借款人對銀行所作的陳述。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士以一個虛構家庭為例，說明用途約定在《民法》上的位置、銀行貸後管理與金融檢查的分工、家人帳戶之間的資金定性，以及循環額度到期的風險。本篇不談如何讓資金看起來沒有問題，只談如何讓陳述、事實與文件從一開始就是同一件事，並補充用途代號、切結書與主動說明的具體做法。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000100",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000100",
+    "cover": {
+      "src": "/article-images/970c850ce36e5c93.jpg",
+      "width": 1344,
+      "height": 756,
+      "alt": "借款申請書上，寫著「用途」的那一格"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "860b11fef2811c9a5089fae37c6ce15a328bd52d12a8ac313a07c476068602af",
+    "sourceHtmlHash": "909797ae33be2b9f070bf75ccf555d228f442732325d442b8ef838dba8958626",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-04",
+    "title": "簽下解約協議書之前，先把這一頁算清楚",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "預售屋買方走到解約這一步，面前往往只有一張制式協議書與一句「簽完就結案」。本篇把這一頁拆成五個位置，逐項說明解除原因、違約金上限、已繳價款、票據返還與和解條款的法律效果。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士同時照顧買賣雙方的處境，指出百分之十五是上限而非定價，也提醒買方違約金酌減並非保證；文末提出一份兩邊都能簽的協議書結構，以及簽字前一晚可以完成的核對順序。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000101",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000101",
+    "cover": {
+      "src": "/article-images/4700c80061980d8b.jpg",
+      "width": 2720,
+      "height": 1530,
+      "alt": "簽下解約協議書之前，先把這一頁算清楚"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "87fc12571c78c09b325a5946e05caa1ad19f9d8581d8179a95466a4f6961e86e",
+    "sourceHtmlHash": "6fb8d8cd49e2c13d0f1c190b0fe92c434798d8f4703d6e301f87deab171558c0",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-05",
+    "title": "這間房子能不能住，要看哪一張紙？",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "看屋時看得見格局與採光，看不見的是「主要用途」那一欄。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士從一位買到辦公室用途房屋的虛構買方談起，依序說明都市計畫分區、細部計畫管制與使用執照三層查核，並比較用途不符在稅負、貸款與轉售上的影響。本篇另補充社區規約與承租人的保護，以及發現不符之後應該在多久之內通知賣方，協助買方在登記之前把問題問完。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000102",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000102",
+    "cover": {
+      "src": "/article-images/d6f9e196a1e49eb7.jpg",
+      "width": 2720,
+      "height": 1530,
+      "alt": "這間房子能不能住，要看哪一張紙？"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "4b0e2a949c70a205d0fff3cefdaa016f8c20a5ab485a0124243b99606024fb82",
+    "sourceHtmlHash": "a4d2edcc780d1495e2fcd85345f02c2b512909440f32378ec442934ee5e38fb6",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-06",
+    "title": "路還沒通，價格已經先走了",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "道路還沒通，房價可能已經先反映了；本篇教讀者把公共建設的訊息分成已經、正在與預計三種時態，再對照廣告、契約與主管機關的公開資料。文中以臺中市市政路延伸工程的公開進度示範查證方法，不評價工程，也不比較任何建案。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士提出「替期待標價」的試算方式，讓買方在如期、延後與效果不如預期三種情境下，都知道自己付了什麼、承受得起什麼。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000103",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000103",
+    "cover": {
+      "src": "/article-images/5dc27a4ce0ad8b95.jpg",
+      "width": 2720,
+      "height": 1530,
+      "alt": "路還沒通，價格已經先走了"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "0ea6dbf7d49c65d22d02556590ec81171af52395821b0c426b37dbb20cf4475b",
+    "sourceHtmlHash": "17785c33b9ed281ff6dbfdb18bb2c227fdf50fe6549018e21a947de0714d806f",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-07",
+    "title": "社區交到住戶手上的第一年",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "新社區交屋的第一年，鑰匙都交出去了，電梯、機電、圖說與公共基金卻常常沒有人負責。本篇依《公寓大廈管理條例》的順序，整理召集第一次會議、公共基金撥付、共用部分點交、未售戶管理費與規約訂定的時間表。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士把社區交接比擬為一次接班，主張起造人要說得清楚，住戶也要接得起來，並補充管理委員會成立之後，任期、召集與對外代表的基本規則。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000104",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000104",
+    "cover": {
+      "src": "/article-images/ba8708eb6b131370.jpg",
+      "width": 2688,
+      "height": 1512,
+      "alt": "社區交到住戶手上的第一年"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "6f81db95c8cb92d8f45e4a5ade769ec9d4686d0a0961e29cc3d9155a60d42310",
+    "sourceHtmlHash": "a47fc1d51d5343a70f9d5689cf1932a4366d75777b23959ff03e6ff758713bad",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-08",
+    "title": "草案還在審，老屋要不要先送件？",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "現行危老重建的申請期限是2027年5月31日，修正草案打算刪除期限，卻還沒有完成立法。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士以一條虛構老巷為例，把現行法、草案與市場說法分開，說明趕件與等待各自的代價，並比較危老重建與都市更新在同意門檻上的差別。本篇不替屋主選邊，只提出一套有日期、有條件的決策方法，讓十六戶人家即使意見不同，也能在同一份資料上討論。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000105",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000105",
+    "cover": {
+      "src": "/article-images/d11be52e44e7deb8.jpg",
+      "width": 2688,
+      "height": 1512,
+      "alt": "草案還在審，老屋要不要先送件？"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "a7b1afd8da62a10546de9f72deedf3579b4f5432aeac20cfc211ba179cb892ca",
+    "sourceHtmlHash": "dfbada7705d37637053564af98e5ee560d3bc07cd0a91f0d34bccce8f10362d4",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-09",
+    "title": "公司買下老闆住的房子以後",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "「住宅登記個人，商用登記法人」聽起來簡單，實際上牽涉購屋許可、費用認列、出售課稅與股東公平四件事。本篇沿著買進、持有、出售到資金回到家庭的順序，把一棟房子的十年攤開來看，不列出任何稅額，只說明條文的計算結構。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士認為登記名義是治理決定而不是節稅口訣，並補充小股東依法可以查看哪些帳冊，以及有限公司與股份有限公司在關係人交易上的不同規定。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000106",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000106",
+    "cover": {
+      "src": "/article-images/bbb8b5520839f8f3.jpg",
+      "width": 2688,
+      "height": 1512,
+      "alt": "公司買下老闆住的房子以後"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "82b3dcab2483d1b5fb5d2450acf96ab185a10fe8f8d7616143b4b7c16e4be8be",
+    "sourceHtmlHash": "8be5837ec103591432d41e0e81a9eff2c5685937208c2ff80490c2dd3158ea24",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-10",
+    "title": "退回來的那筆稅，還有五年的約束",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "換屋重購可以申請退稅，但國稅與地方稅是兩套不同的規則。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士以一對虛構夫妻的換屋過程，逐項對照房地合一稅與土地增值稅重購退稅的期間、名義、計算方式、申請機關與五年列管。本篇特別釐清配偶名義的差別：國稅可以接受本人或配偶重購，地方稅則要求出售與重購的土地所有權人是同一人；同時提醒家庭把五年的生活變化，一併放進換屋前的時間表。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000107",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000107",
+    "cover": {
+      "src": "/article-images/d72c4816136e4b36.jpg",
+      "width": 2688,
+      "height": 1512,
+      "alt": "退回來的那筆稅，還有五年的約束"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "01bff601b377a1dd083ab6a882ebb2289f1ca40b800d6f3c82ec18c7b50c621f",
+    "sourceHtmlHash": "7a859611fe0b96e3efb305981e11095dbbd62dc9b860bc62198f470b75c453a3",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-13",
+    "title": "地圖換了，土地的權利沒有消失",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "國土計畫的分區圖還沒有全面公告，家族群組裡卻已經傳出「不能蓋、不能賣、要收回」的說法。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士回到《國土計畫法》的條文，說明分區圖公告前後的適用規則、合法既有建物可以怎麼使用、補償規定的條件，以及向機關表達意見的時機。本篇不預測地價，也不評價政策，並補充共有土地要取得多少人同意，協助家族在同一份資料上作決定。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000110",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000110",
+    "cover": {
+      "src": "/article-images/deb24e4af0271fc8.jpg",
+      "width": 2688,
+      "height": 1512,
+      "alt": "地圖換了，土地的權利沒有消失"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "68909b8e6563a0646df9982f578681da35108666b86892f4a4eecaf9ec0d2c8c",
+    "sourceHtmlHash": "29c040b21a4e184d5d1fd8318ab4e026c7aab8213dbd00d2f19793b00a2cdf3c",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-14",
+    "title": "二〇三二年以前，這間工廠要算的三筆帳",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "取得特定工廠登記不是終點，二〇三二年三月十九日以前還要提出用地計畫的申請。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士陪一家虛構的金屬加工廠算三筆帳：面積決定走哪一條程序，隔離綠帶與建蔽率決定留下多少空間，回饋金與時間決定現金流最緊的那一年。本篇不評論制度，只依現行審查辦法整理要件、期限與失效的後果，並把留在原地與遷廠放在同一張表上，讓業主用自己的數字作選擇。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000111",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000111",
+    "cover": {
+      "src": "/article-images/c52aafd0907e2529.jpg",
+      "width": 2688,
+      "height": 1512,
+      "alt": "二〇三二年以前，這間工廠要算的三筆帳"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "6d2bb840dba041168e4b9905710162147551609056e66d978eef360d0e50dda7",
+    "sourceHtmlHash": "09508368d0802aa713716c12e816439ddd89f493932411dba2543d1c56bd8fd9",
+    "bodyImageCount": 11
+  },
+  {
+    "id": "legal-column-20270102-15",
+    "title": "屋頂租出去二十年，誰替工廠留一扇改建的門？",
+    "author": "莊鈞翔博士",
+    "date": "2027/01/02",
+    "category": "法律",
+    "series": "legal",
+    "excerpt": "屋頂型太陽光電租約動輒二十年，租金卻往往是合約裡最不重要的一行。本篇說明哪些屋頂可以設置、漏水與颱風的責任怎麼分、改建與賣廠時租約如何處理，以及期滿之後設備由誰負責。中華企業策略永續發展學會 創會理事長 莊鈞翔 博士主張業主在簽名之前，先替未來留一扇改建的門；文末並說明碳費與歐盟碳邊境調整機制的適用對象，提醒工廠先問清楚客戶要的是哪一種資料，再決定要不要付費盤查。",
+    "sourceUrl": "https://stt-003.vercel.app/columns/articles/000112",
+    "sourcePublisher": "STT Governance｜策略智庫智慧治理",
+    "sourceRelation": "stt",
+    "path": "/columns/articles/000112",
+    "cover": {
+      "src": "/article-images/e51131f10c0cc1e5.jpg",
+      "width": 2688,
+      "height": 1512,
+      "alt": "屋頂租出去二十年，誰替工廠留一扇改建的門？"
+    },
+    "columnArtwork": {
+      "src": "/article-images/b129390d72388093.webp",
+      "width": 2047,
+      "height": 1536,
+      "alt": "莊鈞翔博士法律專欄｜以法律專業為基礎，以治理思維為高度"
+    },
+    "collectedAt": "2027-01-02",
+    "publicationEdition": "legal-column-20270102",
+    "textHash": "12cdc8ccaa1221e4e289d05e6841c2dc64bad37375138f23fee24e2536bee0a9",
+    "sourceHtmlHash": "3528cbe4ab899773b12c2fc8fa09f503799deb742a330a1c9a62d9c2bac7fd38",
+    "bodyImageCount": 11
   }
 ]
